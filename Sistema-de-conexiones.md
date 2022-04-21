@@ -1,0 +1,1 @@
+Para el desarrollo de un sistema eficiente y que cumpla con los objetivos del proyecto, se realiza las conexiones del sistema de la siguiente manera:
