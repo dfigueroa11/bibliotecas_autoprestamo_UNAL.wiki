@@ -1,1 +1,1 @@
-# Miconcontrolador/ Microprocesador
+# Microcontrolador/ Microprocesador
