@@ -1,0 +1,1 @@
+Aqui va el proceso de alimentación y regulación del voltaje
