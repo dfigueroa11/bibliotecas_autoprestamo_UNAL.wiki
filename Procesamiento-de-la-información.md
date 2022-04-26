@@ -38,3 +38,8 @@ Conociendo los recursos de hardware que tenemos, ahora nos disponemos a elegir e
 - Se puede utilizar un Modo de Interprete Interactivo (Interpreter Interactive Mode) para probar el código escrito y verificar que funcione como deseamos; también conocido como REPL (read-eval-print-loop).
 
 Información tomada de : ![image](https://blog.330ohms.com/2020/07/17/comparativa-arduino-v-s-micropython-para-el-esp32/)
+
+### Referencias 
+
+[1] https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/
+[2] https://a3m.eu/es/tarjeta-mifare
