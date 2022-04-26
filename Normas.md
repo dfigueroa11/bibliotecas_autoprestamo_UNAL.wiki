@@ -83,6 +83,22 @@ Con el fin de evitar posibles interferencias a comunicaciones radioeléctricas s
 
 para 2400-2483.5
 
+### LÍMITES GENERALES PARA CUALQUIER RADIADOR INTENCIONAL
+
+Las emisiones de cualquier radiador intencional no deberán superar los niveles de intensidad de campo que se especifican en la siguiente tabla.
+
+
+|Frecuencia (MHz)|	Intensidad de campo (V/m)|	Distancia de medición (m)|
+| :---:         |     :---:      |     :---:      | 
+|0.009-0.490	|2 400/ f (kHz)	|300|
+|0.490-1.705	|24 000/ f (kHz)	|30|
+|1.705-30	|30	|30|
+|30-88	100|(3 nW)|	3|
+|88-216	150| (6.8 nW)|	|3|
+|216-960	|200 (12 nW)|	3|
+|Por encima de 960	|500 (75 nW)|	3|
+
+además límites de potencia:
 
 |Sistemas que emplean por lo menos 75 canales de saltos de frecuencia no superpuestos:|	Para los demás sistemas de salto de frecuencia:|Sistemas que utilicen modulación digital:|
 | :---: |  :---:  | :---: |
