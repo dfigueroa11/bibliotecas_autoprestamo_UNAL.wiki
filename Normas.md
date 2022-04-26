@@ -15,7 +15,7 @@ La Asociación Nacional de Fabricantes Eléctricos (NEMA) de EE. UU. proporciona
 imagen tomada de [2]
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autoprestamo.PNG)
-### producto: Hybrid Selfcheck 1000 (Máquina Autopréstamo), de SAG ingeniería. 
+Producto: Hybrid Selfcheck 1000 (Máquina Autopréstamo), de SAG ingeniería. 
 
 ### Norma IP para nuestro prototipo:
 
