@@ -159,6 +159,7 @@ Existen dos grupos de normas, las normas que se enfocan en el diseño de la PCB 
 - 7351 Generic Requirements for Surface Mount Design and Land Pattern Standard
 - 2252 Design Guide For Rf/microwave Circuit Boards
 - 2251 Design Guide for the Packaging of High Speed Electronic Circuits
+
 La más usada es la IPC 2221, esta define los requisitos generales para
 el diseño de PCB y algunos aspectos de ensamble de tarjetas electrónicas, principios y
 recomendaciones, incluye el montaje o ensamble de los componentes, tipo THT o de
