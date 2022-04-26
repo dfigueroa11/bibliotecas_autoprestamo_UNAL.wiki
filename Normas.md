@@ -32,7 +32,18 @@ el trabajo de la máquina de autopréstamo no es tan arduo, sin embargo se deben
 
 con respecto a la norma NEMA, el producto puede ser usado para propósitos generales, es decir no será sometido a trabajos específicos de alto riesgo de avería para los sistemas electrónicos ,por lo tanto recomendamos la norma NEMA1 o NEMA2
 
-### nuestro producto: IP334 -NEMA2
+### clasificación de nuestro producto: IP334 -NEMA2
+
+## Uso de las señales empleadas.
+
+normas RESOLUCIÓN 711 DE 2016 (octubre 11),AGENCIA NACIONAL DEL ESPECTRO
+
+### Bandas ICM
+
+Funcionamiento de equipos o de instalaciones destinados a producir y utilizar, en un espacio reducido, energía radioeléctrica con fines industriales, científicos y médicos, domésticos o similares, con exclusión de todas las aplicaciones de telecomunicación.
+
+
+
 
 
 
