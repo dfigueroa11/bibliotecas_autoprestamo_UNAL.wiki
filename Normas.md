@@ -1,16 +1,20 @@
 ## Estándar de protección o sistema de clasificación de productos
 
- IP significa protección contra el ingreso y NEMA significa Asociación Nacional de Fabricantes Eléctricos. Tanto IP y NEMA son sistemas de clasificación de los productos que podrían estar expuestos a líquidos, lluvia, hielo, corrosión y contaminantes tales como polvo.
+ IP significa protección contra el ingreso y NEMA significa Asociación Nacional de Fabricantes Eléctricos. Tanto IP y NEMA son sistemas de clasificación de los productos que podrían estar expuestos a líquidos, lluvia, hielo, corrosión y contaminantes tales como polvo.[1]
+
+
 
 
 
 ![image](https://user-images.githubusercontent.com/43114741/165211173-797bc15e-5fd6-47b5-b9f6-8eaa7e1f80b3.png)
 
-imagen tomada de [1]
+imagen tomada de [2]
 
 
 
 
 
 
-[1] Tec-mex.com.mx. 2022. Estandares de Proteccion "IP" y "NEMA". [online] Available at: <https://www.tec-mex.com.mx/promos/bit/bit0902_ip.htm> [Accessed 26 April 2022].
+[1]log de TelecOcable: actualidad en cables y conexión electrónica. 2022. ¿Qué es IP? ¿Qué es nema? | TelecOcable Blog. [online] Available at: <https://www.telecocable.com/blog/que-es-ip-que-es-nema/843> [Accessed 26 April 2022].
+
+[2] Tec-mex.com.mx. 2022. Estandares de Proteccion "IP" y "NEMA". [online] Available at: <https://www.tec-mex.com.mx/promos/bit/bit0902_ip.htm> [Accessed 26 April 2022].
