@@ -94,7 +94,7 @@ Las emisiones de cualquier radiador intencional no deberán superar los niveles 
 |0.490-1.705	|24 000/ f (kHz)	|30|
 |1.705-30	|30	|30|
 |30-88	100|(3 nW)|	3|
-|88-216	150| (6.8 nW)|	|3|
+|88-216	150| (6.8 nW)	|3|
 |216-960	|200 (12 nW)|	3|
 |Por encima de 960	|500 (75 nW)|	3|
 
@@ -113,3 +113,6 @@ además límites de potencia:
 [2] Tec-mex.com.mx. 2022. Estandares de Proteccion "IP" y "NEMA". [online] Available at: <https://www.tec-mex.com.mx/promos/bit/bit0902_ip.htm> [Accessed 26 April 2022].
 
 [3] Hope Industrial Systems. 2022. Descripción general de clasificaciones de carcasas industriales IP/NEMA - Hope Industrial Systems. [online] Available at: <https://hopeindustrial.es/support/ip-nema/> [Accessed 26 April 2022].
+
+[4] Normograma.mintic.gov.co. 2022. Normograma del Ministerio de Tecnologías de la Información y las Comunicaciones [RESOLUCION_ANE_0711_2016]. [online] Available at: <https://normograma.mintic.gov.co/mintic/docs/resolucion_ane_0711_2016.htm> [Accessed 26 April 2022].
+-=
