@@ -81,6 +81,21 @@ Con el fin de evitar posibles interferencias a comunicaciones radioeléctricas s
 |17700 – 21400|	22010 - 23120|	23600 - 24000	|31200 - 31800|
 
 
+para 2.4GHz
+
+
+|Banda (MHz)|	Aplicación|	Límite de potencia o intensidad de campo|
+| :---:         |     :---:       | :---:         |
+|2400-2483.5|	WAS/RLAN[13]	|Potencia de salida máxima del transmisor 
+
+-- Sistemas que emplean por lo menos 75 canales de saltos de frecuencia no superpuestos: 1 W
+
+Para los demás sistemas de salto de frecuencia: 0.125 W
+
+-- Sistemas que utilicen modulación digital: 1W
+|
+
+
 
 ## Referencias
 
