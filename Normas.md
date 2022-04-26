@@ -17,7 +17,7 @@ imagen tomada de [2]
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autoprestamo.PNG)
 ### producto: Hybrid Selfcheck 1000 (Máquina Autopréstamo), de SAG ingeniería. 
 
-## Norma IP para nuestro prototipo:
+### Norma IP para nuestro prototipo:
 
 Uno de los puntos de partida para nuestra propuesta es analizar ele estado del arte de los elementos que ya se encuentran operando en la biblioteca, una de las máquinas ya se encuentra operando en las bibliotecas y al ambiente al cual estará operando.
 
@@ -43,19 +43,25 @@ normas RESOLUCIÓN 711 DE 2016 (octubre 11),AGENCIA NACIONAL DEL ESPECTRO
 
 Funcionamiento de equipos o de instalaciones destinados a producir y utilizar, en un espacio reducido, energía radioeléctrica con fines industriales, científicos y médicos, domésticos o similares, con exclusión de todas las aplicaciones de telecomunicación.
 
+|  Límite inferior (MHz) | Límite superior (MHz) |
+| :---:         |     :---:      |      
+|6.765|	6.795|
+|13.553	|13.567|
+|26.957	|27.283|
+|40.66	|40.7|
+|902|	928|
+|2400	|2483.5|
+|5725	|5875|
+|24000|	24250|
+|61000	|61500|
+|122000	|123000|
+|244000	|246000|
+
+### CONDICIONES TÉCNICAS Y OPERATIVAS PARA LA UTILIZACIÓN DE DISPOSITIVOS DE RADIOCOMUNICACIÓN DE CORTO ALCANCE Y BAJA POTENCIA
 
 
 
-
-
-
-
-
-
-
-
-
-
+## Referencias
 
 [1]log de TelecOcable: actualidad en cables y conexión electrónica. 2022. ¿Qué es IP? ¿Qué es nema? | TelecOcable Blog. [online] Available at: <https://www.telecocable.com/blog/que-es-ip-que-es-nema/843> [Accessed 26 April 2022].
 
