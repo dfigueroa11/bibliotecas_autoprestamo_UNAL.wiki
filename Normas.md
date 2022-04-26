@@ -24,7 +24,8 @@ Uno de los puntos de partida para nuestra propuesta es analizar ele estado del a
 - ### protección contra sólidos: 
 si bien el elemento no debe tener una protección hermética contra el polvo, si debe tener una protección que evite al máximo el ingreso de sustancias sólidas. según el ambiente al cuál está sometido. La biblioteca, en general es un sitio con poco polvo, y poca suciedad que pueda afectar el buen funcionamiento de la máquina. protección adecuada: 3
 
-- ### protección contra líquidos: La biblioteca no es un espacio al cuál pueda estar sometido a elementos acuosos por cercanía, sin embargo pueden existir accidente ocasionales, aseo y manteniendo del sitio, por lo cual se recomienda una protección de 3
+- ### protección contra líquidos: 
+La biblioteca no es un espacio al cuál pueda estar sometido a elementos acuosos por cercanía, sin embargo pueden existir accidente ocasionales, aseo y manteniendo del sitio, por lo cual se recomienda una protección de 3
 
 - ### protección contra Impactos mecánicos: 
 
