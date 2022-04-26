@@ -4,3 +4,13 @@
 
 
 
+![image](https://user-images.githubusercontent.com/43114741/165211173-797bc15e-5fd6-47b5-b9f6-8eaa7e1f80b3.png)
+
+imagen tomada de [1]
+
+
+
+
+
+
+[1] Tec-mex.com.mx. 2022. Estandares de Proteccion "IP" y "NEMA". [online] Available at: <https://www.tec-mex.com.mx/promos/bit/bit0902_ip.htm> [Accessed 26 April 2022].
