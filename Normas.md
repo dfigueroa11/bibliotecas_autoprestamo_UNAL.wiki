@@ -61,6 +61,7 @@ Funcionamiento de equipos o de instalaciones destinados a producir y utilizar, e
 
 Con el fin de evitar posibles interferencias a comunicaciones radioeléctricas sensibles tales como radionavegación aeronáutica, radioastronomía, operaciones de búsqueda y rescate y comunicaciones móviles, entre otras, los dispositivos de radiocomunicaciones de corto alcance y baja potencia (RCA) no podrán funcionar en las bandas descritas en la siguiente tabla, a excepción de emisiones no esenciales.
 
+|  Límite inferior (MHz) | Límite superior (MHz) |  Límite inferior (MHz) | Límite superior (MHz) |
 | :---:         |     :---:       | :---:         |     :---:      |   
 |0.09 - 0.11|	0.495 - 0.505|	2.1735 - 2.1905	|4.125 - 4.128|
 |4.17725 - 4.17775|	4.20725 - 4.20775|	6.215 - 6.218|	6.26775 - 6.26825|
