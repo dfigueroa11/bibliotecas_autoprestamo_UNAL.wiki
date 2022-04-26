@@ -4,7 +4,7 @@
 
 
 
-
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/IP.PNG)
 
 ![image](https://user-images.githubusercontent.com/43114741/165211173-797bc15e-5fd6-47b5-b9f6-8eaa7e1f80b3.png)
 
