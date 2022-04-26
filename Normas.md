@@ -106,7 +106,43 @@ además límites de potencia:
 | :---: |  :---:  | :---: |
 | 1 W |  0.125 W | 1W |
 
+##Directiva RoHs
+La Directiva RoHS (Restricción de sustancias peligrosas) es una directiva de la UE que trata del uso de ciertas sustancias peligrosas en equipos eléctricos y electrónicos a nivel internacional. El objetivo es regular, restringir y, en la medida de lo posible, evitar el uso de sustancias nocivas o peligrosas. Las sustancias peligrosas incluyen mercurio, plomo, cromo hexavalente y cadmio. Los plastificantes y los retardantes de llama bromados también se ven afectados. La directiva establece una lista cada vez más amplia de sustancias peligrosas. Como distribuidor o fabricante, solo puedes utilizar estas sustancias en equipos eléctricos y electrónicos hasta determinados valores de concentración máxima. Para poder que el dispositivo que estamos creando, salga al mercado, debe tener en cuenta el porcentaje de estas sustancias en la fabricación de los elementos que componen la maquina.[5]
 
+La directiva RoHs está estrechamente relacionado con la Directiva de Residuos de Aparatos Eléctricos y Electrónicos (RAEE) 2002/96 / EC que establece objetivos de recolección, reciclaje y recuperación para productos eléctricos y es parte de una iniciativa legislativa para resolver el problema de grandes cantidades de desechos electrónicos tóxicos.[6]
+
+##Residuos de aparatos Eléctricos y Electrónicos(RAEE)
+Los aparatos eléctricos y electrónicos (AEE) son productos que están presentes en prácticamente toda nuestra vida cotidiana y están conformados por una combinación de piezas o elementos que para funcionar necesitan corriente eléctrica o campos electromagnéticos y realizan un sinnúmero de trabajos y funciones determinadas. En el momento en que sus dueños consideran que no les son útiles y los descartan, se convierten en residuos de aparatos eléctricos y electrónicos (RAEE).
+
+El alto consumo de tecnología desencadena en el ciclo de vida de estos productos unas afectaciones en términos de explotación incontrolada de materias primas, consumo energético proveniente mayormente de fuentes fósiles y generación de residuos, que ponen en riesgo la sostenibilidad ambiental del planeta y pueden afectar la salud y la vida de todos sus habitantes.
+
+Así, la rápida innovación tecnológica y la reducción del tiempo de vida de los aparatos, entre otros factores, contribuyen a que estos residuos sean una de las corrientes de mayor crecimiento en el mundo, tanto en los países industrializados como no industrializados, con una tasa de crecimiento anual y global del 5 %. En Colombia, la generación de RAEE domésticos en el 2014 se estimó en 252.000 toneladas, equivalente a 5,3 kg por habitante (Baldé, Wang, Kuehr, & Huisman, 2015).[7]
+
+###¿Cómo se clasifican?
+La Directiva de la Unión Europea 2012/19/UE, que comenzará a regir a partir del 15 de agosto de 2018 clasifica los AEE en seis categorías considerando las posibles fracciones de recolección y separación de los RAEE. Estas categorías son: aparatos de intercambio de temperatura, pantallas y monitores, lámparas, grandes y pequeños aparatos, y aparatos de informática y telecomunicaciones.
+
+En términos generales se puede decir que existen dos grandes grupos: los AEE domésticos o de consumo masivo y los especializados o de uso industrial. Que para nuestro caso, nuestro sistema entra dentro de los aparatos especializados.[7]
+
+###Impacto sobre la salud y el ambiente
+La presencia de metales pesados, contaminantes orgánicos persistentes, retardantes de llama y otras sustancias peligrosas que se pueden encontrar en los RAEE constituyen un riesgo para la salud humana y el ambiente si estos residuos no se gestionan adecuadamente.
+
+Hay tres fuentes principales de sustancias que se pueden liberar durante la recuperación de materiales y el reciclaje de los RAEE que son motivo de preocupación mundial: los constituyentes originales de los equipos, como el plomo, el cadmio y el mercurio; las sustancias que pueden añadirse durante algunos procesos de recuperación, como el cianuro; y las sustancias no intencionales que pueden formarse durante estos procesos como las dioxinas y furanos (Lundgren, 2012).[7]
+
+##Normatividad vigente del estado Colombiano
+El Gobierno Nacional en cabeza del MADS formuló y promulgó la Política Nacional de RAEE en el año 2017. Esta Política recoge los principios, objetivos, componentes y acciones que estableció la Ley 1672 de 2013 y considera la situación y dinámicas actuales de los RAEE en Colombia y el resto del mundo.[7]
+
+Dentro de las leyes, decretos o resoluciones vigentes actualmente en el estado colombiano, se muestran a continuación:
+- Decreto 284 de 2018-Residuos de Aparatos Eléctricos y Electrónicos RAEE
+- Política Nacional del 2017-Gestión integral de RAEE
+- Ley 1672 del 2013-Adopción de una política pública de gestión integral de RAEE.
+  Hasta el momento se han regulado 3 categorías de RAEE bajo sistemas de recolección selectiva:
+
+  - Computadores y periféricos (Resolución 1512 de 2010)
+  - Lámparas/bombillas ahorradoras (Resolución 1511 de 2010)
+  - Pilas y acumuladores portátiles (Resolución 1297 de 2010)
+
+- Resolución 1512 del 2010-Sistemas de recolección selectiva y gestión ambiental de residuos de computadores.
+- Decreto ley 2811 del 1974-Código nacional de recursos renovables y de protección al medio ambiente.[8]
 
 ## Referencias
 
@@ -117,4 +153,12 @@ además límites de potencia:
 [3] Hope Industrial Systems. 2022. Descripción general de clasificaciones de carcasas industriales IP/NEMA - Hope Industrial Systems. [online] Available at: <https://hopeindustrial.es/support/ip-nema/> [Accessed 26 April 2022].
 
 [4] Normograma.mintic.gov.co. 2022. Normograma del Ministerio de Tecnologías de la Información y las Comunicaciones [RESOLUCION_ANE_0711_2016]. [online] Available at: <https://normograma.mintic.gov.co/mintic/docs/resolucion_ane_0711_2016.htm> [Accessed 26 April 2022].
+
+[5]Directiva RoHS: Uso de sustancias peligrosas en aparatos eléctricos y eletrónicos | Deutsche Recycling. (s. f.). Deutsche Recycling Service GmbH. https://deutsche-recycling.es/rohs/
+
+[6] ¿Qué es el cumplimiento de RoHS? - Lenovo Support MN. (s. f.). Lenovo Support – Drivers, Updates, How-To Guides, Technical Help and more - Lenovo Support DE. https://support.lenovo.com/mn/es/solutions/rohs-info
+
+[7]Residuos de Aparato Eléctricos y Electrónicos - RAEE - Ministerio de Ambiente y Desarrollo Sostenible. (s. f.). Ministerio de Ambiente y Desarrollo Sostenible. https://www.minambiente.gov.co/asuntos-ambientales-sectorial-y-urbana/residuos-de-aparato-electricos-y-electronicos-raee/
+
+[8]Normativas vigentes en Colombia(s. f.). https://ekosolv.com/normativas/
 -=
