@@ -23,4 +23,4 @@ imagen tomada de [2]
 
 [2] Tec-mex.com.mx. 2022. Estandares de Proteccion "IP" y "NEMA". [online] Available at: <https://www.tec-mex.com.mx/promos/bit/bit0902_ip.htm> [Accessed 26 April 2022].
 
-[3]
+[3] Hope Industrial Systems. 2022. Descripción general de clasificaciones de carcasas industriales IP/NEMA - Hope Industrial Systems. [online] Available at: <https://hopeindustrial.es/support/ip-nema/> [Accessed 26 April 2022].
