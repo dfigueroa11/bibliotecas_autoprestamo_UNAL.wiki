@@ -37,6 +37,8 @@ con respecto a la norma NEMA, el producto puede ser usado para propósitos gener
 
 ## Uso de las señales empleadas.
 
+Las bandas ISM se establecieron por primera vez en la Conferencia Internacional de Telecomunicaciones de la UIT en Atlantic City, 1947
+
 normas RESOLUCIÓN 711 DE 2016 (octubre 11),AGENCIA NACIONAL DEL ESPECTRO
 
 ### Bandas ICM
@@ -57,7 +59,7 @@ Funcionamiento de equipos o de instalaciones destinados a producir y utilizar, e
 |122000	|123000|
 |244000	|246000|
 
-### CONDICIONES TÉCNICAS Y OPERATIVAS PARA LA UTILIZACIÓN DE DISPOSITIVOS DE RADIOCOMUNICACIÓN DE CORTO ALCANCE Y BAJA POTENCIA
+#### Condiciones técnicas y operativas
 
 Con el fin de evitar posibles interferencias a comunicaciones radioeléctricas sensibles tales como radionavegación aeronáutica, radioastronomía, operaciones de búsqueda y rescate y comunicaciones móviles, entre otras, los dispositivos de radiocomunicaciones de corto alcance y baja potencia (RCA) no podrán funcionar en las bandas descritas en la siguiente tabla, a excepción de emisiones no esenciales.
 
@@ -83,7 +85,7 @@ Con el fin de evitar posibles interferencias a comunicaciones radioeléctricas s
 
 para 2400-2483.5
 
-### LÍMITES GENERALES PARA CUALQUIER RADIADOR INTENCIONAL
+### Límites generales para cualquier radiador intencional
 
 Las emisiones de cualquier radiador intencional no deberán superar los niveles de intensidad de campo que se especifican en la siguiente tabla.
 
