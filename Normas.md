@@ -18,7 +18,8 @@ imagen tomada de [2]
 
 Uno de los puntos de partida para nuestra propuesta es analizar ele estado del arte de los elementos que ya se encuentran operando en la biblioteca, una de las máquinas ya se encuentra operando en las bibliotecas y al ambiente al cual estará operando.
 
-- ### sobre la carcasa: si bien el elemento no debe tener una protección hermética contra el polvo, si debe tener una protección que evite al máximo el ingreso de sustancias sólidas. según el ambiente al cuál está sometido. La biblioteca, en general es un sitio con poco polvo, y poca suciedad uqe pueda afectar el buen funcionamiento de la máquina.
+- ### sobre la carcasa: 
+si bien el elemento no debe tener una protección hermética contra el polvo, si debe tener una protección que evite al máximo el ingreso de sustancias sólidas. según el ambiente al cuál está sometido. La biblioteca, en general es un sitio con poco polvo, y poca suciedad uqe pueda afectar el buen funcionamiento de la máquina.
 
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autoprestamo.PNG)
