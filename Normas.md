@@ -144,6 +144,30 @@ Dentro de las leyes, decretos o resoluciones vigentes actualmente en el estado c
 - Resolución 1512 del 2010-Sistemas de recolección selectiva y gestión ambiental de residuos de computadores.
 - Decreto ley 2811 del 1974-Código nacional de recursos renovables y de protección al medio ambiente.[8]
 
+## Normas IPC
+Las normas del IPC son una herramienta guía de las mejores prácticas de diseño,  fabricación, ensamble, inspección de circuitos impresos o PCB (Printed Circuit Board), cables, conectores, insumos de soldadura, pruebas, entre otros.[9]
+
+Las normas IPC son de uso voluntario, pero el usarlas mejora el producto y puede aportar en la robustez, confiablidad y duración del mismo. Además usadas con otras normas puede reducir los niveles de contaminación electromagnética y ayudar a pasar los ensayos y certificaciones a los que son sometidos los productos electrónicos, para ser vendidos en mercados internacionales. También ayuda a diseñar y manufacturar más rápido y con menos costos, al aprender de la experiencia de otros. [9]
+
+Existen dos grupos de normas, las normas que se enfocan en el diseño de la PCB y la selección de la electrónica y las normas para fabricar y ensamblar PCB. Las primeras se enfocan en el diseño de las pistas y algunos términos generales sobre fabricación para mejorar el diseño. También tratan sobre la documentación para interconexión y empaquetado de los circuitos electrónicos, el ensamblaje de las tarjetas y el uso de componentes de montaje superficial. Las segundas se enfocan en la aceptabilidad de las PCB, la aceptabilidad del ensamblado, los requisitos para interconexiones soldadas, control de procesos y estaciones eléctricas y por último, la reparación y modificación de las tarjetas.[9]
+
+### Las normas IPC enfocadas al diseño
+
+- 2220 for design of PCB
+- T-50 Terms and Definitions for Interconnecting and Packaging Electronic Circuits
+- D-325 Documentation Requirements for Printed Boards, Assemblies and Support Drawing
+- 7351 Generic Requirements for Surface Mount Design and Land Pattern Standard
+- 2252 Design Guide For Rf/microwave Circuit Boards
+- 2251 Design Guide for the Packaging of High Speed Electronic Circuits
+
+### Las normas IPC enfocadas a la fabricación
+
+- 600 – Acceptability of Printed Boards.
+- 610 Acceptability of Electronics Assemblies (IPC A 610).
+- 620 Requirements and Acceptance for Cable and Wire Harness Assemblies.
+- JSTD 001 Requirements for Soldered Electrical and Electronic Assemblies.
+- 7711/21 Rework, Modification and Repair of Electronic Assemblies
+
 ## Referencias
 
 [1]log de TelecOcable: actualidad en cables y conexión electrónica. 2022. ¿Qué es IP? ¿Qué es nema? | TelecOcable Blog. [online] Available at: <https://www.telecocable.com/blog/que-es-ip-que-es-nema/843> [Accessed 26 April 2022].
@@ -161,3 +185,5 @@ Dentro de las leyes, decretos o resoluciones vigentes actualmente en el estado c
 [7]Residuos de Aparato Eléctricos y Electrónicos - RAEE - Ministerio de Ambiente y Desarrollo Sostenible. (s. f.). Ministerio de Ambiente y Desarrollo Sostenible. https://www.minambiente.gov.co/asuntos-ambientales-sectorial-y-urbana/residuos-de-aparato-electricos-y-electronicos-raee/
 
 [8]Normativas vigentes en Colombia(s. f.). https://ekosolv.com/normativas/
+
+[9]¿Que son las normas IPC?. https://blog.330ohms.com/2021/06/11/que-son-las-normas-ipc/
