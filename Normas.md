@@ -14,21 +14,29 @@ La Asociación Nacional de Fabricantes Eléctricos (NEMA) de EE. UU. proporciona
 
 imagen tomada de [2]
 
-## para nuestro prototipo:
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autoprestamo.PNG)
+### producto: Hybrid Selfcheck 1000 (Máquina Autopréstamo), de SAG ingeniería. 
+
+## Norma IP para nuestro prototipo:
 
 Uno de los puntos de partida para nuestra propuesta es analizar ele estado del arte de los elementos que ya se encuentran operando en la biblioteca, una de las máquinas ya se encuentra operando en las bibliotecas y al ambiente al cual estará operando.
 
 - ### protección contra sólidos: 
-si bien el elemento no debe tener una protección hermética contra el polvo, si debe tener una protección que evite al máximo el ingreso de sustancias sólidas. según el ambiente al cuál está sometido. La biblioteca, en general es un sitio con poco polvo, y poca suciedad que pueda afectar el buen funcionamiento de la máquina. protección adecuada: 
+si bien el elemento no debe tener una protección hermética contra el polvo, si debe tener una protección que evite al máximo el ingreso de sustancias sólidas. según el ambiente al cuál está sometido. La biblioteca, en general es un sitio con poco polvo, y poca suciedad que pueda afectar el buen funcionamiento de la máquina. protección adecuada: 3
 
-- ### protección contra líquidos: 
+- ### protección contra líquidos: La biblioteca no es un espacio al cuál pueda estar sometido a elementos acuosos por cercanía, sin embargo pueden existir accidente ocasionales, aseo y manteniendo del sitio, por lo cual se recomienda una protección de 3
 
 - ### protección contra Impactos mecánicos: 
 
+el trabajo de la máquina de autopréstamo no es tan arduo, sin embargo se deben contemplar ciertos factores como el desgaste natural de los elementos, además de accidentes ocasionales, sobrecarga de los elementos por mal uso, sobrepeso de libros, etc., por tal motivo recomendamos una protección de 4.
+
+con respecto a la norma NEMA, el producto puede ser usado para propósitos generales, es decir no será sometido a trabajos específicos de alto riesgo de avería para los sistemas electrónicos ,por lo tanto recomendamos la norma NEMA1 o NEMA2
+
+### nuestro producto: IP334 -NEMA2
 
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autoprestamo.PNG)
-### producto: Hybrid Selfcheck 1000 (Máquina Autopréstamo), de SAG ingeniería. 
+
+
 
 
 
