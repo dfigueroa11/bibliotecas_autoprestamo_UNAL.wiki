@@ -159,6 +159,10 @@ Existen dos grupos de normas, las normas que se enfocan en el diseño de la PCB 
 - 7351 Generic Requirements for Surface Mount Design and Land Pattern Standard
 - 2252 Design Guide For Rf/microwave Circuit Boards
 - 2251 Design Guide for the Packaging of High Speed Electronic Circuits
+La más usada es la IPC 2221, esta define los requisitos generales para
+el diseño de PCB y algunos aspectos de ensamble de tarjetas electrónicas, principios y
+recomendaciones, incluye el montaje o ensamble de los componentes, tipo THT o de
+huecos pasantes, de superficie SMT. 
 
 ### Las normas IPC enfocadas a la fabricación
 
@@ -187,3 +191,5 @@ Existen dos grupos de normas, las normas que se enfocan en el diseño de la PCB 
 [8]Normativas vigentes en Colombia(s. f.). https://ekosolv.com/normativas/
 
 [9]¿Que son las normas IPC?. https://blog.330ohms.com/2021/06/11/que-son-las-normas-ipc/
+
+[10](s. f.). |Normas IPC|Certificación|ALDELTA - Normas Diseño de PCB, certificación IPC electrónica, ensayos EMC. https://www.aldeltatec.com/wp-content/uploads/2016/02/Guia-basica-normas-para-PCB-PARTE1.pdf
