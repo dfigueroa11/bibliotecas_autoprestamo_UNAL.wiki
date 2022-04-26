@@ -41,7 +41,7 @@ Las bandas ISM se establecieron por primera vez en la Conferencia Internacional 
 
 normas RESOLUCIÓN 711 DE 2016 (octubre 11),AGENCIA NACIONAL DEL ESPECTRO
 
-### Bandas ICM
+### Bandas ISM
 
 Funcionamiento de equipos o de instalaciones destinados a producir y utilizar, en un espacio reducido, energía radioeléctrica con fines industriales, científicos y médicos, domésticos o similares, con exclusión de todas las aplicaciones de telecomunicación.
 
