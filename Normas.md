@@ -14,6 +14,9 @@ La Asociación Nacional de Fabricantes Eléctricos (NEMA) de EE. UU. proporciona
 
 imagen tomada de [2]
 
+## para nuestro prototipo:
+
+acorde 
 
 
 
