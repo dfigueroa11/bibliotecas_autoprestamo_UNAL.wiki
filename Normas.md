@@ -172,6 +172,35 @@ huecos pasantes, de superficie SMT.
 - JSTD 001 Requirements for Soldered Electrical and Electronic Assemblies.
 - 7711/21 Rework, Modification and Repair of Electronic Assemblies
 
+## Diseño de la PCB
+Para poder hacer el análisis del diseño de la PCB, se tiene en cuenta:
+### PCB de una única capa
+Empezamos por la estructura de una PCB de una única capa, llamadas así porque tiene una única capa exterior de cobre. Si obviamos la capa de pintura superficial (silkscreen) la estructura interna de una PCB de una capa podría ser la siguiente.
+
+![image](https://user-images.githubusercontent.com/70990883/165231917-bafb70f6-49f3-4bae-a8a2-7b8c3df8d804.png)
+
+Donde se ha representado el sustrato, la capa de cobre, y la capa de laca (Soldermask). Encontraréis representaciones similares en los programas de diseño de PCB y en las páginas de fabricantes para representar la estructura interna de la PCB que vamos a diseñar o comprar.
+
+No obstante, en el proceso de fabricación de la PCB se elimina parte de la capa de cobre para configurar las pistas del circuito y, posteriormente, se aplicaría la Soldermask. Por lo que realmente una representación más acertada de la PCB final sería algo así.
+
+![image](https://user-images.githubusercontent.com/70990883/165232141-24cf303a-303f-46c0-ad44-299033a3284d.png)
+
+El espesor del sustrato suele ser entre 0.8 y 1.6mm. Existen varios materiales posibles, siendo habitual la fibra de vidrio con una resina epóxica. Frecuentemente veréis la designación FR4 para referirse al sustrato. Esto no denomina el material propiamente, si no que cumple un estándar NEMA, e indica que es retardante de llama (Flame Resistant)
+
+### PCB de dos capas
+Si en lugar de tener cobre en una de las caras del sustrato, tenemos capas de cobre en ambas lados del sustrato obtenemos una PCB de dos capas. En este caso, nuestra representación 'estándard' de la estructura interna de la PCB sería la siguiente.
+
+![image](https://user-images.githubusercontent.com/70990883/165232333-855cde40-187a-4317-8d93-f4a09cb3434d.png)
+
+Tener dos capas tiene la ventaja evidente de tener el doble de superficie, por que tenemos dos caras para hacer circuitos. Lo que se traduce en una PCB más pequeña para el mismo circuito eléctrico. Pero la mayor ventaja es que con dos capas podemos evitar cruzamientos. Imaginad el siguiente ejemplo, donde cuatro puntos tienen que conectarse con otros cuatro, pero los dos del medio están "cruzados".
+
+### PCB de más de dos capas
+Por último y terminando, existen PCB de muchas más capas. Hay formatos de PCB de 4, 8, 16, hasta 64 capas. Para ello, las capas adicionales son capas internas, dentro de capas intermedias de sustrato. Las capas intermedias habitualmente tienen menos espesor que las del exterior. Además, pueden soportar menos corrientes porque disipan peor el calor.
+
+![image](https://user-images.githubusercontent.com/70990883/165232742-e0955478-a913-4d40-83c9-cfa9c73c1a49.png)
+
+Tener más capas permite hacer circuitos muy complejos en un espacio mucho menor. Sin embargo, su diseño y fabricación también es considerablemente más complejo. Sin embargo, de momento, las PCB de más de dos capas son sustancialmente más caras que las de dos capas. Por tanto, nos centraremos en las de dos capas.
+
 ## Referencias
 
 [1]log de TelecOcable: actualidad en cables y conexión electrónica. 2022. ¿Qué es IP? ¿Qué es nema? | TelecOcable Blog. [online] Available at: <https://www.telecocable.com/blog/que-es-ip-que-es-nema/843> [Accessed 26 April 2022].
@@ -193,3 +222,5 @@ huecos pasantes, de superficie SMT.
 [9]¿Que son las normas IPC?. https://blog.330ohms.com/2021/06/11/que-son-las-normas-ipc/
 
 [10](s. f.). |Normas IPC|Certificación|ALDELTA - Normas Diseño de PCB, certificación IPC electrónica, ensayos EMC. https://www.aldeltatec.com/wp-content/uploads/2016/02/Guia-basica-normas-para-PCB-PARTE1.pdf
+
+[11]Qué son las capas de una PCB. (s. f.). Luis Llamas. https://www.luisllamas.es/que-son-las-capas-de-una-pcb/
