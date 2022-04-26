@@ -59,6 +59,26 @@ Funcionamiento de equipos o de instalaciones destinados a producir y utilizar, e
 
 ### CONDICIONES TÉCNICAS Y OPERATIVAS PARA LA UTILIZACIÓN DE DISPOSITIVOS DE RADIOCOMUNICACIÓN DE CORTO ALCANCE Y BAJA POTENCIA
 
+Con el fin de evitar posibles interferencias a comunicaciones radioeléctricas sensibles tales como radionavegación aeronáutica, radioastronomía, operaciones de búsqueda y rescate y comunicaciones móviles, entre otras, los dispositivos de radiocomunicaciones de corto alcance y baja potencia (RCA) no podrán funcionar en las bandas descritas en la siguiente tabla, a excepción de emisiones no esenciales.
+
+
+|0.09 - 0.11|	0.495 - 0.505|	2.1735 - 2.1905	|4.125 - 4.128|
+|4.17725 - 4.17775|	4.20725 - 4.20775|	6.215 - 6.218|	6.26775 - 6.26825|
+|6.31175 - 6.31225|	8.291 - 8.294|	8.362 - 8.366|	8.37625 - 8.38675|
+|8.41425 - 8.41475|	12.29 - 12.293|	12.51975 - 12.52025|	12.57675 - 12.57725|
+|13.36 - 13.41|	16.42 - 16.423	|16.69475 - 16.69525	|16.80425 - 16.80475|
+|25.5 - 25.67|	37.5 - 38.25|	54 - 72|	73 - 74.6|
+|74.8 - 75.2|	76 - 88	|108 - 121.94|	123 - 138|
+|149.9 - 150.05	|156.52475 - 156.52525|	156.7 - 156.9	|162.0125 - 167.17|
+|167.72 - 173.2|	174 - 216|	240 - 285|	322 - 335.4|
+|399.9 – 410|	450 - 849|	851 - 915	|935 - 936.125|
+|939 – 1240|	1300 - 1626.5|	1645.5 - 1646.5|	1660 - 1780|
+|1850 – 1990|	2050 - 2180|	2200 - 2400|	2483.5 - 2900|
+|3260 - 3267	|3300 - 4400|	4500 - 5150|	5350 - 5460|
+|7250 – 7750|	8025 - 8500|	9000 - 9200|	9300 - 9500|
+|10600 – 12700|	13250 - 13400|	14470 - 14500	|15350 - 16200|
+|17700 – 21400|	22010 - 23120|	23600 - 24000	|31200 - 31800|
+
 
 
 ## Referencias
