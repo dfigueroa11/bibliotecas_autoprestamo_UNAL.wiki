@@ -29,7 +29,15 @@ El módulo RC522 es Lector-Grabador RFID 13.56MHz, posee comunicación SPI lo qu
 
 ## Opciones de teclado
 
-Para la autenticación Biométrica contamos con dos principales opciones, la prim
+Para la autenticación Biométrica contamos con dos principales opciones, la primera consiste en la fabricación de un teclado matricial que nos permita tener diferentes configuraciones alfanuméricas para el ingreso de la información requerida por el sistema de la base de datos.
+
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/keypad.PNG)
+
+Nuestra segunda opción es el uso de un teclado conectado al puerto serial, de tal manera que podamos obtener la información a través de lo que el usiaro digite, como ventaja de esta opción es que se puede aprovechar tecnología ya existente.
+
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/USB.PNG)
+
+Pruebas: hasta el momento hemos realizado pruebas pero no han sido exitosas por alguno problemas de conexión, pero continuamos realizando avances en el tema, pues se pueden tomar proyectos específicos para esto.
 
 
 
