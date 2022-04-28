@@ -60,7 +60,6 @@ Dentro de las especificaciones físicas se encuentra que el sistema debe hacer u
 
 - Lectores RFID
 - Desensibilizador de bandas magnéticas
-- Material acero de la estación de autopréstamo
 - Indicadores visuales como orientación en las partes de identificación del usuario y donde poner el libro 
 - Seguridad del sistema (No hay acceso a la estructura interna de la maquina, solo con una llave o detector de credencial)
 - Conexión eléctrica o alimentación de energía
@@ -72,8 +71,16 @@ Dentro de las especificaciones eléctricas, el sistema deberá cumplir con:
 - Comunicaciones con los lectores a la salida
 - Normas de diseño PCB para evitar cortos circuitos
 
-Por último, lo que respecta a las especificaciones legales y éticas, se tendran presente:
+Por último, lo que respecta a las especificaciones legales y éticas, se tendrán presente:
 - La Ley de protección de datos
-- El cumplimiento de normas: CE(normatividad seguridad europea), RCM(Norma SAE JA1011 de mantenimiento centrada en la fiabilidad), ETSI(Instituto europeo de normas de telecomunicaciones), FCC(Comisión federal de comunicaciones, encargada de establecer límites en las frecuencias), ADA(Norma de accesibilidad de personas con discapacidad), DDA, ETL(certificación de seguridad eléctrica) , todas estas normas son las que tienen las maquinas de autoprestamo que actualmente son utilizadas:
+- El cumplimiento de normas: CE(normatividad seguridad europea), RCM(Norma SAE JA1011 de mantenimiento centrada en la fiabilidad), ETSI(Instituto europeo de normas de telecomunicaciones), FCC(Comisión federal de comunicaciones, encargada de establecer límites en las frecuencias), ADA(Norma de accesibilidad de personas con discapacidad), DDA, ETL(certificación de seguridad eléctrica) , todas estas normas son las que tienen las maquinas de autoprestamo que actualmente son utilizadas.
+
+Cabe resaltar que se realizaron cambios en el alcance del proyecto, teniendo en cuenta que se busca hacer un sistema piloto, así que las bases de datos serán creadas por el sistema de información con información de los estudiantes del curso como usuarios, así no se tendría la comunicación con el sistema de información de bibliotecas o tener que extraer toda la información de la tarjeta TIUN, se usaría la información de las bases de dato asociadas a una serie de numero y letras que se comportan como identificación para cada uno de los libros y usuarios. Además de esto se realizan los siguientes cambios:
+- Comunicación y extracción de la información de las bases de datos del sistema.
+- La segunda comprobación de identidad del usuario se realiza por medio de la clave institucional.
+- Interfaz de usuario con el uso de pantalla y teclado
+- La conexión eléctrica y la alimentación del sistema debe tener seguridad ante errores del usuario
+- Los procesos donde es participe el usuario, deben ser intuitivos para la fácil ejecución de las tareas.
+- Se tienen en cuenta las normas de Reciclaje de dispositivos eléctricos y electrónicos.
 
 
