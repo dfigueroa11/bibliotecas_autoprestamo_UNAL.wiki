@@ -39,7 +39,7 @@ Nuestra segunda opción es el uso de un teclado conectado al puerto serial, de t
 
 Pruebas: hasta el momento hemos realizado pruebas pero no han sido exitosas por alguno problemas de conexión, pero continuamos realizando avances en el tema, pues se pueden tomar proyectos específicos para esto.
 
-
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/reclado_prueba.jpeg)
 
 [1] A3m.eu. 2022. ¿Qué es una tarjeta MIFARE? Fabricación y venta a precios de descuento. [online] Available at: <https://a3m.eu/es/tarjeta-mifare> [Accessed 28 April 2022].
 
