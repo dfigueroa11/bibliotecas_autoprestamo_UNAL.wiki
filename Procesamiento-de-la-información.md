@@ -25,7 +25,7 @@ El microcontrolador será el encargado de recibir, procesar y manipular la infor
 
 ![Referencia](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.formacionprofesional.info%2Flos-modulos-esp32-y-lora-mas-vendidos%2F&psig=AOvVaw1jBdXjaZBCsjzVAEg_XZ78&ust=1650600058190000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCJj3u8SipPcCFQAAAAAdAAAAABAJ)
 
-### Distribución de recursos de la ESP32
+### Distribución de recursos de la Onion Omega 2
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/Omega2.png)
 
