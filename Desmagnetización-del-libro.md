@@ -54,6 +54,19 @@ Esta aproximación posee ventajas en cuanto a que se puede generar un tren con l
 <\p>
 
 
+La bobina que se observa en el indicador 8, por lo general es un solenoide redondo que como requisito principal pueda generar un campo magnético sustancialmente uniforme en su interior. Dicho campo magnético cambiará en amplitud y polaridad según un perfil de pulsos de corriente generados por la unidad de control, donde se alteran factores como ancho de pulso, frecuencia, ciclo útil, etc. Con el fin de alcanzar una intensidad de campo objetivo dependiendo del elemento al que estuviera adherida la banda de seguridad (que por ejemplo sería mayor en caso de tratar con libros o ropa y menor para cintas magnéticamente grabadas). Aquí se nota además el componente 11, el cual es un sensor de campo, que permitiría una realimentación a la unidad de control y con ello ajustar automáticamente la salida de campo magnético en caso de ser necesario.
+Desde un punto de abstracción más detallado, se tiene un diagrama de bloques específico como el que se observa a continuación:
+
+<p align="center">
+<img width= "400" alt="Diagrama_de_bloques_1" src="https://user-images.githubusercontent.com/85375999/165691548-0e3aa22c-8df5-46df-a17e-104810aaae69.png">
+<\p>
+
+Aquí se observa en el punto 13, algún tipo de interfaz mediante la cual el usuario pueda interactuar con el dispositivo, sea una pantalla con teclado y mouse o cualquier otra entrada, tal que se puedan configurar los parámetros que controle el procesador. 
+Se recomienda que dicho procesador sea de arquitectura RISC (Reduced instruction Set Computer) o CISC (Complex instruction Set Computer), que además puede ser acompañado de memorias de tipo no volátil, volátil o hasta extraíble en caso de que se quiera guardar parámetros de mediciones, instrucciones, estructuras de datos, entre otros. Este procesador es el encargado de controlar la unidad de manejo de corriente, la cual generará la señal de salida para energizar la bobina y general el campo magnético. Dicha unidad está conformada como se observa en la siguiente figura:
+
+
+
+
 
 ## Referencias
 
