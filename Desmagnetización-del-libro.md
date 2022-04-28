@@ -3,7 +3,7 @@
 
 
 
-En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente image, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
+En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente imagen, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
 
 <p align="center">
 <img width="400" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
@@ -15,6 +15,22 @@ Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los 
 <img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
 <\p>
  
+## Materiales Magnéticos
+
+Las etiquetas magnéticas consisten en una delgada tira magnética suave, en su mayoría una aleación amorfa, que actúa como sensor y un imán de polarización semiduro para fines de activación y desactivación.
+
+<p align="center">
+<img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/43285046/165708257-1b38b0af-db25-4929-a835-1d5999bb5d9e.png">
+<\p>
+
+Al hacer coincidir sus dimensiones, composición química y tratamiento térmico, el material magnético blando recibe un comportamiento de magnetización diseñado específicamente
+
+<p align="center">
+<img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/43285046/165709124-53a5d80f-f1f0-4423-8277-c877517cfec3.png
+">
+<\p>
+
+
 ## Máquinas desmagnetizadoras
 
 Luego de revisar ampliamente el principio de funcionamiento de las cintas anti robo se procede a investigar sobre el método utilizado para magnetizarlas y desmagnetizarlas. 
