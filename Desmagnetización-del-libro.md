@@ -1,21 +1,6 @@
 ## Principio de funcionamiento de las cintas
 
-
-
-
-En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente imagen, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
-
-<p align="center">
-<img width="400" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
-<\p>
-
-Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los libros [2].
-
-<p align="center">
-<img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
-<\p>
- 
-## Materiales Magnéticos
+# Materiales Magnéticos
 
 Las etiquetas magnéticas consisten en una delgada tira magnética suave, en su mayoría una aleación amorfa, que actúa como sensor y un imán de polarización semiduro para fines de activación y desactivación.
 
@@ -35,6 +20,23 @@ Los requisitos de la tira magnética semidura son básicamente los mismos para a
 La etiqueta armónica hace uso de las características no lineales del bucle BH, es decir, la dependencia del campo magnético de la permeabilidad. Por lo tanto, cuando se excita con un campo magnético sinusoidal H con una frecuencia f0 (normalmente en el rango de 50 Hz a algunos kHz), la tira del sensor magnético blando responde con un cambio periódico de inducción B que contiene una distribución característica de frecuencias armónicas: La unidad de detección analiza la tensión inducida en la antena del receptor y activa la alarma si se supera un determinado nivel de armónicos y/o si se reconoce una relación específica de determinados armónicos. La no linealidad más básica común a todos los tipos de bucles BH se da cuando el bucle se convierte en saturación ferromagnética. La permeabilidad luego cambia de valores relativamente altos en la parte central del bucle BH a valores cercanos a uno cuando el material está saturado.
 
 En última instancia, el factor de desmagnetización no es solo una clave para optimizar el contenido armónico, sino también la clave para encender y apagar el sensor. Para ello, las etiquetas contienen unas pocas piezas de un material magnético semiduro junto al material del sensor. Cuando se magnetiza, su campo errante satura localmente el material magnético blando, rompiéndolo en varias piezas cortas. El factor de desmagnetización de estas piezas cortas es casi dos órdenes de magnitud superior al de la tira larga. Como consecuencia, el campo AC no puede saturar el sensor y solo barre la parte lineal del bucle BH que no da una respuesta armónica.
+
+
+
+# Cintas anti robo usadas en los libros
+
+En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente imagen, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
+
+<p align="center">
+<img width="400" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
+<\p>
+
+Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los libros [2].
+
+<p align="center">
+<img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
+<\p>
+ 
 
 ## Máquinas desmagnetizadoras
 
