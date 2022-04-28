@@ -2,6 +2,12 @@
 
 Para la autenticación del usuario, se usará como primer elemento el cané que cada estudiante tiene, seguido de un requerimiento a la base de datos, donde se realizará validación por teclado, esta conexión se realizará a través de comunicación serial. 
 
+Actualmente el sistema funciona de esta manera:
+
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autenticación.jpg)
+
+para ingresar a cuenta se pude usuario.
+
 ### Tarjeta MIFARE
 
 La tarjeta MIFARE es una tarjeta con chip de tecnología RFID 13.56Mhz 1K o 4K Entre las tarjetas RFID, la tarjeta MIFARE ® 13,56Mhz muestra el precio más económico. Pionera en la tecnología RFID en tarjetas de plástico, esta tarjeta MIFARE se usa ampliamente en sistemas de control de acceso, sistemas de transporte y fidelización.  La tarjeta MIFARE es la apuesta segura para administrar el acceso a  instalaciones.[1]
