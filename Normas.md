@@ -208,6 +208,9 @@ Estas directrices dadas por la Comisión Internacional sobre Protección contra 
 
 Las Figuras 1 y 2 proporcionan representaciones gráficas de los valores del nivel de referencia ocupacional y del público en general para duraciones prolongadas de exposición (≥6 min).
 
+![image](https://user-images.githubusercontent.com/43285046/165701034-4e520b30-3b55-4678-a20d-47c9232fcf46.png)
+
+![image](https://user-images.githubusercontent.com/43285046/165701473-5dc424fe-dbbf-4154-8451-8fa3b1eaecb1.png)
 
 
 ## Referencias
