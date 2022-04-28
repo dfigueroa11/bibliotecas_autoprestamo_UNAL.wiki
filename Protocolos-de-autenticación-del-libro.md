@@ -1,6 +1,10 @@
 ## Protocolos de autenticación de Libro 
 
-Para validar los datos como autor, fecha, edición 
+Para validar los datos como autor, fecha, edición y otros datos
+
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/biblioteca.PNG)
+
+de esta forma se puede relacionar el inventario, con cada una de  las etiquetas, nuestro sistema pretende almacenar esta información en la base de datos central y hacer un requerimiento, cada vez que se detecte el libro, para saber si puede ser prestado o no, o si el usuario lo quiere retonar
 
 Actualmente la biblioteca tiene estas etiquetas:
 
@@ -16,7 +20,7 @@ Actualmente la biblioteca tiene estas etiquetas:
 |Los ciclos de programación|	100.000 ciclos|
 |Anti-colisión de la	Soporte de múltiples etiquetas de lectura|
 
-Como es un protocolo más costo y el lector supera los costos para realizar un proprtipado con el mismo módulo 522, se usará una etiqueta diferente:
+Como es un protocolo más costo y el lector supera los costos para realizar un prototipado con el mismo módulo 522, se usará una etiqueta diferente, pero que cumple con las condiciones de lectura de un RFID, sin embargo es de aclara que para un proyecto de implementación física, se debe cambiar este lector por los mismo protocolos de la etiqueta:
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/slb01_2.jpg)
 
