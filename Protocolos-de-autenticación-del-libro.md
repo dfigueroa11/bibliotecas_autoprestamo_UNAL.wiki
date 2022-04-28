@@ -4,9 +4,9 @@ Para validar los datos como autor, fecha, edición y otros datos
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/biblioteca.PNG)
 
-de esta forma se puede relacionar el inventario, con cada una de  las etiquetas, nuestro sistema pretende almacenar esta información en la base de datos central y hacer un requerimiento, cada vez que se detecte el libro, para saber si puede ser prestado o no, o si el usuario lo quiere retonar
+de esta forma se puede relacionar el inventario, con cada una de  las etiquetas, nuestro sistema pretende almacenar esta información en la base de datos central y hacer un requerimiento, cada vez que se detecte el libro, para saber si puede ser prestado o no, o si el usuario lo quiere retornar
 
-Actualmente la biblioteca tiene estas etiquetas:
+Actualmente la biblioteca tiene estas etiquetas: [1]
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/libro.jpg)
 
@@ -32,3 +32,5 @@ Protocolo| ISO14443 e ISO15693|
 Chipset| Ultralight,  Classic 1K, I.CODE SLI.|
 Temperatura| -10ºC ∼ 50ºC.|
 Dimensiones| 45mm x 25mm.|
+
+[1] Spanish.alibaba.com. 2022. Iso15693 Pegatina Para Libros De Gestión De Mantenimiento. [online] Available at: <https://spanish.alibaba.com/product-detail/Iso15693-Sticker-for-Books-Management-Self-1600097290592.html> [Accessed 28 April 2022].
