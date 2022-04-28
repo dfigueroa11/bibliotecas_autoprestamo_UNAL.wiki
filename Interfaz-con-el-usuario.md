@@ -15,7 +15,17 @@ Como regla general la totalidad del sistema inteligente, ha adoptado el protocol
 
 ## Pantalla
 
-Este  módulo  consta de una pantalla LCD que nos permitirá desplegar imágenes, programar gráficos, textos, colores.
+Para este prototipo no necesitamos mostrar mucha información en la parte gráfica, por restricciones presupuestales y por recursos de procesamiento se hemos determinado algunos mínimos para esta pantalla, las características de este prototipo debe ser:
+
+- Mostrar las instrucciones que el usuario debe seguir,
+- Servir como interfaz gráfica al momento de autenticación.
+- Confirmar o denegar el préstamo o devolución.
+- Informar al usuario cuando en proceso ha terminado o cuando ha terminado.
+- alimentación entre 3.3 -5 V
+- protocolos, paralelo, SPI,
+- resolución mínima de 2"
+
+Con estas consideraciones exploramos la posibilidad de usar el módulo SHIELD DISPLAY LCD TFT 2.4" TÁCTIL, este  módulo  consta de una pantalla LCD que nos permitirá desplegar imágenes, programar gráficos, textos, colores.
 
 -	Voltaje de operación: 5 VDC
 -	Controlador gráfico (driver): R61505 
@@ -37,4 +47,7 @@ Este  módulo  consta de una pantalla LCD que nos permitirá desplegar imágenes
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla.jpg)
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla_2.jpeg)
+
+
+[1] Naylamp Mechatronics - Perú. 2022. Shield Display LCD TFT 2.4" táctil. [online] Available at: <https://naylampmechatronics.com/ardusystem-shields/171-shield-display-lcd-tft-24-tactil.html> [Accessed 28 April 2022].
 
