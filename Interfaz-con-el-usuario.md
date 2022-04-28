@@ -1,5 +1,11 @@
 # Comunicación con el sistema de información
 
+Una de las principales características de los sistemas inteligentes es la conexión con los sistemas de información, el usuario de la biblioteca, requiere acceder al sistema central de datos que contiene, el usuario debe acceder a:
+
+- su cuenta en el sistema nacional de bibliotecas.
+- validación biométrica.
+- estado actual del libro.
+- autorización para devolver el libro o para pedirlo prestado si se encuentra disponible.
 
 ### Lenguaje Machine to machine: protocolo MQTT
 
