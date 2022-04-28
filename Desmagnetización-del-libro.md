@@ -3,6 +3,14 @@
 
 
 
+En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente image, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
+
+<img width="500" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
+
+Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los libros [2].
+
+<img width="779" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
+
 ## Máquinas desmagnetizadoras
 
 Luego de revisar ampliamente el principio de funcionamiento de las cintas anti robo se procede a investigar sobre el método utilizado para magnetizarlas y desmagnetizarlas. 
@@ -37,3 +45,4 @@ Para el caso de la activación de la etiqueta se utiliza el mismo circuito, pero
 
 [1] DUAL AXIS MAGNETIC FIELD DEVICE FOR CHANGING STATUS OF EAS MARKER, A. BELKA,M.
 Saint Paul, (2002, 04 09). Patente WO 2002/103650. [online]. available on: [https://www.lens.org/images/patent/EP/1399901/B1/EP_1399901_B1.pdf](https://www.lens.org/images/patent/EP/1399901/B1/EP_1399901_B1.pdf)
+[2] MARKERASSEMBLYFORUSEWITHAN ELECTRONICARTICLESURVELLANCE SYSTEM, NormanL.Koning,St.Paul,Minn., (1992 09 01). Patente 5,331,313. [online]. available on: [https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf](https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf)
