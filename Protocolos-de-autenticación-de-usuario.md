@@ -6,7 +6,7 @@ Actualmente el sistema funciona de esta manera:
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autenticación.PNG)
 
-para ingresar a cuenta se pude usuario.
+para ingresar a cuenta se pude usuario. Sin embargo nuestro sistema pretende como función ofrecer alternativa de lectura de carné. 
 
 ### Tarjeta MIFARE
 
