@@ -29,23 +29,38 @@ Como se mencionó antes, las etiquetas están compuestas de una capa magnética 
 
 Así pues para distintos valores de campo magnético remanente en la capa magnética, y por ende distintos campos de polarización, la capa magnetostrictiva tendrá distintas frecuencias de resonancia, tal como se ve en la siguiente imagen [4]. 
 
+<p align="center">
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 47 20 a m" src="https://user-images.githubusercontent.com/47487793/165755318-782a123a-65d0-4961-bf5b-99fbbda9f30b.png">
+<\p>
+
 
 De esta forma dependiendo del estado de la capa magnética la etiqueta es sensible a distintas frecuencias, por lo que si por ejemplo el detector opera a 58 kHz (frecuencia típica de operación de estos sistemas de vigilancia) y el campo de polarización es de alrededor de 6.5 Oe la etiqueta es detectada. Si por el contrario el campo de polarización es muy bajo, la frecuencia de resonancia del material sensible aumenta y por ende no responde a la señal de excitación de 58 kHz. Estos dos escenarios se pueden ver en la siguiente imagen [4]. 
 
+<p align="center">
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 53 17 a m" src="https://user-images.githubusercontent.com/47487793/165756472-ee74a7e8-e368-42c2-8749-987986cd206d.png">
+<\p>
+
+
 
 
 ### Esquema de detección de las etiquetas
 
 En la siguiente figura se pede observar el esquema básico de detección que utilizan los sistemas con etiquetas asusto-magnéticas. Claramente se ve como el sistema consta de una antena emisora, que emite una portadora de 58 kHz (tipicamente) modulada por una serie de pulsos cuadrados con un tiempo de repetición de aproximadamente 10ms. Del otro lado hay una antena receptora que recibe la señal del emisor y de las etiquetas (si están presentes y activadas). En tres las dos antenas es esencial un circuito de sincronización que permite que la antena receptora (y su circuito asociado) capture la señal en los periodos en los que la antena emisora no está emitiendo [4]. 
 
+<p align="center">
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 8 05 51 a m" src="https://user-images.githubusercontent.com/47487793/165758704-ade4a8ca-f415-43aa-bada-8278a7c48694.png">
+<\p>
+
+
 
 En cuanto a la señal recibirá por la antena receptora y la forma en que se determina la presencia o ausencia de una etiqueta activa, se utiliza un esquema de detección basado en 2 ventanas de observación, tal como se ve en la siguiente figura. Como se ve en la figura, cuando existe alguna etiqueta activa luego de que el transmisor termina de emitir aun existe una señal (proveniente de la etiqueta), dicha señal decrece exponencialmente, por los que al evaluar los niveles de señal en en la primera ventana y en la segunda ventana se puede determinar si existe la presencia de una etiqueta activa [4].
 
  
+<p align="center">
 <img width="700" alt="Captura de Pantalla 2022-04-28 a la(s) 8 12 33 a m" src="https://user-images.githubusercontent.com/47487793/165760028-7c6621bf-10d6-4cab-85a5-f1888362be61.png">
+<\p>
+
+
 
 Cabe destacar que el uso de 2 ventanas permite mejorar el la tasa de falsos positivos, ya que si por ejemplo existe una señal de ruido constante, en la ventana 1 y 2 se va a detectar esta señal, pero como en ambas ventanas la señal es de la misma intensidad se puede deducir que la señal no es producto de una etiqueta, pues no se tiene el comportamiento exponencial propio de las etiquetas, caracterizado por un nivel de señal más bajo en la segunda ventana de observación [4].
 
@@ -160,13 +175,20 @@ Cabe añadir, que el procesador determina la magnitud de la corriente pico a apl
 
 A continuación se puede ver el interior de las máquinas que se están usando actualmente en la biblioteca para desmagnetizar y magnetizar las cintas de los libros. En la primera imagen se puede ver como a la izquierda está el circuito de potencia y alimentación del dispositivo, que consta de un transformador y un par de rectificadores de onda completa, uno para los circuitos de control (baja potencia) y otro para el circuito desmagnetizador (alta potencia). A la derecha se puede ver una placa que por un lado implementa todo el circuito de control del dispositivo, y más a la derecha el circuito de potencia que activa la bobina. Dicho circuito de potencia consta de 4 Mosfet y 4 diodos principalmente, por lo que se intuye que es un puente H como el visto anteriormente. 
 
+<p align="center">
 <img width= "500" alt="maquina actual" src="https://user-images.githubusercontent.com/47487793/165763474-25ac3dea-5659-4728-863c-061ece8be906.png">
+<\p>
+
+
 
 
 Por último se puede observar la bobina que utiliza la máquina para crear el campo magnético, esta se encuentra justo al respaldo de la carcasa en donde deben ir los libros.
 
-
+<p align="center">
 <img width= "500" alt="maquina actual - bobina" src="https://user-images.githubusercontent.com/47487793/165763461-a6949581-e3ea-4ac6-9caa-b8a69f63ebdb.png">
+<\p>
+
+
 
 
 
