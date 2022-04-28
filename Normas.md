@@ -211,7 +211,9 @@ Las Figuras 1 y 2 proporcionan representaciones gráficas de los valores del niv
 ![image](https://user-images.githubusercontent.com/43285046/165701034-4e520b30-3b55-4678-a20d-47c9232fcf46.png)
 
 ![image](https://user-images.githubusercontent.com/43285046/165701473-5dc424fe-dbbf-4154-8451-8fa3b1eaecb1.png)
+Imágenes recuperadas de [12]
 
+Se recomienda realizar un barrido de frecuencias y comprobar que en ningún caso la exposición sea mayor a los datos de referencia. No seguir estas recomendaciones podría traer consecuencias físicas como por ejemplo, el aumento de la temperatura corporal, adicionalmente se encuentra en estudio la conexión entre la exposición prologada a campos superiores a los niveles de referencia con el desarrollo de células cancerígenas.
 
 ## Referencias
 
@@ -236,3 +238,5 @@ Las Figuras 1 y 2 proporcionan representaciones gráficas de los valores del niv
 [10](s. f.). |Normas IPC|Certificación|ALDELTA - Normas Diseño de PCB, certificación IPC electrónica, ensayos EMC. https://www.aldeltatec.com/wp-content/uploads/2016/02/Guia-basica-normas-para-PCB-PARTE1.pdf
 
 [11]Qué son las capas de una PCB. (s. f.). Luis Llamas. https://www.luisllamas.es/que-son-las-capas-de-una-pcb/
+
+[12]GUIDELINES FOR LIMITING EXPOSURE TO ELECTROMAGNETIC FIELDS (100 kHz to 300 GHz). HEALTH PHYS 118(5): 483–524; 2020
