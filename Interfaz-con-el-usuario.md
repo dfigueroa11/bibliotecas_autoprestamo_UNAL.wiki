@@ -53,6 +53,7 @@ Para verificar la usabilidad con el usuario, probamos el módulo con un Arduino 
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla_2.jpeg)
 
+Se ha considerado utilizar una pantalla que se conecte directamente a la ESP32 y que no tenga un procesador de respaldo.
 
 [1] Naylamp Mechatronics - Perú. 2022. Shield Display LCD TFT 2.4" táctil. [online] Available at: <https://naylampmechatronics.com/ardusystem-shields/171-shield-display-lcd-tft-24-tactil.html> [Accessed 28 April 2022].
 
