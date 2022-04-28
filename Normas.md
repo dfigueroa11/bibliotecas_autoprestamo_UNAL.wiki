@@ -1,3 +1,4 @@
+Para poder hacer un diseño acorde con las aplicaciones en las que se vera involucrado el dispositivo, se hace necesario conocer las restricciones o limitaciones que puede tener el mismo en el momento en el que sale al mercado como un dispositivo que cumple con todas las especificaciones de seguridad para interacción con el usuario y con el entorno, así que a continuación se explican algunas de las normas o restricciones a tener en cuenta:
 ## Estándar de protección o sistema de clasificación de productos
 
  IP significa protección contra el ingreso y NEMA significa Asociación Nacional de Fabricantes Eléctricos. Tanto IP y NEMA son sistemas de clasificación de los productos que podrían estar expuestos a líquidos, lluvia, hielo, corrosión y contaminantes tales como polvo.[1]
