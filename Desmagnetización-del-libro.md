@@ -9,7 +9,7 @@ En particular las cintas más utilizadas en las librerías son bastante similare
 
 Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los libros [2].
 
-<img width="779" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
+<img width="500" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
 
 ## Máquinas desmagnetizadoras
 
