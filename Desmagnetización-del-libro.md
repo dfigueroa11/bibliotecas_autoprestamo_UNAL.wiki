@@ -5,12 +5,16 @@
 
 En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente image, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
 
-<img width="500" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
+<p align="center">
+<img width="400" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
+<\p>
 
 Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los libros [2].
 
-<img width="500" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
-
+<p align="center">
+<img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
+<\p>
+ 
 ## Máquinas desmagnetizadoras
 
 Luego de revisar ampliamente el principio de funcionamiento de las cintas anti robo se procede a investigar sobre el método utilizado para magnetizarlas y desmagnetizarlas. 
@@ -19,7 +23,9 @@ Al respecto fue posible encontrar información en la patente “DUAL AXIS MAGNET
 
 El dispositivo propuesto utiliza un par de bobinas Helmholtz para generar el campo magnético necesario, y ademas una bobina pseudo solenoidal de forma perpendicular para generar un campo magnético en ella otra dirección, tal como se ve en la siguiente figura, de esta forma se pueden desmagnetizar etiquetas sin importar la dirección de esta [1]. 
 
-<img width="500" alt="ejemplo_bobinas_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674575-510e1ec1-cc00-4b73-8341-bde9e6912258.png">
+<p align="center">
+<img width="400" alt="ejemplo_bobinas_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674575-510e1ec1-cc00-4b73-8341-bde9e6912258.png">
+<\p>
 
 Además la patente describe el tipo de campo al que se debe someter una cinta anti robo para activarla, este debe ser un  campo magnético oscilante que en un primer momento tenga una magnitud de 275 Gauss, y que esta decrezca exponencialmente hasta que el campo sea menor a la coercividad el material magnético, la envolvente debe ser tal que entre picos sucesivos haya una atenuación de entre 30 y 38% [1]. 
 
@@ -36,8 +42,16 @@ En cuanto al circuito propuesto en la patente es el que se puede ver a continuac
 Para el caso de la activación de la etiqueta se utiliza el mismo circuito, pero en vez de permitir que el tanque LC oscile, se enciende el SCR 232 y a travez de él se descarga el condensador, de esta forma se consigue un solo pulso positivo que logra activar la cinta anti robo [1].
 
 
-<img width="500" alt="ejemplo_circuito_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674571-20d6a429-30ee-457a-8bfa-5f5ca7cf6617.png">
+<img width="400" alt="ejemplo_circuito_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674571-20d6a429-30ee-457a-8bfa-5f5ca7cf6617.png">
 
+## Otra aproximación a un circuito desensibilizador
+
+Este segundo modelo de desensibilizador parte del mismo principio de funcionamiento que el anteriormente mencionado, pero con la ventaja de que se suprime el uso de un circuito RC.  A través de un procesador se pretende controlar una unidad de manejo que genere los pulsos de corriente necesarios para energizar una bobina, que es la encargada de suministrar el campo magnético para sensibilizar o desensibilizar las bandas de seguridad. Para que dicho procesador sea capaz de controlar la unidad de manejo de corriente, activará o desactivará de forma selectiva los elementos conmutadores que se encuentran en este. 
+Esta aproximación posee ventajas en cuanto a que se puede generar un tren con la cantidad de pulsos de corriente, y amplitudes necesarias según sea determinado por el usuario. Esto a su vez permitiría alterar la magnitud del campo aplicado y por tanto su uso en distintos ámbitos como el de artículos de ropa o los ya mencionados casetes. El diagrama de bloques general de esta implementación se observa en la imagen a continuación:
+
+<p align="center">
+<img width= "400" alt="Diagrama_de_bloques_1" src="https://user-images.githubusercontent.com/85375999/165690942-8e363bd4-614e-4abb-abbf-46cbbfddfab8.png">
+<\p>
 
 
 
