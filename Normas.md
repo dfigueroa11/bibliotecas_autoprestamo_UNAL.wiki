@@ -202,6 +202,14 @@ Por último y terminando, existen PCB de muchas más capas. Hay formatos de PCB 
 
 Tener más capas permite hacer circuitos muy complejos en un espacio mucho menor. Sin embargo, su diseño y fabricación también es considerablemente más complejo. Sin embargo, de momento, las PCB de más de dos capas son sustancialmente más caras que las de dos capas. Por tanto, nos centraremos en las de dos capas.
 
+## Directrices para limitar la exposición a campos electromagnéticos (100 kHz a 300 GHz)
+
+Estas directrices dadas por la Comisión Internacional sobre Protección contra la Radiación No Ionizante (ICNIRP) están destinadas a la protección de las personas expuestas a campos electromagnéticos de radiofrecuencia (CEM) en el rango de 100 kHz a 300 GHz, para así evitar los efectos adversos comprobados para la salud, los cuales están derivados de la exposición continua o discontinua tanto a corto como a largo plazo.
+
+Las Figuras 1 y 2 proporcionan representaciones gráficas de los valores del nivel de referencia ocupacional y del público en general para duraciones prolongadas de exposición (≥6 min).
+
+
+
 ## Referencias
 
 [1]log de TelecOcable: actualidad en cables y conexión electrónica. 2022. ¿Qué es IP? ¿Qué es nema? | TelecOcable Blog. [online] Available at: <https://www.telecocable.com/blog/que-es-ip-que-es-nema/843> [Accessed 26 April 2022].
