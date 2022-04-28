@@ -34,3 +34,5 @@ Temperatura| -10ºC ∼ 50ºC.|
 Dimensiones| 45mm x 25mm.|
 
 [1] Spanish.alibaba.com. 2022. Iso15693 Pegatina Para Libros De Gestión De Mantenimiento. [online] Available at: <https://spanish.alibaba.com/product-detail/Iso15693-Sticker-for-Books-Management-Self-1600097290592.html> [Accessed 28 April 2022].
+
+[2] Sigma Electrónica. 2022. SLB01 - Sigma Electrónica. [online] Available at: <https://www.sigmaelectronica.net/producto/slb01/> [Accessed 28 April 2022].
