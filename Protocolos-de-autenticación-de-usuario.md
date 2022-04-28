@@ -1,14 +1,14 @@
-## Protocolos de autentecación de Usuario
+## Protocolos de autenticación de Usuario
 
-Para la autenticación del usuario, se usará como primer elemento el cané que cada estudiante tiene, seguido de un requerimeinto a la base de datos
+Para la autenticación del usuario, se usará como primer elemento el cané que cada estudiante tiene, seguido de un requerimiento a la base de datos, donde se realizará validación por teclado, esta conexión se realizará a través de comunicación serial. 
 
 ### Tarjeta MIFARE
 
-La tarjeta MIFARE es una tarjeta con chip de tecnología RFID 13.56Mhz 1K o 4K Entre las tarjetas RFID, la tarjeta MIFARE ® 13,56Mhz muestra el precio más económico. Pionera en la tecnología RFID en tarjetas de plástico, esta tarjeta MIFARE se usa ampliamente en sistemas de control de acceso, sistemas de transporte y fidelización.  La tarjeta MIFARE es la apuesta segura para administrar el acceso a  instalaciones.[2]
+La tarjeta MIFARE es una tarjeta con chip de tecnología RFID 13.56Mhz 1K o 4K Entre las tarjetas RFID, la tarjeta MIFARE ® 13,56Mhz muestra el precio más económico. Pionera en la tecnología RFID en tarjetas de plástico, esta tarjeta MIFARE se usa ampliamente en sistemas de control de acceso, sistemas de transporte y fidelización.  La tarjeta MIFARE es la apuesta segura para administrar el acceso a  instalaciones.[1]
 
 ### lector de tarjeta 
 
-El módulo RC522 es Lector-Grabador RFID 13.56MHz, posee comunicación SPI lo que permite trabajar fácilmente con la mayoría de microcontroladores. Utiliza un sistema de modulación y demodulación para todo tipo de dispositivos pasivos RFID de 13.56MHz. El dispositivo maneja el ISO14443-A y soporta el algoritmo de encriptación Quick CRYPTO1 y MIFARE. El rango de detección de tags RFID es de aprox. 5-7cm
+El módulo RC522 es Lector-Grabador RFID 13.56MHz, posee comunicación SPI lo que permite trabajar fácilmente con la mayoría de microcontroladores. Utiliza un sistema de modulación y demodulación para todo tipo de dispositivos pasivos RFID de 13.56MHz. El dispositivo maneja el ISO14443-A y soporta el algoritmo de encriptación Quick CRYPTO1 y MIFARE. El rango de detección de tags RFID es de aprox. 5-7cm [2]
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/modulo-rfid-c522.jpg)
 
@@ -26,3 +26,13 @@ El módulo RC522 es Lector-Grabador RFID 13.56MHz, posee comunicación SPI lo qu
 -	Temperatura de almacenamiento: -40 a 85 grados centígrados
 -	Humedad relativa: 5% hasta 95 %
 -	La tasa de transmisión por defecto: 9600bps, velocidad de transferencia máxima : 1228800bps
+
+## Opciones de teclado
+
+Para la autenticación Biométrica contamos con dos principales opciones, la prim
+
+
+
+[1] A3m.eu. 2022. ¿Qué es una tarjeta MIFARE? Fabricación y venta a precios de descuento. [online] Available at: <https://a3m.eu/es/tarjeta-mifare> [Accessed 28 April 2022].
+
+[2]AV Electronics. 2022. Módulo NFC RFID RC522 - AV Electronics. [online] Available at: <https://avelectronics.cc/producto/modulo-rfid-rc522/> [Accessed 28 April 2022].
