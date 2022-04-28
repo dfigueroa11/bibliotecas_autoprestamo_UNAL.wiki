@@ -41,12 +41,13 @@ En cuanto al circuito propuesto en la patente es el que se puede ver a continuac
 
 Para el caso de la activación de la etiqueta se utiliza el mismo circuito, pero en vez de permitir que el tanque LC oscile, se enciende el SCR 232 y a travez de él se descarga el condensador, de esta forma se consigue un solo pulso positivo que logra activar la cinta anti robo [1].
 
-
+<p align="center">
 <img width="400" alt="ejemplo_circuito_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674571-20d6a429-30ee-457a-8bfa-5f5ca7cf6617.png">
+<\p>
 
-## Otra aproximación a un circuito desensibilizador
+## Otra aproximación a un circuito desensibilizador 
 
-Este segundo modelo de desensibilizador parte del mismo principio de funcionamiento que el anteriormente mencionado, pero con la ventaja de que se suprime el uso de un circuito RC.  A través de un procesador se pretende controlar una unidad de manejo que genere los pulsos de corriente necesarios para energizar una bobina, que es la encargada de suministrar el campo magnético para sensibilizar o desensibilizar las bandas de seguridad. Para que dicho procesador sea capaz de controlar la unidad de manejo de corriente, activará o desactivará de forma selectiva los elementos conmutadores que se encuentran en este. 
+Este segundo modelo de desensibilizador [3], parte del mismo principio de funcionamiento que el anteriormente mencionado, pero con la ventaja de que se suprime el uso de un circuito RC.  A través de un procesador se pretende controlar una unidad de manejo que genere los pulsos de corriente necesarios para energizar una bobina, que es la encargada de suministrar el campo magnético para sensibilizar o desensibilizar las bandas de seguridad. Para que dicho procesador sea capaz de controlar la unidad de manejo de corriente, activará o desactivará de forma selectiva los elementos conmutadores que se encuentran en este. 
 Esta aproximación posee ventajas en cuanto a que se puede generar un tren con la cantidad de pulsos de corriente, y amplitudes necesarias según sea determinado por el usuario. Esto a su vez permitiría alterar la magnitud del campo aplicado y por tanto su uso en distintos ámbitos como el de artículos de ropa o los ya mencionados casetes. El diagrama de bloques general de esta implementación se observa en la imagen a continuación:
 
 <p align="center">
@@ -58,12 +59,50 @@ La bobina que se observa en el indicador 8, por lo general es un solenoide redon
 Desde un punto de abstracción más detallado, se tiene un diagrama de bloques específico como el que se observa a continuación:
 
 <p align="center">
-<img width= "400" alt="Diagrama_de_bloques_1" src="https://user-images.githubusercontent.com/85375999/165691548-0e3aa22c-8df5-46df-a17e-104810aaae69.png">
+<img width= "400" alt="Diagrama_de_bloques_2" src="https://user-images.githubusercontent.com/85375999/165691548-0e3aa22c-8df5-46df-a17e-104810aaae69.png">
 <\p>
 
 Aquí se observa en el punto 13, algún tipo de interfaz mediante la cual el usuario pueda interactuar con el dispositivo, sea una pantalla con teclado y mouse o cualquier otra entrada, tal que se puedan configurar los parámetros que controle el procesador. 
 Se recomienda que dicho procesador sea de arquitectura RISC (Reduced instruction Set Computer) o CISC (Complex instruction Set Computer), que además puede ser acompañado de memorias de tipo no volátil, volátil o hasta extraíble en caso de que se quiera guardar parámetros de mediciones, instrucciones, estructuras de datos, entre otros. Este procesador es el encargado de controlar la unidad de manejo de corriente, la cual generará la señal de salida para energizar la bobina y general el campo magnético. Dicha unidad está conformada como se observa en la siguiente figura:
 
+<p align="center">
+<img width= "400" alt="drive_unit" src="https://user-images.githubusercontent.com/85375999/165691859-9989607f-1f33-42fd-83e9-2d2be05cba03.png">
+<\p>
+
+Mediante la activación de el par de MOSFETS C1 (o dispositivos de conmutación de corriente), se genera entonces una señal de corriente que pasa por la bobina del sistema, creando con ello un campo magnético en un sentido. Si se desactiva este y luego activa el par C2, se generará una corriente en el sentido contrario y por tanto un campo también en sentido contrario. Esta unidad puede conectarse al procesador a través de por ejemplo, un sistema lógico programable o comparadores de tensión.
+La salida deseada de corriente a través de la unidad de manejo es la que se ve a continuación, para el caso de la desensibilización de una banda:
+
+
+<p align="center">
+<img width= "400" alt="salida_sensibilizar" src="https://user-images.githubusercontent.com/85375999/165691967-4d968d80-58da-48ce-b7ac-a58791ca7363.png">
+<\p>
+
+Este resultado es obtenido a través de únicamente la activación o desactivación de un par de conmutadores, siendo que hasta se puede cambiar la magnitud de la corriente mediante el cambio del ciclo útil de la señal (disminuyendo el periodo de activación de los MOSFET).
+Aquí se nota como el cambio de la corriente es considerablemente constante por ejemplo de To a T1, lo que implica así mismo que el campo magnético cambiará también de forma considerablemente lineal, a diferencia del circuito RLC que disminuye de manera sinusoidal. Esta diferencia permite una más fácil detección de las bandas ya que esta acción depende de una señal enviada por la banda que es función del campo en la posición donde esta se encuentra, y de la variación de la corriente, que al ser constante resulta una variable menos de medición. Esta realización del circuito permite además general señales de sensibilización con magnitudes constantes, como la de la figura a continuación:
+
+<p align="center">
+<img width= "400" alt="salida_sensibilizar2" src="https://user-images.githubusercontent.com/85375999/165692088-995aadda-ab7a-4e30-999a-43c9a1448ad2.png">
+<\p>
+
+Finalmente, para realizar la desensibilización del marcador se debe generar únicamente un pulso de corriente y campo magnético a través de la activación exclusiva del par de MOSFET C1, obteniendo una salida como:
+
+<p align="center">
+<img width= "400" alt="salida_desensibilizar" src="https://user-images.githubusercontent.com/85375999/165692166-ab92d7e9-bdea-4b3b-b950-41ca50d3d1a5.png">
+<\p>
+
+Como resumen del procedimiento a realizar, se tiene el siguiente diagrama de flujo que indica los pasos realizados por el procesador para la generación de las señales de corriente que se envían al devanado, con el fin de generar el campo magnético suficiente para sensibilizar o desensibilizar el marcador.
+
+<p align="center">
+<img width= "400" alt="diagrama_flujo" src="https://user-images.githubusercontent.com/85375999/165692384-298eaf09-f020-4ee3-b089-0237f7b6fbef.png">
+<\p>
+
+Cabe añadir, que el procesador determina la magnitud de la corriente pico a aplicar mediante parámetros como:
+- Intensidad de campo magnético objetivo
+- Tensión de control VDC
+- Parámetros dados por el usuario
+- Tipo de artículo al cual está adherido el marcador 
+- Modo de check-in o check-out.
+- Modo de revision.
 
 
 
@@ -73,4 +112,6 @@ Se recomienda que dicho procesador sea de arquitectura RISC (Reduced instruction
 [1] DUAL AXIS MAGNETIC FIELD DEVICE FOR CHANGING STATUS OF EAS MARKER, A. BELKA,M.
 Saint Paul, (2002, 04 09). Patente WO 2002/103650. [online]. available on: [https://www.lens.org/images/patent/EP/1399901/B1/EP_1399901_B1.pdf](https://www.lens.org/images/patent/EP/1399901/B1/EP_1399901_B1.pdf)
 
-[2] MARKERASSEMBLYFORUSEWITHAN ELECTRONICARTICLESURVELLANCE SYSTEM, NormanL.Koning,St.Paul,Minn., (1992 09 01). Patente 5,331,313. [online]. available on: [https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf](https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf)
+[2] MARKER ASSEMBLY FOR USE WITH AN ELECTRONIC ARTICLE SURVELLANCE SYSTEM, NormanL.Koning,St.Paul,Minn., (1992 09 01). Patente 5,331,313. [online]. available on: [https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf](https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf)
+
+[3]A.Belka, P.Zarembo and E.Goff,"FIELD CREATION IN A MAGNETIC ELECTRONIC ARTICLE SURVELLANCE SYSTEM", U.S Patent 2004/0145476A1, Jul. 29, 2004. [online]. available on: [https://patents.google.com/patent/US20040145476](https://patents.google.com/patent/US20040145476)
