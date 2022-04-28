@@ -35,7 +35,7 @@ Para la autenticación Biométrica contamos con dos principales opciones, la pri
 
 Nuestra segunda opción es el uso de un teclado conectado al puerto serial, de tal manera que podamos obtener la información a través de lo que el usiaro digite, como ventaja de esta opción es que se puede aprovechar tecnología ya existente.
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/USB.PNG)
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/USB.PNG) [3]
 
 Pruebas: hasta el momento hemos realizado pruebas pero no han sido exitosas por alguno problemas de conexión, pero continuamos realizando avances en el tema, pues se pueden tomar proyectos específicos para esto.
 
@@ -44,3 +44,5 @@ Pruebas: hasta el momento hemos realizado pruebas pero no han sido exitosas por 
 [1] A3m.eu. 2022. ¿Qué es una tarjeta MIFARE? Fabricación y venta a precios de descuento. [online] Available at: <https://a3m.eu/es/tarjeta-mifare> [Accessed 28 April 2022].
 
 [2]AV Electronics. 2022. Módulo NFC RFID RC522 - AV Electronics. [online] Available at: <https://avelectronics.cc/producto/modulo-rfid-rc522/> [Accessed 28 April 2022].
+
+[3] Youtube.com. 2022. [online] Available at: <https://www.youtube.com/watch?v=0JZHs-BnXFw> [Accessed 28 April 2022].
