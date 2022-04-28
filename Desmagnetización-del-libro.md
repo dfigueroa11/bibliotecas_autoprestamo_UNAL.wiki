@@ -25,24 +25,32 @@ En última instancia, el factor de desmagnetización no es solo una clave para o
 
 Dado que las cintas anti robo usadas por las bibliotecas son de tipo acústico mecánicas se procede a hacer una revisión más detallada del funcionamiento de estas. 
 
-Como se mencionó antes, las etiquetas están compuestas de una capa magnética y otra capa de un material magnetostrictivo el cual al ser expuesto a un campo magnético variable de la frecuencia adecuada puede entrar en resonancia y ser detectable. La clave del funcionamiento es que la frecuencia a la que resuena el material sensible depende del campo magnético de polarización que provee la capa magnética. 
+Como se mencionó antes, las etiquetas están compuestas de una capa magnética y otra capa de un material magnetostrictivo el cual al ser expuesto a un campo magnético variable de la frecuencia adecuada puede entrar en resonancia y ser detectable. La clave del funcionamiento es que la frecuencia a la que resuena el material sensible depende del campo magnético de polarización que provee la capa magnética [4]. 
 
-Así pues para distintos valores de campo magnético remanente en la capa magnética, y por ende distintos campos de polarización, la capa magnetostrictiva tendrá distintas frecuencias de resonancia, tal como se ve en la siguiente imagen. 
+Así pues para distintos valores de campo magnético remanente en la capa magnética, y por ende distintos campos de polarización, la capa magnetostrictiva tendrá distintas frecuencias de resonancia, tal como se ve en la siguiente imagen [4]. 
 
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 47 20 a m" src="https://user-images.githubusercontent.com/47487793/165755318-782a123a-65d0-4961-bf5b-99fbbda9f30b.png">
 
-De esta forma dependiendo del estado de la capa magnética la etiqueta es sensible a distintas frecuencias, por lo que si por ejemplo el detector opera a 58 kHz (frecuencia típica de operación de estos sistemas de vigilancia) y el campo de polarización es de alrededor de 6.5 Oe la etiqueta es detectada. Si por el contrario el campo de polarización es muy bajo, la frecuencia de resonancia del material sensible aumenta y por ende no responde a la señal de excitación de 58 kHz. Estos dos escenarios se pueden ver en la siguiente imagen. 
+De esta forma dependiendo del estado de la capa magnética la etiqueta es sensible a distintas frecuencias, por lo que si por ejemplo el detector opera a 58 kHz (frecuencia típica de operación de estos sistemas de vigilancia) y el campo de polarización es de alrededor de 6.5 Oe la etiqueta es detectada. Si por el contrario el campo de polarización es muy bajo, la frecuencia de resonancia del material sensible aumenta y por ende no responde a la señal de excitación de 58 kHz. Estos dos escenarios se pueden ver en la siguiente imagen [4]. 
 
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 53 17 a m" src="https://user-images.githubusercontent.com/47487793/165756472-ee74a7e8-e368-42c2-8749-987986cd206d.png">
 
 
 ### Esquema de detección de las etiquetas
 
+En la siguiente figura se pede observar el esquema básico de detección que utilizan los sistemas con etiquetas asusto-magnéticas. Claramente se ve como el sistema consta de una antena emisora, que emite una portadora de 58 kHz (tipicamente) modulada por una serie de pulsos cuadrados con un tiempo de repetición de aproximadamente 10ms. Del otro lado hay una antena receptora que recibe la señal del emisor y de las etiquetas (si están presentes y activadas). En tres las dos antenas es esencial un circuito de sincronización que permite que la antena receptora (y su circuito asociado) capture la señal en los periodos en los que la antena emisora no está emitiendo [4]. 
 
+<img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 8 05 51 a m" src="https://user-images.githubusercontent.com/47487793/165758704-ade4a8ca-f415-43aa-bada-8278a7c48694.png">
+
+En cuanto a la señal recibirá por la antena receptora y la forma en que se determina la presencia o ausencia de una etiqueta activa, se utiliza un esquema de detección basado en 2 ventanas de observación, tal como se ve en la siguiente figura. Como se ve en la figura, cuando existe alguna etiqueta activa luego de que el transmisor termina de emitir aun existe una señal (proveniente de la etiqueta), dicha señal decrece exponencialmente, por los que al evaluar los niveles de señal en en la primera ventana y en la segunda ventana se puede determinar si existe la presencia de una etiqueta activa.
 
  
+<img width="700" alt="Captura de Pantalla 2022-04-28 a la(s) 8 12 33 a m" src="https://user-images.githubusercontent.com/47487793/165760028-7c6621bf-10d6-4cab-85a5-f1888362be61.png">
+
+Cabe destacar que el uso de 2 ventanas permite mejorar el la tasa de falsos positivos, ya que si por ejemplo existe una señal de ruido constante, en la ventana 1 y 2 se va a detectar esta señal, pero como en ambas ventanas la señal es de la misma intensidad se puede deducir que la señal no es producto de una etiqueta, pues no se tiene el comportamiento exponencial propio de las etiquetas, caracterizado por un nivel de señal más bajo en la segunda ventana de observación.
 
 ### Cintas anti robo usadas en los libros
+
 
 En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente imagen, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
 
@@ -157,3 +165,5 @@ Saint Paul, (2002, 04 09). Patente WO 2002/103650. [online]. available on: [http
 [2] MARKER ASSEMBLY FOR USE WITH AN ELECTRONIC ARTICLE SURVELLANCE SYSTEM, NormanL.Koning,St.Paul,Minn., (1992 09 01). Patente 5,331,313. [online]. available on: [https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf](https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf)
 
 [3]A.Belka, P.Zarembo and E.Goff,"FIELD CREATION IN A MAGNETIC ELECTRONIC ARTICLE SURVELLANCE SYSTEM", U.S Patent 2004/0145476A1, Jul. 29, 2004. [online]. available on: [https://patents.google.com/patent/US20040145476](https://patents.google.com/patent/US20040145476)
+
+[4] Amorphous magnetostrictive alloy and an electronic article surveillance system employing same, G. Herzer, (1999, 03 18). Patente WO 99/13442. [online] available on: [https://patentimages.storage.googleapis.com/82/09/d3/4a93a533fe7298/WO1999013442A1.pdf](https://patentimages.storage.googleapis.com/82/09/d3/4a93a533fe7298/WO1999013442A1.pdf) 
