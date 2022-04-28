@@ -4,7 +4,7 @@ Para la autenticación del usuario, se usará como primer elemento el cané que 
 
 Actualmente el sistema funciona de esta manera:
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autenticación.jpg)
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/autenticación.PNG)
 
 para ingresar a cuenta se pude usuario.
 
