@@ -1,5 +1,7 @@
 ## Protocolos de autenticación de Libro 
 
+Para validar los datos como autor, fecha, edición 
+
 Actualmente la biblioteca tiene estas etiquetas:
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/libro.jpg)
