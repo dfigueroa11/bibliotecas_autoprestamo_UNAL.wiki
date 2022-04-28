@@ -155,6 +155,20 @@ Cabe añadir, que el procesador determina la magnitud de la corriente pico a apl
 - Modo de revision.
 
 
+## Máquina de desmagnetización usada en la universidad
+
+
+A continuación se puede ver el interior de las máquinas que se están usando actualmente en la biblioteca para desmagnetizar y magnetizar las cintas de los libros. En la primera imagen se puede ver como a la izquierda está el circuito de potencia y alimentación del dispositivo, que consta de un transformador y un par de rectificadores de onda completa, uno para los circuitos de control (baja potencia) y otro para el circuito desmagnetizador (alta potencia). A la derecha se puede ver una placa que por un lado implementa todo el circuito de control del dispositivo, y más a la derecha el circuito de potencia que activa la bobina. Dicho circuito de potencia consta de 4 Mosfet y 4 diodos principalmente, por lo que se intuye que es un puente H como el visto anteriormente. 
+
+<img width= "500" alt="maquina actual" src="https://user-images.githubusercontent.com/47487793/165763474-25ac3dea-5659-4728-863c-061ece8be906.png">
+
+
+Por último se puede observar la bobina que utiliza la máquina para crear el campo magnético, esta se encuentra justo al respaldo de la carcasa en donde deben ir los libros.
+
+
+<img width= "500" alt="maquina actual - bobina" src="https://user-images.githubusercontent.com/47487793/165763461-a6949581-e3ea-4ac6-9caa-b8a69f63ebdb.png">
+
+
 
 
 ## Referencias
@@ -162,7 +176,9 @@ Cabe añadir, que el procesador determina la magnitud de la corriente pico a apl
 [1] DUAL AXIS MAGNETIC FIELD DEVICE FOR CHANGING STATUS OF EAS MARKER, A. BELKA,M.
 Saint Paul, (2002, 04 09). Patente WO 2002/103650. [online]. available on: [https://www.lens.org/images/patent/EP/1399901/B1/EP_1399901_B1.pdf](https://www.lens.org/images/patent/EP/1399901/B1/EP_1399901_B1.pdf)
 
-[2] MARKER ASSEMBLY FOR USE WITH AN ELECTRONIC ARTICLE SURVELLANCE SYSTEM, NormanL.Koning,St.Paul,Minn., (1992 09 01). Patente 5,331,313. [online]. available on: [https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf](https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf)
+[2] MARKER ASSEMBLY FOR USE WITH AN ELECTRONIC 
+ARTICLE SURVELLANCE SYSTEM, NormanL.Koning,St.Paul,Minn., (1992 09 01). Patente 5,331,313. [online]. available on: [https://patentimages.storage.googlea
+pis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf](https://patentimages.storage.googleapis.com/cd/ff/af/4fdcf3259c3e84/US5331313.pdf)
 
 [3]A.Belka, P.Zarembo and E.Goff,"FIELD CREATION IN A MAGNETIC ELECTRONIC ARTICLE SURVELLANCE SYSTEM", U.S Patent 2004/0145476A1, Jul. 29, 2004. [online]. available on: [https://patents.google.com/patent/US20040145476](https://patents.google.com/patent/US20040145476)
 
