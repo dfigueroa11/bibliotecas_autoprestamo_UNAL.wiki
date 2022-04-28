@@ -42,12 +42,12 @@ En la siguiente figura se pede observar el esquema básico de detección que uti
 
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 8 05 51 a m" src="https://user-images.githubusercontent.com/47487793/165758704-ade4a8ca-f415-43aa-bada-8278a7c48694.png">
 
-En cuanto a la señal recibirá por la antena receptora y la forma en que se determina la presencia o ausencia de una etiqueta activa, se utiliza un esquema de detección basado en 2 ventanas de observación, tal como se ve en la siguiente figura. Como se ve en la figura, cuando existe alguna etiqueta activa luego de que el transmisor termina de emitir aun existe una señal (proveniente de la etiqueta), dicha señal decrece exponencialmente, por los que al evaluar los niveles de señal en en la primera ventana y en la segunda ventana se puede determinar si existe la presencia de una etiqueta activa.
+En cuanto a la señal recibirá por la antena receptora y la forma en que se determina la presencia o ausencia de una etiqueta activa, se utiliza un esquema de detección basado en 2 ventanas de observación, tal como se ve en la siguiente figura. Como se ve en la figura, cuando existe alguna etiqueta activa luego de que el transmisor termina de emitir aun existe una señal (proveniente de la etiqueta), dicha señal decrece exponencialmente, por los que al evaluar los niveles de señal en en la primera ventana y en la segunda ventana se puede determinar si existe la presencia de una etiqueta activa [4].
 
  
 <img width="700" alt="Captura de Pantalla 2022-04-28 a la(s) 8 12 33 a m" src="https://user-images.githubusercontent.com/47487793/165760028-7c6621bf-10d6-4cab-85a5-f1888362be61.png">
 
-Cabe destacar que el uso de 2 ventanas permite mejorar el la tasa de falsos positivos, ya que si por ejemplo existe una señal de ruido constante, en la ventana 1 y 2 se va a detectar esta señal, pero como en ambas ventanas la señal es de la misma intensidad se puede deducir que la señal no es producto de una etiqueta, pues no se tiene el comportamiento exponencial propio de las etiquetas, caracterizado por un nivel de señal más bajo en la segunda ventana de observación.
+Cabe destacar que el uso de 2 ventanas permite mejorar el la tasa de falsos positivos, ya que si por ejemplo existe una señal de ruido constante, en la ventana 1 y 2 se va a detectar esta señal, pero como en ambas ventanas la señal es de la misma intensidad se puede deducir que la señal no es producto de una etiqueta, pues no se tiene el comportamiento exponencial propio de las etiquetas, caracterizado por un nivel de señal más bajo en la segunda ventana de observación [4].
 
 ### Cintas anti robo usadas en los libros
 
