@@ -200,7 +200,7 @@ Por último y terminando, existen PCB de muchas más capas. Hay formatos de PCB 
 
 ![image](https://user-images.githubusercontent.com/70990883/165232742-e0955478-a913-4d40-83c9-cfa9c73c1a49.png)
 
-Tener más capas permite hacer circuitos muy complejos en un espacio mucho menor. Sin embargo, su diseño y fabricación también es considerablemente más complejo. Sin embargo, de momento, las PCB de más de dos capas son sustancialmente más caras que las de dos capas. Por tanto, nos centraremos en las de dos capas.
+Tener más capas permite hacer circuitos muy complejos en un espacio mucho menor. Sin embargo, su diseño y fabricación también es considerablemente más complejo. Sin embargo, de momento, las PCB de más de dos capas son sustancialmente más caras que las de dos capas. Por tanto, nos centraremos en las de dos capas. Para su diseño es esencial mantener espesores de montaje  bajos para evitar aumentos capacitivos no deseados. Contando con algunas ventajas como: Tienen mayor área disponible para el montaje de los componentes electrónicos y para el cableado, cada capa estará dedicada a una función específica, mejorando el desempeño del circuito, existirá el mínimo de cableado, se reducirán las impedancias parásitas y se dará una mejor conexión de alimentación y tierra, para evitar cortos circuitos o ruido dentro de la misma placa
 
 ## Directrices para limitar la exposición a campos electromagnéticos (100 kHz a 300 GHz)
 
