@@ -1,6 +1,6 @@
 ## Principio de funcionamiento de las cintas
 
-# Materiales Magnéticos
+### Materiales Magnéticos
 
 Las etiquetas magnéticas consisten en una delgada tira magnética suave, en su mayoría una aleación amorfa, que actúa como sensor y un imán de polarización semiduro para fines de activación y desactivación.
 
@@ -23,7 +23,7 @@ En última instancia, el factor de desmagnetización no es solo una clave para o
 
 
 
-# Cintas anti robo usadas en los libros
+### Cintas anti robo usadas en los libros
 
 En particular las cintas más utilizadas en las librerías son bastante similares a la vista en la siguiente imagen, en ella se nota como las cintas poseen varias capas, por un lado en los extremos tienen unas capas adhesivas, y en el interior se encuentran los materiales sensibles al campo magnético así como la capa del material con una alta fuerza coerciva que condiciona la respuesta de los materiales sensibles al campo magnético [2].
 
