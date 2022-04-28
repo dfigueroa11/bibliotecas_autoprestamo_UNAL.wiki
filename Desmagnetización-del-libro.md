@@ -1,6 +1,6 @@
 ## Principio de funcionamiento de las cintas
 
-### Materiales Magnéticos
+### Generalidades - Materiales Magnéticos
 
 Las etiquetas magnéticas consisten en una delgada tira magnética suave, en su mayoría una aleación amorfa, que actúa como sensor y un imán de polarización semiduro para fines de activación y desactivación.
 
@@ -21,7 +21,26 @@ La etiqueta armónica hace uso de las características no lineales del bucle BH,
 
 En última instancia, el factor de desmagnetización no es solo una clave para optimizar el contenido armónico, sino también la clave para encender y apagar el sensor. Para ello, las etiquetas contienen unas pocas piezas de un material magnético semiduro junto al material del sensor. Cuando se magnetiza, su campo errante satura localmente el material magnético blando, rompiéndolo en varias piezas cortas. El factor de desmagnetización de estas piezas cortas es casi dos órdenes de magnitud superior al de la tira larga. Como consecuencia, el campo AC no puede saturar el sensor y solo barre la parte lineal del bucle BH que no da una respuesta armónica.
 
+### Etiquetas acustico-mecánicas
 
+Dado que las cintas anti robo usadas por las bibliotecas son de tipo acústico mecánicas se procede a hacer una revisión más detallada del funcionamiento de estas. 
+
+Como se mencionó antes, las etiquetas están compuestas de una capa magnética y otra capa de un material magnetostrictivo el cual al ser expuesto a un campo magnético variable de la frecuencia adecuada puede entrar en resonancia y ser detectable. La clave del funcionamiento es que la frecuencia a la que resuena el material sensible depende del campo magnético de polarización que provee la capa magnética. 
+
+Así pues para distintos valores de campo magnético remanente en la capa magnética, y por ende distintos campos de polarización, la capa magnetostrictiva tendrá distintas frecuencias de resonancia, tal como se ve en la siguiente imagen. 
+
+<img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 47 20 a m" src="https://user-images.githubusercontent.com/47487793/165755318-782a123a-65d0-4961-bf5b-99fbbda9f30b.png">
+
+De esta forma dependiendo del estado de la capa magnética la etiqueta es sensible a distintas frecuencias, por lo que si por ejemplo el detector opera a 58 kHz (frecuencia típica de operación de estos sistemas de vigilancia) y el campo de polarización es de alrededor de 6.5 Oe la etiqueta es detectada. Si por el contrario el campo de polarización es muy bajo, la frecuencia de resonancia del material sensible aumenta y por ende no responde a la señal de excitación de 58 kHz. Estos dos escenarios se pueden ver en la siguiente imagen. 
+
+<img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 53 17 a m" src="https://user-images.githubusercontent.com/47487793/165756472-ee74a7e8-e368-42c2-8749-987986cd206d.png">
+
+
+### Esquema de detección de las etiquetas
+
+
+
+ 
 
 ### Cintas anti robo usadas en los libros
 
