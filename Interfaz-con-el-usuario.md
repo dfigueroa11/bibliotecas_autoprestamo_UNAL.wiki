@@ -46,6 +46,11 @@ Con estas consideraciones exploramos la posibilidad de usar el módulo SHIELD DI
 
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla.jpg)
+
+## Pruebas iniciales
+
+Para verificar la usabilidad con el usuario, probamos el módulo con un Arduino uno, con una interfaz paralela, de esta forma pudimos ver que funciona adecuadamente, se pueden cargar imágenes sin embargo un efecto contraproducente es que ocupa muchas pines de nuestro microcontrolador, aspecto que se tenga en cuenta sobre el proceso de diseño
+
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla_2.jpeg)
 
 
