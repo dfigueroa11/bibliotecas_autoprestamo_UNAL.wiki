@@ -14,6 +14,10 @@ Partiendo del anterior analisis del viaje que debe hacer el usuario para poder r
 
 ![image](https://user-images.githubusercontent.com/70990883/164368591-d57464b9-8dc5-4ffd-865a-16199c7248fe.png)
 
+
+# Antecedentes 
+
+
 # Limitaciones de la problemática 
 
 
