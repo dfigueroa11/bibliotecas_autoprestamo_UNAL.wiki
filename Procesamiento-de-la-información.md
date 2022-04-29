@@ -3,20 +3,6 @@
 
 El microcontrolador será el encargado de recibir, procesar y manipular la información del proceso que se realiza con el autopréstamo. Conociendo el proceso descrito en la sección anterior, establecimos una lista de posibles herramientas a utilizar.  
 
-|  Límite inferior (MHz) | Límite superior (MHz) |
-| :---:         |     :---:      |      
-|6.765|	6.795|
-|13.553	|13.567|
-|26.957	|27.283|
-|40.66	|40.7|
-|902|	928|
-|2400	|2483.5|
-|5725	|5875|
-|24000|	24250|
-|61000	|61500|
-|122000	|123000|
-|244000	|246000|
-
 
 
 ### Distribución de recursos de la ESP32
