@@ -18,30 +18,35 @@ Partiendo del anterior analisis del viaje que debe hacer el usuario para poder r
 
 # Antecedentes 
 
+Emanuel y yo (Alejandra)
+
 
 # Limitaciones de la problemática 
+
+Emanuel y yo (Alejandra)
 
 
 
 # Soluciones iniciales
 
-## Casilleros
 
+## Casilleros
+Danny
 
 
 ## Máquina exclusiva de devolución
-
+Ferdy
 
 
 ## Máquina 2 en 1 xd
 
-
+Diego 
 
 
 
 # Elección de de la solución 
 
-
+Diego 
  
 
 Dentro de las problematicas principales destacan los problemas de integración entre los diferentes sistemas que tiene la universidad, no hay suficientes puntos de autoprestamo y la poca robustez del sistema existente. De igual modo, como solución se propone la conexión de nuevos puntos de autoprestamo optimizados y bioseguros, ademas de construir un sistema replicable y escalable más economico.
