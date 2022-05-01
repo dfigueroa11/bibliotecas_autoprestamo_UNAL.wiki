@@ -31,7 +31,22 @@ Emanuel y yo (Alejandra)
 
 
 ## Casilleros
-Danny
+Como una de las primeras opciones de solución planteadas para la problemática, se pensó en un dispositivo electrónico implementado por casilleros que permitiera una mejor organización de los libros tanto para la recepción como entrega de prestamos.
+Con un sistema de casilleros el usuario estaría en capacidad de solicitar un préstamo de manera remota, siendo que únicamente necesario el que lo recogiese en el casillero destinado para el donde se encontraría previamente colocado el artículo que hubiera solicitado.
+Así mismo, al momento de devolver un libro en préstamo se tendían los correspondientes casilleros por piso de biblioteca, en donde el usuario únicamente debería colocar su devolución en el casillero asignado que se desbloquearía dependiendo del piso al que pertenece, posterior al haber realizado la devolución en una máquina de préstamo de la biblioteca.
+Un bosquejo de la implementación se encuentra en la imagen a continuación 
+
+![image](https://user-images.githubusercontent.com/85375999/166165051-2de4fc11-6fe8-4e3c-a44f-c380191249be.png)
+
+Las ventajas de esta implementación son las siguientes :
+- Mayor facilidad al momento de recoger un libro, ya que se puede hacer de forma remota la solicitud y únicamente se toma de un casillero.
+- Ayuda en la organización de los libros o material devuelto por piso, para facilitar su recolocación en la biblioteca.
+
+Las desventajas que trae consigo la implementación son:
+- Necesidad de los operarios de la biblioteca de colocar los libros en los casilleros correspondientes para su préstamo, teniendo entonces que asignárseles más labores a ellos fuera de las que normalmente poseen.
+- Se crearían problemas de logística en cuando a por ejemplo material no recogido que se mantenga en los casilleros.
+- Posible existencia de problemas de seguridad respecto al bloqueo de los casilleros en casos de que falte la alimentación eléctrica en el edificio. Dado que los libros se mantendrían desmagnetizados dentro de los casilleros, una falla en el mecanismo de seguridad del casillero permitiría que los libros fueran extraídos y sin posibilidad de ser detectados al salir de la biblioteca.
+- Es una solución que sobre complejiza la problemática como tal.  
 
 
 ## Máquina exclusiva de devolución
