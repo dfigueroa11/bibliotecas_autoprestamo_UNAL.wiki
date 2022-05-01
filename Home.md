@@ -48,6 +48,7 @@ Las desventajas que trae consigo la implementación son:
 - Posible existencia de problemas de seguridad respecto al bloqueo de los casilleros en casos de que falte la alimentación eléctrica en el edificio. Dado que los libros se mantendrían desmagnetizados dentro de los casilleros, una falla en el mecanismo de seguridad del casillero permitiría que los libros fueran extraídos y sin posibilidad de ser detectados al salir de la biblioteca.
 - Es una solución que sobre complejiza la problemática como tal.  
 
+Estos inconvenientes provocaron que la solución no fuera finalmente tomada en consideración como la definitiva para el proyecto.
 
 ## Máquina exclusiva de devolución
 Ferdy
