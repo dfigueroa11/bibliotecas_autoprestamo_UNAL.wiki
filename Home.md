@@ -36,7 +36,7 @@ Con un sistema de casilleros el usuario estaría en capacidad de solicitar un pr
 Así mismo, al momento de devolver un libro en préstamo se tendían los correspondientes casilleros por piso de biblioteca, en donde el usuario únicamente debería colocar su devolución en el casillero asignado que se desbloquearía dependiendo del piso al que pertenece, posterior al haber realizado la devolución en una máquina de préstamo de la biblioteca.
 Un bosquejo de la implementación se encuentra en la imagen a continuación 
 
-![image](https://user-images.githubusercontent.com/85375999/166165051-2de4fc11-6fe8-4e3c-a44f-c380191249be.png)
+![image](https://user-images.githubusercontent.com/85375999/166165783-a099c6bd-0ab2-4e4d-9a6b-3effa6564a48.png)
 
 Las ventajas de esta implementación son las siguientes :
 - Mayor facilidad al momento de recoger un libro, ya que se puede hacer de forma remota la solicitud y únicamente se toma de un casillero.
