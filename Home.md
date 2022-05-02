@@ -61,8 +61,10 @@ Como ventajas de esta implementación se consideraron las siguientes variables:
 
 Sin embargo, es necesario mirar también los inconvenientes de esta alternativa:
 - Al ser un servicio expuesto a las afueras de la biblioteca podría tener inconvenientes de seguridad ya que cualquier persona puede tener acceso físico al sistema
-- No se considera realmente necesario que este sea un servicio que deba estar habilitado las 24 horas del dia, por lo cual podría ser un desperdicio de energía en especial porque la universidad no se encuentra abierta de manera ininterrumpida.
+- No se considera realmente necesario que este sea un servicio que deba estar habilitado las 24 horas del día, por lo cual podría ser un desperdicio de energía en especial porque la universidad no se encuentra abierta de manera ininterrumpida.
 - Se podría estar poniendo trabajo extra a los bibliotecarios, ya que es necesario recoger los libros desde el punto de devolución e ingresarlos a la biblioteca. Esto dificultaría la labor de los trabajadores y no sería entonces un sistema muy efectivo.
+
+Finalmente al realizar un balance entre lo positivo y lo negativo de esta alternativa se decide descartar la opción de una máquina de devolución exclusiva
 
 ## Máquina 2 en 1
 
