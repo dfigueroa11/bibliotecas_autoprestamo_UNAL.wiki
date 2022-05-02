@@ -55,14 +55,14 @@ Estos inconvenientes provocaron que la solución no fuera finalmente tomada en c
 Como alternativa de solución se plante adicionalmente la creación de un maquina de autodevolución situada en el exterior de la biblioteca, de manera que cualquier persona pudiera tener acceso a ella sin necesidad de hacer ingreso a la biblioteca como tal agilizando los procesos de devolución.
 
 Como ventajas de esta implementación se consideraron las siguientes variables:
--
--
--
+- Se considera que se agiliza el proceso de devolución al no tener que acceder a la biblioteca y no depender de la asistencia de los bibliotecarios
+- Se disminuye el aforo dentro de las bibliotecas, esto con el fin de tomar en cuenta las recomendaciones realizadas por el ministerio de salud en el marco de la pandemia.
+- Este sería un servicio que estaría activo las 24 horas al ser independiente de los horarios de funcionamiento de las bibliotecas.
 
 Sin embargo, es necesario mirar también los inconvenientes de esta alternativa:
--
--
-- 
+- Al ser un servicio expuesto a las afueras de la biblioteca podría tener inconvenientes de seguridad ya que cualquier persona puede tener acceso físico al sistema
+- No se considera realmente necesario que este sea un servicio que deba estar habilitado las 24 horas del dia, por lo cual podría ser un desperdicio de energía en especial porque la universidad no se encuentra abierta de manera ininterrumpida.
+- Se podría estar poniendo trabajo extra a los bibliotecarios, ya que es necesario recoger los libros desde el punto de devolución e ingresarlos a la biblioteca. Esto dificultaría la labor de los trabajadores y no sería entonces un sistema muy efectivo.
 
 ## Máquina 2 en 1
 
