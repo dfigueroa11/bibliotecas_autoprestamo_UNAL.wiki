@@ -18,7 +18,7 @@ De igual manera, se construye el proceso para la autodevolución:
 
 Sin embargo, no solo se consideran las acciones o tareas del usuario, también las que realizara el sistema, por ello se construye el diagrama de flujo del sistema que se muestra a continuación:
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/flujo_bibliotecas.png)
+![image](https://user-images.githubusercontent.com/43285046/166184444-625395d6-81d9-4969-8923-6fcb197dd150.png)
 
 El flujo anterior sigue de cerca las decisiones y tareas que se dan en el sistema para cumplir con lo que pide el usuario para un buen préstamo del libro.
 
