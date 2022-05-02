@@ -1,13 +1,13 @@
-Dentro de las problematicas principales destacan los problemas de integración entre los diferentes sistemas que tiene la universidad, no hay suficientes puntos de autoprestamo y la poca robustez del sistema existente. De igual modo, como solución se propone la conexión de nuevos puntos de autoprestamo optimizados y bioseguros, ademas de construir un sistema replicable y escalable más economico.
+Dentro de las problemáticas principales destacan los problemas de integración entre los diferentes sistemas que tiene la universidad, no hay suficientes puntos de autopréstamo y la poca robustez del sistema existente. De igual modo, como solución se propone la conexión de nuevos puntos de autopréstamo optimizados y bioseguros, además de construir un sistema replicable y escalable más económico.
 
 
-Teniendo en cuanta lo anterior, se construye el proceso que debe seguir el usuario para hacer uso de las maquinas de autopretamo:
+Teniendo en cuanta lo anterior, se construye el proceso que debe seguir el usuario para hacer uso de las maquinas de autopréstamo:
 1. Colocar el libro en la plataforma de lectura
 2. Colocar el carné en el dispositivo lector
 3. Conexión con la base de datos del SINAB
 4. Autenticación biométrica
 5. Desmagnetización y registro de préstamo en la base de datos
-6. Muestra de mensaje de prestamo realizado
+6. Muestra de mensaje de préstamo realizado
 
 De igual manera, se construye el proceso para la autodevolución:
 1. Colocar el libro en la plataforma de lectura
@@ -22,11 +22,11 @@ Sin embargo, no solo se consideran las acciones o tareas del usuario, también l
 
 El flujo anterior sigue de cerca las decisiones y tareas que se dan en el sistema para cumplir con lo que pide el usuario para un buen préstamo del libro.
 
-A partir de lo anterior, se construye un diagrama de flujo de caja negra, en donde se integran las diferentes partes o divisiones que tendra el sistema, que seran explicadas con mayor detalle más adelante, el diagrama ilustra el proceso de autenticación de libro y usuario, la demagnetización del libro, la integración y visualización del proceso en un solo paso, además de la comunicación del sistema con el sistema de información y la alimentación:
+A partir de lo anterior, se construye un diagrama de flujo de caja negra, en donde se integran las diferentes partes o divisiones que tendrá el sistema, que serán explicadas con mayor detalle más adelante, el diagrama ilustra el proceso de autenticación de libro y usuario, la desmagnetización del libro, la integración y visualización del proceso en un solo paso, además de la comunicación del sistema con el sistema de información y la alimentación:
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/diagrama_bloques.png)
 
-Para ser mas especificos, el proceso de autenticación del libro y usuario comprende el uso de lectores RFID para ambos que permitiran emitir un numero hexadecimal que sera el identificador unico del libro o del usuario, al realizar la comunicación con el sistema de información y realizar un constraste con las bases de datos del proyecto, se podra identificar el estado del usuario y de los libros para poder realizar un correcto autoprestamo. Ademas del proceso de autenticación se tiene un proceso que brinda la seguridad al sistema dado por el desmagnetizador, que como su nombre lo indica desmagnetiza la cinta de seguridad que tienen los libros y que permite saber a la salida de la biblioteca si un libro tiene el permiso de salir de las instalaciones, ademas de la verificación biometrica, con la clave institucional que es unica de cada miembro de la comunidad universitaria. El sistema se complementa con un modulo de alimentación que permitira el funcionamiento de todo el sistema en conjunto.
+Para ser mas específicos, el proceso de autenticación del libro y usuario comprende el uso de lectores RFID para ambos que permitirán emitir un numero hexadecimal que será el identificador único del libro o del usuario, al realizar la comunicación con el sistema de información y realizar un contraste con las bases de datos del proyecto, se podrá identificar el estado del usuario y de los libros para poder realizar un correcto autopréstamo. Además del proceso de autenticación se tiene un proceso que brinda la seguridad al sistema dado por el desmagnetizador, que como su nombre lo indica desmagnetiza la cinta de seguridad que tienen los libros y que permite saber a la salida de la biblioteca si un libro tiene el permiso de salir de las instalaciones, además de la verificación biométrica, con la clave institucional que es única de cada miembro de la comunidad universitaria. El sistema se complementa con un modulo de alimentación que permitirá el funcionamiento de todo el sistema en conjunto.
 
 Para un correcto funcionamiento, se tiene en cuenta las siguientes especificaciones:
 
@@ -59,7 +59,7 @@ Dentro de las especificaciones eléctricas, el sistema deberá cumplir con:
 
 Por último, lo que respecta a las especificaciones legales y éticas, se tendrán presente:
 - La Ley de protección de datos
-- El cumplimiento de normas: CE(normatividad seguridad europea), RCM(Norma SAE JA1011 de mantenimiento centrada en la fiabilidad), ETSI(Instituto europeo de normas de telecomunicaciones), FCC(Comisión federal de comunicaciones, encargada de establecer límites en las frecuencias), ADA(Norma de accesibilidad de personas con discapacidad), DDA, ETL(certificación de seguridad eléctrica) , todas estas normas son las que tienen las maquinas de autoprestamo que actualmente son utilizadas.
+- El cumplimiento de normas: CE(normatividad seguridad europea), RCM(Norma SAE JA1011 de mantenimiento centrada en la fiabilidad), ETSI(Instituto europeo de normas de telecomunicaciones), FCC(Comisión federal de comunicaciones, encargada de establecer límites en las frecuencias), ADA(Norma de accesibilidad de personas con discapacidad), DDA, ETL(certificación de seguridad eléctrica) , todas estas normas son las que tienen las maquinas de autopréstamo que actualmente son utilizadas.
 
 Cabe resaltar que se realizaron cambios en el alcance del proyecto, teniendo en cuenta que se busca hacer un sistema piloto, así que las bases de datos serán creadas por el sistema de información con información de los estudiantes del curso como usuarios, así no se tendría la comunicación con el sistema de información de bibliotecas o tener que extraer toda la información de la tarjeta TIUN, se usaría la información de las bases de dato asociadas a una serie de numero y letras que se comportan como identificación para cada uno de los libros y usuarios. Además de esto se realizan los siguientes cambios:
 - Comunicación y extracción de la información de las bases de datos del sistema.
