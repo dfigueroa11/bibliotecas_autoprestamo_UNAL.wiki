@@ -51,10 +51,20 @@ Las desventajas que trae consigo la implementación son:
 Estos inconvenientes provocaron que la solución no fuera finalmente tomada en consideración como la definitiva para el proyecto.
 
 ## Máquina exclusiva de devolución
-Ferdy
 
+Como alternativa de solución se plante adicionalmente la creación de un maquina de autodevolución situada en el exterior de la biblioteca, de manera que cualquier persona pudiera tener acceso a ella sin necesidad de hacer ingreso a la biblioteca como tal agilizando los procesos de devolución.
 
-## Máquina 2 en 1 xd
+Como ventajas de esta implementación se consideraron las siguientes variables:
+-
+-
+-
+
+Sin embargo, es necesario mirar también los inconvenientes de esta alternativa:
+-
+-
+- 
+
+## Máquina 2 en 1
 
 Diego 
 
