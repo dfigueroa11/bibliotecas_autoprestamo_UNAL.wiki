@@ -16,7 +16,11 @@ De igual manera, se construye el proceso para la autodevolución:
 4. Muestra de mensaje de entrega realizada
 5. Entrega y clasificación del libro por piso.
 
-Sin embargo, no solo se consideran las acciones o tareas del usuario, también las que realizara el sistema, por ello se construye el diagrama de flujo del sistema que se muestra a continuación:
+Sin embargo, no solo se consideran las acciones o tareas del usuario, también las que realizara el sistema, por ello inicialmente se construye el diagrama de flujo del sistema que se muestra a continuación, en el cual las líneas y cuadros punteados rojos sirven de evidencia como resultado del rediseño realizado producto de la reevaluación y la consideración de ciertas restricciones normativas. En especifico cada línea roja representa que se ha agregado un paso intermedio que se considera indispensable para el correcto funcionamiento del sistema; los recuadros punteados representan un cambio en el paso ocasionado por normativas de tratamientos de datos. 
+
+![Copia de Flujo de Bibliotecas](https://user-images.githubusercontent.com/43285046/166241752-977a0408-7919-4df3-aa46-d25f5af98950.png)
+
+Haciendo los respectivos cambios en los lugares resaltados, se llega al diagrama final mostrado a continuación, el cual puede estar sujeto a cambios dependiendo del resultado de la iteración en el desarrollo del proyecto.
 
 ![image](https://user-images.githubusercontent.com/43285046/166184444-625395d6-81d9-4969-8923-6fcb197dd150.png)
 
