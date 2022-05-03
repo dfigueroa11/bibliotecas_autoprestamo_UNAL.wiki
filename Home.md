@@ -45,6 +45,13 @@ Para permitir tener la seguridad sobre el préstamo de los libros, se debe hacer
 
 
 # Limitaciones de la problemática 
+
+- Limitaciones de los Carnés:
+
+Una de las principales problemática con la que cuenta la universidad es la obsolescencia de la tecnología de os carnés que actualmente se utilizan, este carné ha entrado en desuso por diferentes razones, la principal de ellas es la seguridad, ya que el carnet myfare se puede clonar, el segundo punto débil de esta tecnología es que el proveedor de los carnés la empresa "bytes", no brinda las llaves de encriptación con los cuales se ha programado los carnés, y tampoco brinda más soporte pues a nivel del mercado en general este tipo de tecnología es obsoleta y no brinda más soporte.
+
+- Limitaciones de la autenticación con huella
+
 *No hay soporte para tecnologia myfare de los carnés
 *Es costoso
 Emanuel 
