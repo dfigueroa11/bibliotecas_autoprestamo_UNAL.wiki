@@ -48,7 +48,7 @@ Para permitir tener la seguridad sobre el préstamo de los libros, se debe hacer
 
 - Limitaciones de los Carnés:
 
-Una de las principales problemática con la que cuenta la universidad es la obsolescencia de la tecnología de os carnés que actualmente se utilizan, este carné ha entrado en desuso por diferentes razones, la principal de ellas es la seguridad, ya que el carnet myfare se puede clonar, el segundo punto débil de esta tecnología es que el proveedor de los carnés la empresa "bytes", no brinda las llaves de encriptación con los cuales se ha programado los carnés, y tampoco brinda más soporte pues a nivel del mercado en general este tipo de tecnología es obsoleta y no brinda más soporte.
+Una de las principales problemáticas con la que cuenta la universidad, es la obsolescencia de la tecnología de los carnés que actualmente se utilizan, este carné ha entrado en desuso por diferentes razones, la principal de ellas es la seguridad; ya que el carnet myfare se puede clonar. El segundo punto débil de esta tecnología es que el proveedor de los carnés. La empresa "bytes", no brinda las llaves de encriptación con los cuales se ha programado los carnés, y tampoco brinda más soporte pues a nivel del mercado en general este tipo de tecnología es obsoleta y no brinda más soporte.
 
 - Limitaciones de la autenticación con huella
 
@@ -58,11 +58,19 @@ En este sentido, las entidades que manejan mecanismos técnicos para la identifi
 
 Siendo así, todas las empresas que manejan o tratan los datos biométricos de las personas, están en la obligación de solicitar la autorización para su recolección." [1]
 
-*No hay soporte para tecnologia myfare de los carnés
-*Es costoso
-Emanuel 
+- Autenticación por correo y contraseña:
 
+todos los servicios asociados a la universidad, se encuentran enlazados con el correo y la contraseña del SIA, es la forma más fácil y de seguridad interna que se puede emplear, sin embargo, podemos pensar en en alguna ocasión puede considerarse como no inseguro, al incrementar el contacto de las personas con el teclado, y sin una constante limpieza por parte del equipo, podría convertirse en un foco de contagio no solamente del COVID-19, sino, de otros gérmenes.
 
+## Alternativas contempladas para el sistema:
+
+considerando las anteriores limitaciones presentadas en el punto anterior, tuvimos en consideración las siguientes opciones.
+
+- Cambios de carné: existen tecnologías para usar, como por ejemplo Ntag216, con Chip DUI/DYI, tecnología RFID, permitirían no solamente crear una tarjeta de autenticación biométrica sino que permitirá tener una tecnología de tarjeta monedero segura.
+
+- Carné inteligentes: una opción que otras compañías  han adoptado para su uso, como bancos, aplicaciones plataformas móviles, puede ser una fuente de ahorro en tarjetas, pero una inversión en manejo de bases de datos.
+
+- Reconocimiento facial: esta tecnología permite almacenar información biométrica por parte de la universidad, por lo uqe su uso estaría limitado por la ley de tratamiento Datos Biométricos acorde a la Ley 1581 De 2012.
 
 # Soluciones iniciales
 
