@@ -52,6 +52,12 @@ Una de las principales problemática con la que cuenta la universidad es la obso
 
 - Limitaciones de la autenticación con huella
 
+Actualmente la ley sobre la recolección de los datos personales como la huella dactilar e imágenes, "los cuales son tratados por mecanismos técnicos que permiten reconocer a la persona por sus rasgos únicos e intransferibles. De este modo, estos datos son considerados de carácter sensible[1], dado que el uso indebido de esta información puede generar discriminación, entre otros.
+
+En este sentido, las entidades que manejan mecanismos técnicos para la identificación de las personas, o que realizan grabaciones de video en sus instalaciones, debe tener en cuenta que se encuentran obligadas, conforme a lo dispuesto por la Ley 1581 de 2012, a solicitar autorización por parte del titular de los mismos, informando a los titulares de datos personales que están siendo monitoreados por cámaras de video, e informando donde pueden acceder para conocer las políticas de privacidad, por medio de la publicación de los avisos.
+
+Siendo así, todas las empresas que manejan o tratan los datos biométricos de las personas, están en la obligación de solicitar la autorización para su recolección." [1]
+
 *No hay soporte para tecnologia myfare de los carnés
 *Es costoso
 Emanuel 
@@ -106,4 +112,6 @@ Diego
 # Elección de de la solución 
 
 Diego 
+
+[1] AZC Abogados. 2022. Tratamiento Datos Biometricos acorde a la Ley 1581 De 2012.. [online] Available at: <https://www.azc.com.co/tratamiento-datos-biometricos-acorde-a-la-ley-1581-de-2012/> [Accessed 3 May 2022].
  
