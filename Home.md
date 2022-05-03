@@ -32,6 +32,7 @@ Actualmente se utiliza 3 formas para hacer la autenticación de usuario:
 
 ![image](https://user-images.githubusercontent.com/70990883/166406005-6ac18990-5e64-4825-8d84-ec85c79379cf.png)
 - Contraseña correo institucional
+
 Según lo anterior, la maquina deberá tener la capacidad de realizar la autenticación de usuario, con el objetivo de disminuir la cantidad de tareas por parte del usuario, además de que se deben tener en cuenta las normas de Habeas Data, por el manejo de la información de los usuarios que consignan en la interfaz de la maquina.
 
 Para permitir tener la seguridad sobre el préstamo de los libros, se debe hacer la desensibilización de las cintas electromagnéticas, que tiene cada uno de los libros actualmente se hace uso de una maquina desensibilizadora de la empresa 3M:
