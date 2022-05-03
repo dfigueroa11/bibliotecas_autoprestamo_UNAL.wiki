@@ -122,10 +122,19 @@ Otro aspecto importante de esta solución es hacerla tan sencilla como sea posib
 
 # Evaluación de las soluciones
 
+Para la evaluación de las soluciones se proponen 3 criterios, en primer lugar que tan bien resuelve el problema, en segundo que tanto alivia el trabajo del personal de la biblioteca, y por último que tanto se encuentra la solución dentro de nuestro alcance. 
+
 
 <img width="600" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/47487793/166459264-0d8132ae-b0ad-4b96-bc57-571f2d330d07.png">
 
+En ese sentido se llega a la matriz vista anteriormente, en donde se ve que la solución de los casilleros y de la máquina de auto préstamo y auto devolución cumplen perfectamente con la solución, mientras que la máquina exclusiva de devolución no lo hace, pues no implementa ningún servicio para facilitar el préstamo de libros.
 
+Por otro lado la solución que más alivia el trabajo del personal es la última, sin embargo no tiene un puntaje perfecto, pues los trabajadores aun deben organizar los libros luego de ser devueltos; las otras dos soluciones tienen un peor desempeño, pues en la primera se requiere de alguien que llene los casilleros de préstamo y organice los libros, y en la segunda los empleados deben ocuparse del préstamo de libros.
+
+Finalmente la solución que se adapta mejor al alcance del proyecto es la última, pues la más sencilla y la que tendrá un costo menor, mientras que la segunda solución se torna muy compleja en tanto que requiere una obra civil, y la primera requiere un trabajo muy grande para la fabricación y operación de los casilleros.
+
+
+En resumen se nota como la opción de la máquina de auto préstamo y auto devolución es la solución más viable y de mejores prestaciones, por lo que se decide proceder con el diseño de dicha solución.
 
 
 [1] AZC Abogados. 2022. Tratamiento Datos Biometricos acorde a la Ley 1581 De 2012.. [online] Available at: <https://www.azc.com.co/tratamiento-datos-biometricos-acorde-a-la-ley-1581-de-2012/> [Accessed 3 May 2022].
