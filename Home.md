@@ -111,6 +111,15 @@ Sin embargo, es necesario mirar también los inconvenientes de esta alternativa:
 
 Finalmente al realizar un balance entre lo positivo y lo negativo de esta alternativa se decide descartar la opción de una máquina de devolución exclusiva
 
+## Máquina de auto préstamo y auto devolución
+
+
+Finalmente se considera como una solución viable la creación de una máquina de que permita a los usuarios realizar el autoprestamo y la autodevolución de los libros, de forma sencilla y sin la necesidad del apoyo del personal de las bibliotecas.
+
+Como se ha mencionado antes, los requisitos primordiales son que el dispositivo pueda identificar el libro, autenticar a los estudiantes, y sensibilizar o desensibilizar la banda de seguridad de los libros según sea el caso.
+
+Otro aspecto importante de esta solución es hacerla tan sencilla como sea posible, pero sin perder sus funcionalidades esenciales, de tal  forma que sea fácil y económicamente replicable. Esto con el fin de permitir una fácil escalabilidad del prototipo para poder cumplir con las necesidades de las bibliotecas de la universidad.
+
 
 [1] AZC Abogados. 2022. Tratamiento Datos Biometricos acorde a la Ley 1581 De 2012.. [online] Available at: <https://www.azc.com.co/tratamiento-datos-biometricos-acorde-a-la-ley-1581-de-2012/> [Accessed 3 May 2022].
  
