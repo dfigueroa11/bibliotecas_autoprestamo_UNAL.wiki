@@ -31,6 +31,9 @@ Actualmente se utiliza 3 formas para hacer la autenticación de usuario:
 - Lector de carné
 
 ![image](https://user-images.githubusercontent.com/70990883/166406005-6ac18990-5e64-4825-8d84-ec85c79379cf.png)
+
+Dentro de las especificaciones técnicas de las tarjetas se tiene que: son tarjetas Mifare Plus X, Mifare Desfire, Mifare Classic, de serial único, las llaves de inscripción y algoritmos de cifrado y robustos deben robustos de mínimo 1024 bits, compatible con el estándar ISO/IEC 14443-3 UIDS, mínimo de memoria de 4Kb, velocidad de comunicación de hasta 848 kbit/s, utilizando inscripción AES(Advanced Encryption Standard ) para permitir autenticidad, confidencialidad e integridad. De igual modo el carné almacenara información del usuario como el documento de identidad, Nombres y apellidos del usuario, tipo de vinculación, huella digital.
+
 - Contraseña correo institucional
 
 Según lo anterior, la maquina deberá tener la capacidad de realizar la autenticación de usuario, con el objetivo de disminuir la cantidad de tareas por parte del usuario, además de que se deben tener en cuenta las normas de Habeas Data, por el manejo de la información de los usuarios que consignan en la interfaz de la maquina.
