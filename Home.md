@@ -111,15 +111,6 @@ Sin embargo, es necesario mirar también los inconvenientes de esta alternativa:
 
 Finalmente al realizar un balance entre lo positivo y lo negativo de esta alternativa se decide descartar la opción de una máquina de devolución exclusiva
 
-## Máquina 2 en 1
-
-Diego 
-
-
-
-# Elección de de la solución 
-
-Diego 
 
 [1] AZC Abogados. 2022. Tratamiento Datos Biometricos acorde a la Ley 1581 De 2012.. [online] Available at: <https://www.azc.com.co/tratamiento-datos-biometricos-acorde-a-la-ley-1581-de-2012/> [Accessed 3 May 2022].
  
