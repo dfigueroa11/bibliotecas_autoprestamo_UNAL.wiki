@@ -123,8 +123,11 @@ Otro aspecto importante de esta solución es hacerla tan sencilla como sea posib
 # Evaluación de las soluciones
 
 
+<img width="600" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/47487793/166459264-0d8132ae-b0ad-4b96-bc57-571f2d330d07.png">
+
 
 
 
 [1] AZC Abogados. 2022. Tratamiento Datos Biometricos acorde a la Ley 1581 De 2012.. [online] Available at: <https://www.azc.com.co/tratamiento-datos-biometricos-acorde-a-la-ley-1581-de-2012/> [Accessed 3 May 2022].
  
+
