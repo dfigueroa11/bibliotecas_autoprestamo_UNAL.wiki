@@ -120,6 +120,11 @@ Como se ha mencionado antes, los requisitos primordiales son que el dispositivo 
 
 Otro aspecto importante de esta solución es hacerla tan sencilla como sea posible, pero sin perder sus funcionalidades esenciales, de tal  forma que sea fácil y económicamente replicable. Esto con el fin de permitir una fácil escalabilidad del prototipo para poder cumplir con las necesidades de las bibliotecas de la universidad.
 
+# Evaluación de las soluciones
+
+
+
+
 
 [1] AZC Abogados. 2022. Tratamiento Datos Biometricos acorde a la Ley 1581 De 2012.. [online] Available at: <https://www.azc.com.co/tratamiento-datos-biometricos-acorde-a-la-ley-1581-de-2012/> [Accessed 3 May 2022].
  
