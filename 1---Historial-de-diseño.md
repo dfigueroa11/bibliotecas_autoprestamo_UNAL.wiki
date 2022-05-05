@@ -18,11 +18,11 @@ De igual manera, se construye el proceso para la autodevolución:
 
 Sin embargo, no solo se consideran las acciones o tareas del usuario, también las que realizara el sistema, por ello inicialmente se construye el diagrama de flujo del sistema que se muestra a continuación, en el cual las líneas y cuadros punteados rojos sirven de evidencia como resultado del rediseño realizado producto de la reevaluación y la consideración de ciertas restricciones normativas. En especifico cada línea roja representa que se ha agregado un paso intermedio que se considera indispensable para el correcto funcionamiento del sistema; los recuadros punteados representan un cambio en el paso ocasionado por normativas de tratamientos de datos. 
 
-![Copia de Flujo de Bibliotecas](https://user-images.githubusercontent.com/43285046/166241752-977a0408-7919-4df3-aa46-d25f5af98950.png)
+![Copia de Flujo de Bibliotecas (1)](https://user-images.githubusercontent.com/43285046/166868382-27b3371a-aacb-427c-b17e-d4e067de4ef4.png)
 
 Haciendo los respectivos cambios en los lugares resaltados, se llega al diagrama final mostrado a continuación, el cual puede estar sujeto a cambios dependiendo del resultado de la iteración en el desarrollo del proyecto.
 
-![image](https://user-images.githubusercontent.com/43285046/166184444-625395d6-81d9-4969-8923-6fcb197dd150.png)
+![Flujo de Bibliotecas (1)](https://user-images.githubusercontent.com/43285046/166868401-16abc887-6efa-498f-968b-c1a2c0b1a2b7.png)
 
 El flujo anterior sigue de cerca las decisiones y tareas que se dan en el sistema para cumplir con lo que pide el usuario para un buen préstamo del libro.
 
