@@ -91,7 +91,7 @@ para 2400-2483.5
 Las emisiones de cualquier radiador intencional no deberán superar los niveles de intensidad de campo que se especifican en la siguiente tabla.
 
 
-|Frecuencia (MHz)|	Intensidad de campo (V/m)|	Distancia de medición (m)|
+|Frecuencia (MHz)|	Intensidad de campo (uV/m)|	Distancia de medición (m)|
 | :---:         |     :---:      |     :---:      | 
 |0.009-0.490	|2 400/ f (kHz)	|300|
 |0.490-1.705	|24 000/ f (kHz)	|30|
