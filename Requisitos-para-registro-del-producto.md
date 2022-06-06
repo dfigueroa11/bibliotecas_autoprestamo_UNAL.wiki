@@ -70,4 +70,6 @@ Sector tecnológico al que pertenece la invención.
 - Reseña de los dibujos.
 - Descripción de la mejor manera de ejecutar la invención.
 
-## Revindicaciones:
+## Reivindicaciones:
+
+Es la parte del documento técnico que define la materia que se desea proteger y, por lo tanto, determina el alcance de la protección, debiendo estar redactada de manera clara y concisa y estar enteramente sustentada en la descripción.
