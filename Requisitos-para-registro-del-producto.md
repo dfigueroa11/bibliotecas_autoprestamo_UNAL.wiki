@@ -1,0 +1,47 @@
+# Registro de marca
+(información de la Superintendencia de Industria y comercio)
+
+##¿Qué es una marca?
+Es una categoría de signo distintivo que identifica los productos o servicios de una empresa o empresario.
+
+## ¿Qué tipos de marcas existen?
+
+Nominativas: consisten en la escritura de la expresión, frase o palabra que se utiliza para identificar el producto o servicio, sin ningún tipo de acompañamiento, caracterización ni tipo de letra.
+
+Figurativas: Consisten solo en la representación gráfica del signo sin incluir ningún tipo de expresiones, letras, palabras o frases.
+
+Mixtas: Son la unión de las dos anteriores. Contienen un elemento nominativo (letras, palabras, o frases) como uno figurativo (gráfica abstracta o una figura)
+
+Tridimensionales: El signo representa un cuerpo que ocupa las tres dimensiones del espacio (alto, ancho y profundo) y que puede ser perceptible por el sentido de la vista o por el del tacto, es decir, que posee volumen porque ocupa por sí mismo un espacio determinado.
+
+Sonoras: El signo a proteger consiste solo en el sonido correspondiente, que normalmente es expresado en notas musicales, pero puede ser representado de otra forma.
+
+Olfativas: El signo a proteger consiste en el olor del producto o servicio.
+
+De color: El signo a proteger consiste en un color delimitado por una forma o una combinación de colores.
+
+## proceso
+
+1. definir el tipo de marca y cancelar el monto: $80.000 a $1.220.000 https://www.sic.gov.co/tasas-signos-distintivos
+
+2.consultar los antecedentes marcariosASO:
+para saber si existen marcas semejantes o idénticas registradas o en trámite puedan obstaculizar el registro de su marca
+
+3. clasificar los productos y/o servicios:
+La Clasificación Internacional de Niza es una clasificación de productos y servicios que se aplica para el registro de marcas.
+
+4. presentar la solicitud:
+
+- Presentación electrónica: (http://sipi.sic.gov.co/)
+
+- Presentación en físico
+
+5.seguimiento del trámite:
+
+El trámite de una solicitud de marca, debe cumplir con una serie de requisitos formales de presentación, plazos para los distintos trámites, publicación en la gaceta oficial, pagos de tasas, etc.
+
+# Registro ante la Superintendencia de industria y comercio de una patente
+
+## Definición de Patente según la SIC:
+
+La Patente es un privilegio que le otorga el Estado al inventor como reconocimiento de la inversión y esfuerzos realizados por éste para lograr una solución técnica que le aporte beneficios a la humanidad. Dicho privilegio consiste en el derecho a explotar exclusivamente el invento por un tiempo determinado.
