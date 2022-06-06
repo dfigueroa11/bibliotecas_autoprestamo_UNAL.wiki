@@ -18,7 +18,7 @@ Para esta prueba puede ser necesaria la implementación de puntos de acceso pred
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/85375999/172255174-079bd1c0-1f7a-40d1-9908-35635fd8c954.jpg" width="600" margin="auto">
+<img src="https://user-images.githubusercontent.com/85375999/172255174-079bd1c0-1f7a-40d1-9908-35635fd8c954.jpg" width="300" margin="auto">
 </p>
 
 Esta prueba generalmente es empleada para productos que se encuentran en una fase "madura" de su desarrollo, por lo que se espera que no sean necesarias nuevas revisiones, o que estas no impliquen un cambio muy significativo en la placa.
