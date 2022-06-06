@@ -21,10 +21,9 @@ Es una categoría de signo distintivo que identifica los productos o servicios d
 **De color:** El signo a proteger consiste en un color delimitado por una forma o una combinación de colores.
 
 ## proceso
-
 1. definir el tipo de marca y cancelar el monto: $80.000 a $1.220.000 https://www.sic.gov.co/tasas-signos-distintivos
 
-2.consultar los antecedentes marcariosASO:
+2. consultar los antecedentes marcariosASO:
 para saber si existen marcas semejantes o idénticas registradas o en trámite puedan obstaculizar el registro de su marca
 
 3. clasificar los productos y/o servicios:
