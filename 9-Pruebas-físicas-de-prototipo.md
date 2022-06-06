@@ -8,3 +8,14 @@ El objetivo de estas pruebas es el de conocer o identificar el estado del pcb, a
 - **Problemas de integridad de energía:** Fluctuación de voltajes, existencia de ruido de baja frecuencia, entre otros efectos.
 - **Distorsión de señales:** Existencia de grandes distorsiones en varias redes, sesgo en señales o comportamientos anómalos.
 - **Voltaje o corrientes incorrectos:** Si se emplean elementos incorrectos o en mal estado, se pueden producir tensiones o corrientes destructivas para el dispositivo. 
+
+Existen entonces distintos tipos de pruebas disponibles para las comprobaciones dentro de las PCB, algunas de estas son:
+
+## In-Circuit Testing
+El testeo interno del circuito, o por sus siglas en inglés ICT, es el tipo de prueba más robusto disponible. También es conocido como bed-of-nails test (prueba de cama de agujas). En este, una serie de brazos robóticos colocados para simular el diseño de la PCB, energiza y comprueba alimentando distintas secciones de la placa, que corresponden a distintos circuitos de la misma. El proceso ayuda a verificar la integridad de las soldaduras, mientras que la "cama de clavos" empuja a la cama de sondas para iniciar el test.
+
+Para esta prueba puede ser necesaria la implementación de puntos de acceso prediseñados que permitan a las sondas de la ICT hacer las conexiones del circuito. Esta prueba tiene ventajas en cuanto a que puede tener una cobertura superior al 90% de la placa, siendo que cerca del 85% de la prueba está libre de error humano. Todo ello a expensas del alto precio que posee la prueba. A continuación se presenta una imagen de los
+
+
+![download](https://user-images.githubusercontent.com/85375999/172255174-079bd1c0-1f7a-40d1-9908-35635fd8c954.jpg)
+ 
