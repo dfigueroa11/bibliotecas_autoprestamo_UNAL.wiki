@@ -73,3 +73,28 @@ Sector tecnológico al que pertenece la invención.
 ## Reivindicaciones:
 
 Es la parte del documento técnico que define la materia que se desea proteger y, por lo tanto, determina el alcance de la protección, debiendo estar redactada de manera clara y concisa y estar enteramente sustentada en la descripción.
+
+## Dibujos
+
+Aquellas en las que los dibujos sean necesarios para su comprensión.
+
+## Resumen
+
+Es una síntesis de la divulgación técnica contenida en la solicitud de patente.
+
+## contenido de la solicitud
+
+- La indicación de que se solicita la concesión de una patente.
+- Datos de identificación del solicitante.
+- La descripción de la invención.
+- Dibujos de ser estos pertinentes.
+- Comprobante de pago de la tasa de presentación de la solicitud
+
+## en caso de no ser aprobado
+
+El solicitante tendrá dos (2) meses para complementar la solicitud a partir de la fecha de notificación por parte de la SIC de la correspondiente comunicación. Una vez conteste el requerimiento aportando la información faltante, se le asignará fecha de presentación a la solicitud.
+
+## Información importante
+
+La carga de la búsqueda de la existencia de la patente recae sobre la persona que requiere la patente. 
+
