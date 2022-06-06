@@ -33,3 +33,8 @@ La _FLying probe Test_ es una prueba menos costosa que la ya mencionada ICT, sal
 - Inductancia 
 - Problemas de diodo
 
+Esta prueba funciona mediante una serie de agujas agarradas a una sonda con movilidad en los ejes x-y, que son situadas con el fin de que coincidan con el archivo CAD. Para ciertas aplicaciones, resulta más conveniente y efectivo en temas de costo, únicamente emplear esta prueba en lugar de la ICT, considerando los gastos y la cantidad de precisión requerida en la prueba.
+
+## Inspección óptica automática
+
+AOI por sus siglas en inglés para _Automated optical inspection_, emplea cámaras bien sea en 2D o 3D para realizar una inspección a través de fotos de la PCB. El programa que controla la prueba se encarga de hacer una comparación detallada entre las imágenes capturadas, y un esquemático computarizado detallado.
