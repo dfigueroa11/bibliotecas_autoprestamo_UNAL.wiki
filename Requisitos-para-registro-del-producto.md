@@ -95,5 +95,7 @@ El solicitante tendrá dos (2) meses para complementar la solicitud a partir de 
 
 ## Información importante
 
-La carga de la búsqueda de la existencia de la patente recae sobre la persona que requiere la patente. 
+- La carga de la búsqueda de la existencia de la patente recae sobre la persona que requiere la patente. 
+- se debe pagar una Anualidad y ejercer el derecho a la patente en 3 años.
+- las tasas está reflejadas en la siguiente página: https://www.sic.gov.co/sites/default/files/files/Resolucion_64742_2016-2.pdf 
 
