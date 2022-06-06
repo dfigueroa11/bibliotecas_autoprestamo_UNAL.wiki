@@ -16,6 +16,5 @@ El testeo interno del circuito, o por sus siglas en inglés ICT, es el tipo de p
 
 Para esta prueba puede ser necesaria la implementación de puntos de acceso prediseñados que permitan a las sondas de la ICT hacer las conexiones del circuito. Esta prueba tiene ventajas en cuanto a que puede tener una cobertura superior al 90% de la placa, siendo que cerca del 85% de la prueba está libre de error humano. Todo ello a expensas del alto precio que posee la prueba. A continuación se presenta una imagen de los
 
-<p align="center">
+
 ![download](https://user-images.githubusercontent.com/85375999/172255174-079bd1c0-1f7a-40d1-9908-35635fd8c954.jpg)
- </p>
