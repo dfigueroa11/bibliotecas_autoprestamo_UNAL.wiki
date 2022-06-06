@@ -17,6 +17,11 @@ El testeo interno del circuito, o por sus siglas en inglés ICT, es el tipo de p
 Para esta prueba puede ser necesaria la implementación de puntos de acceso prediseñados que permitan a las sondas de la ICT hacer las conexiones del circuito. Esta prueba tiene ventajas en cuanto a que puede tener una cobertura superior al 90% de la placa, siendo que cerca del 85% de la prueba está libre de error humano. Todo ello a expensas del alto precio que posee la prueba. A continuación se presenta una imagen de como luce esta prueba:
 
 
-![download](https://user-images.githubusercontent.com/85375999/172255174-079bd1c0-1f7a-40d1-9908-35635fd8c954.jpg)
+<p align="center">
+<img src="[Imagenes/Cargador-Bateria.png](https://user-images.githubusercontent.com/85375999/172255174-079bd1c0-1f7a-40d1-9908-35635fd8c954.jpg)" width="600" margin="auto">
+</p>
 
 Esta prueba generalmente es empleada para productos que se encuentran en una fase "madura" de su desarrollo, por lo que se espera que no sean necesarias nuevas revisiones, o que estas no impliquen un cambio muy significativo en la placa.
+
+## Prueba de sondas volantes
+La _FLying probe Test_ es una prueba menos costosa que la ya mencionada ICT, salvo que la cantidad de revisiones o comprobaciones que puede realizar es menor dado que esta es no energizada. Algunos de los puntos que esta puede revisar son:
