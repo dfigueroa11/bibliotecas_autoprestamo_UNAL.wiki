@@ -1,7 +1,7 @@
 # Registro de marca
 (información de la Superintendencia de Industria y comercio)
 
-##¿Qué es una marca?
+## ¿Qué es una marca?
 Es una categoría de signo distintivo que identifica los productos o servicios de una empresa o empresario.
 
 ## ¿Qué tipos de marcas existen?
@@ -45,3 +45,29 @@ El trámite de una solicitud de marca, debe cumplir con una serie de requisitos 
 ## Definición de Patente según la SIC:
 
 La Patente es un privilegio que le otorga el Estado al inventor como reconocimiento de la inversión y esfuerzos realizados por éste para lograr una solución técnica que le aporte beneficios a la humanidad. Dicho privilegio consiste en el derecho a explotar exclusivamente el invento por un tiempo determinado.
+
+## Beneficios:
+
+Ser el único que durante 20 años puede explotar el invento. La explotación puede consistir en comercializar exclusiva y directamente el producto patentado, o por intermedio de terceros otorgando licencia. La legislación vigente en materia de patentes está contenida en la Decisión 486 de 2000 de la Comisión de la Comunidad Andina, norma aplicable a todos los países miembros de la Comunidad Andina.
+
+## documentos 
+
+1. Llenar el petitorio
+2. Resumen
+3. La descripción del invento.
+4. Las reivindicaciones.
+5. Figuras o ejemplos.
+6. El comprobante de pago
+7. Si se presenta por intermedio de un abogado debe presentarse el poder otorgado a éste.
+
+## Descripción 
+
+La descripción debe incluir la siguiente información:
+
+Sector tecnológico al que pertenece la invención.
+- La tecnología anterior conocida por el inventor.
+- Descripción en términos que permita la comprensión del problema técnico y de la solución portada por la invención.
+- Reseña de los dibujos.
+- Descripción de la mejor manera de ejecutar la invención.
+
+## Revindicaciones:
