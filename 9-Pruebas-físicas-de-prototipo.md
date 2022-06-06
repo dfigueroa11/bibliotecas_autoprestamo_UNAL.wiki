@@ -25,3 +25,11 @@ Esta prueba generalmente es empleada para productos que se encuentran en una fas
 
 ## Prueba de sondas volantes
 La _FLying probe Test_ es una prueba menos costosa que la ya mencionada ICT, salvo que la cantidad de revisiones o comprobaciones que puede realizar es menor dado que esta es no energizada. Algunos de los puntos que esta puede revisar son:
+
+- Abiertos
+- Corto
+- Resistencia
+- Capacitancia 
+- Inductancia 
+- Problemas de diodo
+
