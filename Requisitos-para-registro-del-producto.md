@@ -6,19 +6,19 @@ Es una categoría de signo distintivo que identifica los productos o servicios d
 
 ## ¿Qué tipos de marcas existen?
 
-Nominativas: consisten en la escritura de la expresión, frase o palabra que se utiliza para identificar el producto o servicio, sin ningún tipo de acompañamiento, caracterización ni tipo de letra.
+**Nominativas:** consisten en la escritura de la expresión, frase o palabra que se utiliza para identificar el producto o servicio, sin ningún tipo de acompañamiento, caracterización ni tipo de letra.
 
-Figurativas: Consisten solo en la representación gráfica del signo sin incluir ningún tipo de expresiones, letras, palabras o frases.
+**Figurativas:** Consisten solo en la representación gráfica del signo sin incluir ningún tipo de expresiones, letras, palabras o frases.
 
-Mixtas: Son la unión de las dos anteriores. Contienen un elemento nominativo (letras, palabras, o frases) como uno figurativo (gráfica abstracta o una figura)
+**Mixtas:** Son la unión de las dos anteriores. Contienen un elemento nominativo (letras, palabras, o frases) como uno figurativo (gráfica abstracta o una figura)
 
-Tridimensionales: El signo representa un cuerpo que ocupa las tres dimensiones del espacio (alto, ancho y profundo) y que puede ser perceptible por el sentido de la vista o por el del tacto, es decir, que posee volumen porque ocupa por sí mismo un espacio determinado.
+**Tridimensionales:** El signo representa un cuerpo que ocupa las tres dimensiones del espacio (alto, ancho y profundo) y que puede ser perceptible por el sentido de la vista o por el del tacto, es decir, que posee volumen porque ocupa por sí mismo un espacio determinado.
 
-Sonoras: El signo a proteger consiste solo en el sonido correspondiente, que normalmente es expresado en notas musicales, pero puede ser representado de otra forma.
+**Sonoras:** El signo a proteger consiste solo en el sonido correspondiente, que normalmente es expresado en notas musicales, pero puede ser representado de otra forma.
 
-Olfativas: El signo a proteger consiste en el olor del producto o servicio.
+**Olfativas:** El signo a proteger consiste en el olor del producto o servicio.
 
-De color: El signo a proteger consiste en un color delimitado por una forma o una combinación de colores.
+**De color:** El signo a proteger consiste en un color delimitado por una forma o una combinación de colores.
 
 ## proceso
 
