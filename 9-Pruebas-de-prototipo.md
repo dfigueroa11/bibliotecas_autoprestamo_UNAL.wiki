@@ -125,9 +125,17 @@ Por otro lado, las pruebas automatizadas se realizan a través de una máquina q
 - **Pruebas de rendimiento:** Las pruebas de rendimiento comprueban el comportamiento del sistema cuando está sometido a una carga importante. Estas pruebas no son funcionales y pueden tener la forma variada de entender la fiabilidad, la estabilidad y la disponibilidad de la plataforma; por ejemplo, puede estar observando tiempos de respuesta al ejecutar un gran número de solicitudes, o cómo se comporta el sistema con una cantidad significativa de datos.
 
 
+# Pruebas físicas sobre la carcasa
+
+Para realizar la pruebas necesarias para certificar algún producto con las normas IP se realizan 2 pruebas, una para examinar la protección contra polvo y otra para la protección contra agua. Cada una de las pruebas está compuesta por 2 etapas, una etapa de exposición y una etapa de evaluación del funcionamiento del equipo. 
+
+En cuanto a la prueba para determinar la protección contra polvo, los productos a certificar son ingresados a una cámara especializada que arroja polvo y arena al producto, además esta cámara está especialmente calibrada para medir ciertas condiciones como la humedad, la temperatura y la velocidad del viento y concentración de partículas de polvo en el aire[2]. 
+
+En cuanto a las pruebas de protección contra agua existen distintas pruebas que se pueden realizar, por ejemplo pruebas en las que se sumerge el dispositivo hasta una cierta profundidad, rociado de agua y exposición a un chorro continuo de agua [2]. 
 
 
 
 # Referencias
 
 [1]Los distintos tipos de pruebas de software. PITTET S. [En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
+[2] Sand and Dust testing. Element. [online] available on: https://www.element.com/product-qualification-testing-services/sand-and-dust-testing
