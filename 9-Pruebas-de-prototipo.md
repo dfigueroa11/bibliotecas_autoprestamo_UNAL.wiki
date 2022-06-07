@@ -104,10 +104,35 @@ Habiendo hecho la investigación de cuales son las pruebas físicas presentes en
 
 
 
-# Pruebas de Software
+# Pruebas de Software [1]
 
 Es importante decidir si se realizan pruebas manuales o automatizadas, ya que dependiendo del nivel en donde se realice la prueba, su costo puede ser determinante a la hora de realizar un proyecto. 
 
 Las pruebas manuales son realizadas personalmente, interactuando con el software y las API con las herramientas adecuadas. Pueden ser muy costosas, ya que requieren que alguien configure un entorno y ejecute las pruebas, y además son propensas a errores humanos.
 
 Por otro lado, las pruebas automatizadas se realizan a través de una máquina que ejecuta un script de prueba escrito con antelación. Estas pruebas pueden variar mucho en cuanto a complejidad, desde comprobar un único método en una clase hasta comprobar que al realizar una secuencia de acciones complejas en la IU se generan los mismos resultados. Las pruebas automatizadas son mucho más potentes y fiables que las manuales, pero su calidad depende de lo bien que se hayan escrito los scripts de las pruebas.
+
+## Tipos de pruebas de Software
+
+- **Pruebas unitarias:** Las pruebas unitarias son de muy bajo nivel. Están compuestas de pruebas de métodos y funciones individuales de las clases, componentes o módulos que usa el software. En general, las pruebas unitarias son bastante baratas de automatizar.
+
+- **Pruebas de integración:** Las pruebas de integración verifican que los distintos módulos o servicios utilizados por tu aplicación funcionan bien en conjunto. Por ejemplo, se puede probar la interacción con la base de datos o asegurarse de que los microservicios funcionan bien en conjunto y según lo esperado. Estos tipos de pruebas son más costosos de ejecutar, ya que requieren que varias partes de la aplicación estén en marcha.
+
+- **Pruebas funcionales:** Las pruebas funcionales se centran en los requisitos empresariales de una aplicación. Solo verifican el resultado de una acción y no comprueban los estados intermedios del sistema al realizar dicha acción.
+
+A veces, se confunden las pruebas de integración con las funcionales, ya que ambas requieren que varios componentes interactúen entre sí. La diferencia es que una prueba de integración puede simplemente verificar que puedes hacer consultas en la base de datos, mientras que una prueba funcional esperaría obtener un valor específico desde la base de datos, según dicten los requisitos del producto.
+Pruebas integrales
+Las pruebas integrales replican el comportamiento de un usuario con el software en un entorno de aplicación completo. Además, verifican que diversos flujos de usuario funcionen según lo previsto, y pueden ser tan sencillos como cargar una página web o iniciar sesión, o mucho más complejos, como la verificación de notificaciones de correo electrónico, pagos en línea, etc.
+Las pruebas integrales son muy útiles, pero son costosas de llevar a cabo y pueden resultar difíciles de mantener cuando están automatizadas. Se recomienda tener algunas pruebas integrales clave y depender más de pruebas de menor nivel (unitarias y de integración) para poder detectar rápidamente nuevos cambios.
+Pruebas de aceptación
+Las pruebas de aceptación son pruebas formales ejecutadas para verificar si un sistema satisface los requisitos empresariales. Requieren que toda la aplicación esté en marcha y que se centre en replicar las conductas de los usuarios. Sin embargo, también pueden ir más allá y medir el rendimiento del sistema y rechazar cambios si no se han cumplido determinados objetivos.
+Pruebas de rendimiento
+Las pruebas de rendimiento comprueban el comportamiento del sistema cuando está sometido a una carga importante. Estas pruebas no son funcionales y pueden tener la forma variada de entender la fiabilidad, la estabilidad y la disponibilidad de la plataforma; por ejemplo, puede estar observando tiempos de respuesta al ejecutar un gran número de solicitudes, o cómo se comporta el sistema con una cantidad significativa de datos.
+Por su naturaleza, las pruebas de rendimiento pueden ser bastante costosas de implementar y ejecutar, pero pueden ayudarte a entender si los nuevos cambios van a degradar tu sistema.
+Pruebas de humo
+Las pruebas de humo son pruebas básicas que sirven para comprobar la funcionalidad básica de la aplicación. Están concebidas para ejecutarse rápido, y su objetivo es ofrecerte la seguridad de que las principales funciones de tu sistema funcionan según lo previsto.
+Las pruebas de humo pueden resultar útiles justo después de realizar una compilación nueva para decidir si se pueden ejecutar o no pruebas más caras, o inmediatamente después de una implementación para asegurarse de que la aplicación funciona correctamente en el entorno que se acaba de implementar.
+
+#Referencias
+
+[1]Los distintos tipos de pruebas de software. PITTET S.[En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
