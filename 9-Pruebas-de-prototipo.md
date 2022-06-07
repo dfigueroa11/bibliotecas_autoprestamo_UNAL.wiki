@@ -82,7 +82,16 @@ Existen además otro tipo de pruebas físicas que se le pueden realizar a un cir
 - Prueba de pelado: Mide la fuerza necesaria para desprender a una placa de circuito impreso de las trazas que la componen.
 - Solder float test: Determina el nivel de estrés térmico máximo que pueden soportar los huecos de una PCB.
 
-Todas estas pruebas poseen ventajas y desventajas en términos de cobertura, precisión, cantidad de error humano y precio. Por ello una sola PCB no es sometida a todas ellos, sino aquellas que el diseñador haya considerado convenientes para verificar el funcionamiento de su dispositivo. Así mismo, estas no son realizadas por el propio diseñador, más son llevadas a cabo por compañías especializadas en el montaje de circuitos impresos, conocidas como _Electronic
+Todas estas pruebas poseen ventajas y desventajas en términos de cobertura, precisión, cantidad de error humano y precio. Por ello una sola PCB no es sometida a todas ellos, sino aquellas que el diseñador haya considerado convenientes para verificar el funcionamiento de su dispositivo. Así mismo, estas no son realizadas por el propio diseñador, más son llevadas a cabo por compañías especializadas en el montaje de circuitos impresos, conocidas como _Electronic contract manufacturers_ (ECM).
+
+## Pruebas físicas a realizar
+Habiendo hecho la investigación de cuales son las pruebas físicas presentes en la industria, y contrastado con las capacidades presentes en el curso, se optó por realizar las siguientes pruebas físicas para el proyecto:
+- **Revisión visual preliminar:** Como primera verificación, siempre es valido realizar una revisión visual del estado de la placa, donde se pretende buscar posibles desperfectos tanto en el trazado de las pistas, como en la colocación y soldadura de los elementos. En caso de que exista algún desperfecto se busca corregir antes de la energización.
+- **Prueba de alimentación:** Como prueba preliminar es necesario conocer si la placa diseñada realmente recibe energía al momento de ser encendida, y no existen cortos o señales visibles de desperfectos (por ejemplo humo o quemaduras en la placa).
+- **Medición de voltajes:** Luego de pasar la prueba anterior, se realiza medición de voltajes de alimentación tanto a las secciones de potencia como digitales, en donde se busca que existan 12V para la sección de potencia y 3.3 de alimentación en el microcontrolador.
+- **Prueba de tipeo en el teclado:** Dado que el teclado es una parte vital para el funcionamiento del dispositivo, se busca probar el correcto funcionamiento de cada una de las teclas del mismo. Una prueba más exhaustiva buscaría que tanta probabilidad de fallo hay después de X accionamientos de las teclas, pero este dato viene ya expresado por parte del fabricante del teclado.
+- **Prueba de alimentación continua:** Como se observó en las pruebas presentes en la industria, una de las más comunes es la de _Burn-in_, por lo que se propone realizar una prueba similar, en donde se mantenga alimentado el circuito durante un periodo superior a 48 horas, para así asegurar que este no falla después de determinado tiempo.
+
 
 
 
