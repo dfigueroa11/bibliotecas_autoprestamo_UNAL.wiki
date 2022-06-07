@@ -49,10 +49,46 @@ Este método de prueba puede ser útil para una inspección temprEana de problem
 - AOI y sonda flotante
 - AOI e ICT
 
-## Prueba de quemado
+## Prueba de quemado (Burn-in test)
 Este tipo de prueba es de las más exigentes dentro de la gama de comprobaciones a las que se puede someter una PCB, y generalmente resulta en la **destrucción del prototipo**. El fin de esta prueba es determinar los límites máximos de funcionamiento de la placa, así como la capacidad de carga con el fin de detectar fallas tempranas.
 
-![image](https://user-images.githubusercontent.com/85375999/172288543-337f3847-cf70-41ec-975b-c4bdd0b8c19d.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/85375999/172288543-337f3847-cf70-41ec-975b-c4bdd0b8c19d.png" width="300" margin="auto">
+</p>
+
+El _Burn-in test_ consiste en mantener energizada la placa en sus máximos limites de funcionamiento durante un periodo de 48 a 168 horas. Si la placa falla, se conoce como "fallo temprano" y especialmente problemático en aplicaciones militares o médicas.
+
+## Inspección de Rayos X
+Más que una prueba, este método se emplea como herramienta de inspección en la cual un técnico de rayos x se encarga de revisar la placa para localizar defectos dentro de:
+- Conexiones soldadas
+- Trazas internas
+- Caminos true-hole
+
+Las inspecciones se pueden realizar tanto en 2D como en 3D, siendo esta segunda más beneficiosa en términos de velocidad de la revisión. Este tipo de prueba permite captar efectos no visibles a simple vista y que pueden estar "escondidos", como por ejemplo las uniones de soldadura generadas en los arreglos de esferas de estaño que se encuentran debajo de los empaquetados de chips. Aunque es una revisión que puede resultar muy útil, tiene que ser realizada por un técnico experimentado. 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/85375999/172291802-4f4da6d0-c960-480b-956d-68ee42d82f81.png" width="300" margin="auto">
+</p>
+
+## Prueba funcional
+Es el tipo de prueba más clásico y sencillo, en donde el diseñador o la empresa encarga del montaje completo del dispositivo, y se comprueba si **este funciona y enciende según lo esperado**. Se considera una prueba preliminar ya que no ofrece más información más que el encendido del propio dispositivo.
+
+## Otras pruebas 
+Existen además otro tipo de pruebas físicas que se le pueden realizar a un circuito impreso, que buscan probar funcionamiento de la placa dentro de un entorno similar al que se encontrará como producto final. Algunas de estas pruebas son:
+- Prueba de soldabilidad: Asegura la rigidez de la superficie para incrementar las posibilidades de puntos de soldadura óptimos. 
+- Prueba de contaminación de la PCB: Detecta la presencia de partículas y elementos no deseados en la placa, que puedan ocasionar corrosión u otros problemas a largo plazo.
+- Pruebas de micro seccionamiento: Esta prueba busca por cortos, abiertos, defectos de manufactura y otros problemas.
+- Time-domain reflectometer (TDR): Dentro de las PCB de altas frecuencias, debido a la importancia de las impedancias, los acoples y demás parámetros, se realiza esta prueba para conocer las características de las líneas de transmisión mediante la detección de ondas reflejadas.
+- Prueba de pelado: Mide la fuerza necesaria para desprender a una placa de circuito impreso de las trazas que la componen.
+- Solder float test: Determina el nivel de estrés térmico máximo que pueden soportar los huecos de una PCB.
+
+Todas estas pruebas poseen ventajas y desventajas en términos de cobertura, precisión, cantidad de error humano y precio. Por ello una sola PCB no es sometida a todas ellos, sino aquellas que el diseñador haya considerado convenientes para verificar el funcionamiento de su dispositivo. Así mismo, estas no son realizadas por el propio diseñador, más son llevadas a cabo por compañías especializadas en el montaje de circuitos impresos, conocidas como _Electronic
+
+
+
+
+
+
 
 # Pruebas de Software
 
