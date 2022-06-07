@@ -131,11 +131,23 @@ Para realizar la pruebas necesarias para certificar algún producto con las norm
 
 En cuanto a la prueba para determinar la protección contra polvo, los productos a certificar son ingresados a una cámara especializada que arroja polvo y arena al producto, además esta cámara está especialmente calibrada para medir ciertas condiciones como la humedad, la temperatura y la velocidad del viento y concentración de partículas de polvo en el aire[2]. 
 
-En cuanto a las pruebas de protección contra agua existen distintas pruebas que se pueden realizar, por ejemplo pruebas en las que se sumerge el dispositivo hasta una cierta profundidad, rociado de agua y exposición a un chorro continuo de agua [2]. 
+En cuanto a las pruebas de protección contra agua existen distintas pruebas que se pueden realizar, por ejemplo pruebas en las que se sumerge el dispositivo hasta una cierta profundidad, rociado de agua y exposición a un chorro continuo de agua [3]. 
+
+## Pruebas sobre la carcasa que podemos realizar
+
+Claramente como nosotros no contamos con los equipos necesarios para hacer pruebas de protección contra polvo nos es imposible realizar una prueba medianamente similar a la realizada por laboratorios certificados, sin embargo para probar la protección contra polvo de nuestro prototipo se podría dejar el dispositivo durante un dia en un lugar en el que esté expuesto al polvo, y luego revisar que tanto polvo logra entrar al interior de la carcasa.
+
+En cuanto a la protección contra líquidos, dado que nuestro producto no requiere tener un alto grado de protección, se propone realizar una pequeña prueba para evaluar la protección contra un rociado leve. Para ello se puede utilizar un aspersor de agua y rociar el la carcasa desde una distancia de 1m, y luego evaluar el funcionamiento del equipo.
 
 
+Además es posible realizar otras pruebas más específicas para nuestro producto en particular, por ejemplo en vista de que los usuarios pondrán libros sobre la carcasa para hacer el proceso de identificación del libro y desmagnetización, se puede probar la rigidez de la carcasa y su capacidad de soportar peso, en particular se puede probar la resistencia a una carga de 5Kg que es mucho más de lo que pesa cualquier libro promedio. 
+
+También se puede probar la resistencia contra impactos, pues de pronto un usuario puede dejar caer accidentalmente un libro sobre la carcaza en vez de ponerlo sobre ella delicadamente, en ese sentido se puede probar la integridad de la carcasa frente al impacto generado por un libro que se deja caer desde una altura de 50cm.
+
+Por último es posible realizar una prueba destructiva para determinar la resistencia de la carcasa a caídas, esto debido a que la máquina será diseñada para que sea colocada sobre una mesa y sea usada desde ahí, pero frente a un uso extremadamente descuidado es posible que un usuario la tire de la mesa, o que el personal de la biblioteca la deje caer mientras la instala. por eso se puede examinar el resultado de dejar caer la carcasa desde una altura de 1m.
 
 # Referencias
 
 [1]Los distintos tipos de pruebas de software. PITTET S. [En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
 [2] Sand and Dust testing. Element. [online] available on: https://www.element.com/product-qualification-testing-services/sand-and-dust-testing
+[3] Ingres Protection (IP) Testing. Element. [online] available on: https://www.element.com/product-qualification-testing-services/ip-ingress-protection-testing
