@@ -54,5 +54,5 @@ Este tipo de prueba es de las más exigentes dentro de la gama de comprobaciones
 
 ![image](https://user-images.githubusercontent.com/85375999/172288543-337f3847-cf70-41ec-975b-c4bdd0b8c19d.png)
 
-#Pruebas de Software
+# Pruebas de Software
 
