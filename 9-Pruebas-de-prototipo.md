@@ -107,5 +107,7 @@ Habiendo hecho la investigación de cuales son las pruebas físicas presentes en
 # Pruebas de Software
 
 Es importante decidir si se realizan pruebas manuales o automatizadas, ya que dependiendo del nivel en donde se realice la prueba, su costo puede ser determinante a la hora de realizar un proyecto. 
+
 Las pruebas manuales son realizadas personalmente, interactuando con el software y las API con las herramientas adecuadas. Pueden ser muy costosas, ya que requieren que alguien configure un entorno y ejecute las pruebas, y además son propensas a errores humanos.
+
 Por otro lado, las pruebas automatizadas se realizan a través de una máquina que ejecuta un script de prueba escrito con antelación. Estas pruebas pueden variar mucho en cuanto a complejidad, desde comprobar un único método en una clase hasta comprobar que al realizar una secuencia de acciones complejas en la IU se generan los mismos resultados. Las pruebas automatizadas son mucho más potentes y fiables que las manuales, pero su calidad depende de lo bien que se hayan escrito los scripts de las pruebas.
