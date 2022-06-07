@@ -91,6 +91,11 @@ Habiendo hecho la investigación de cuales son las pruebas físicas presentes en
 - **Medición de voltajes:** Luego de pasar la prueba anterior, se realiza medición de voltajes de alimentación tanto a las secciones de potencia como digitales, en donde se busca que existan 12V para la sección de potencia y 3.3 de alimentación en el microcontrolador.
 - **Prueba de tipeo en el teclado:** Dado que el teclado es una parte vital para el funcionamiento del dispositivo, se busca probar el correcto funcionamiento de cada una de las teclas del mismo. Una prueba más exhaustiva buscaría que tanta probabilidad de fallo hay después de X accionamientos de las teclas, pero este dato viene ya expresado por parte del fabricante del teclado.
 - **Prueba de alimentación continua:** Como se observó en las pruebas presentes en la industria, una de las más comunes es la de _Burn-in_, por lo que se propone realizar una prueba similar, en donde se mantenga alimentado el circuito durante un periodo superior a 48 horas, para así asegurar que este no falla después de determinado tiempo.
+- **Prueba de continuidad conexiones entre placas:** Puesto que el control de la PCB de la zona de potencia depende de aquella que posee el microprocesador, se debe realizar una prueba de continuidad entre las conexiones de ambas. 
+- **Medición de corriente:** Como parámetro necesario dentro de la zona del desmagnetizador, resulta útil la medición de la corriente que se emplea para este fin, y con ello obtener una idea del campo magnético generado. Esta prueba podría ser realizada con una pinza amperimétrica.
+- **Prueba de magnetización y desmagnetización de bandas de seguridad:** Finalmente, como parte esencial del proyecto, este debe ser capaz de magnetizar y/o desmagnetizar una banda de seguridad para libros de biblioteca. Por lo tanto, se espera realizar una sensibilización y des sensibilización de una cinta de seguridad de prueba para corroborar el funcionamiento de esta sección del proyecto. De manera intensiva, se propondría realizar múltiples ciclos de seguridad, para verificar la robustez del circuito.
+
+ 
 
 
 
