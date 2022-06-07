@@ -128,6 +128,6 @@ Por otro lado, las pruebas automatizadas se realizan a través de una máquina q
 
 
 
-#Referencias
+# Referencias
 
 [1]Los distintos tipos de pruebas de software. PITTET S. [En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
