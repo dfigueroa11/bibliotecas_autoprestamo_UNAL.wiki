@@ -38,3 +38,18 @@ Esta prueba funciona mediante una serie de agujas agarradas a una sonda con movi
 ## Inspección óptica automática
 
 AOI por sus siglas en inglés para _Automated optical inspection_, emplea cámaras bien sea en 2D o 3D para realizar una inspección a través de fotos de la PCB. El programa que controla la prueba se encarga de hacer una comparación detallada entre las imágenes capturadas, y un esquemático computarizado detallado.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/85375999/172286221-a0b76fa1-9d6d-49e6-8d6e-ea6cb1e2ea1e.png" width="300" margin="auto">
+</p>
+
+Este método de prueba puede ser útil para una inspección temprEana de problemas dentro de la placa, sin embargo no ofrece una cobertura completa de los funcionamientos de la placa dado que esta no es energizada durante la prueba. A pesar de la facilidad de la AOI, esta no debe ser empleada como única prueba de rectificación de funcionamiento, sino que se sugiere que sea empleada en combo como:
+- AOI y sonda flotante
+- AOI e ICT
+
+## Prueba de quemado
+Este tipo de prueba es de las más exigentes dentro de la gama de comprobaciones a las que se puede someter una PCB, y generalmente resulta en la **destrucción del prototipo**. El fin de esta prueba es determinar los límites máximos de funcionamiento de la placa, así como la capacidad de carga con el fin de detectar fallas tempranas.
+
+![image](https://user-images.githubusercontent.com/85375999/172288543-337f3847-cf70-41ec-975b-c4bdd0b8c19d.png)
+
+
