@@ -149,5 +149,7 @@ Por último es posible realizar una prueba destructiva para determinar la resist
 # Referencias
 
 [1]Los distintos tipos de pruebas de software. PITTET S. [En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
+
 [2] Sand and Dust testing. Element. [online] available on: https://www.element.com/product-qualification-testing-services/sand-and-dust-testing
+
 [3] Ingres Protection (IP) Testing. Element. [online] available on: https://www.element.com/product-qualification-testing-services/ip-ingress-protection-testing
