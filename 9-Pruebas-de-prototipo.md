@@ -53,7 +53,7 @@ Este método de prueba puede ser útil para una inspección temprEana de problem
 Este tipo de prueba es de las más exigentes dentro de la gama de comprobaciones a las que se puede someter una PCB, y generalmente resulta en la **destrucción del prototipo**. El fin de esta prueba es determinar los límites máximos de funcionamiento de la placa, así como la capacidad de carga con el fin de detectar fallas tempranas.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/85375999/172288543-337f3847-cf70-41ec-975b-c4bdd0b8c19d.png" width="300" margin="auto">
+<img src="https://user-images.githubusercontent.com/85375999/172288543-337f3847-cf70-41ec-975b-c4bdd0b8c19d.png" width="600" margin="auto">
 </p>
 
 El _Burn-in test_ consiste en mantener energizada la placa en sus máximos limites de funcionamiento durante un periodo de 48 a 168 horas. Si la placa falla, se conoce como "fallo temprano" y especialmente problemático en aplicaciones militares o médicas.
@@ -67,7 +67,7 @@ Más que una prueba, este método se emplea como herramienta de inspección en l
 Las inspecciones se pueden realizar tanto en 2D como en 3D, siendo esta segunda más beneficiosa en términos de velocidad de la revisión. Este tipo de prueba permite captar efectos no visibles a simple vista y que pueden estar "escondidos", como por ejemplo las uniones de soldadura generadas en los arreglos de esferas de estaño que se encuentran debajo de los empaquetados de chips. Aunque es una revisión que puede resultar muy útil, tiene que ser realizada por un técnico experimentado. 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/85375999/172291802-4f4da6d0-c960-480b-956d-68ee42d82f81.png" width="300" margin="auto">
+<img src="https://user-images.githubusercontent.com/85375999/172291802-4f4da6d0-c960-480b-956d-68ee42d82f81.png" width="400" margin="auto">
 </p>
 
 ## Prueba funcional
