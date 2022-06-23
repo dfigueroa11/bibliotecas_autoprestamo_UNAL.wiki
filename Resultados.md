@@ -8,7 +8,7 @@ Según lo evaluado en la simulación realizada en FEMM se realizó la elaboraci�
 
 <p align="center">
 <img width= "500" alt="Bobinas" src="https://user-images.githubusercontent.com/43285046/175332080-f5f3dedd-bc39-48c2-9628-cbf2acaa4b34.jpeg">
-<\p>
+</p>
 
 ## Prototipo de carcasa
 
@@ -16,4 +16,4 @@ Con ayuda de inventor se realizó un prototipo de carcasa en el cual se tuvieron
 
 <p align="center">
 <img width= "500" alt="Carcasa" src="https://user-images.githubusercontent.com/43285046/175333708-d6b4d543-8baa-433e-8c1a-7cb7da2f8407.png">
-<\p>
+</p>
