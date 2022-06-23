@@ -188,14 +188,6 @@ Por último se puede observar la bobina que utiliza la máquina para crear el ca
 <img width= "500" alt="maquina actual - bobina" src="https://user-images.githubusercontent.com/47487793/165763461-a6949581-e3ea-4ac6-9caa-b8a69f63ebdb.png">
 <\p>
 
-## Resultados
-
-Según lo evaluado en la simulación realizada en FEMM se realizó la elaboración manual de las bobinas en las cuales se utilizaron 85 metros de alambre de cobre de AWG 16 dando como resultado lo presentado a continuación.
-
-<p align="center">
-<img width= "500" alt="maquina actual - bobina" src="https://user-images.githubusercontent.com/43285046/175332080-f5f3dedd-bc39-48c2-9628-cbf2acaa4b34.jpeg">
-<\p>
-
 
 
 
