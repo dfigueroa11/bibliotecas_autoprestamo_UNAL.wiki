@@ -55,9 +55,17 @@ Con estas consideraciones exploramos la posibilidad de usar el módulo SHIELD DI
 
 Se ha considerado utilizar una pantalla que se conecte directamente a la ESP32 y que no tenga un procesador de respaldo.
 
-2. Una vez realizada esta prueba anterior, y teniendo como punto de partida este dispositivo, examinamos otra alternativa que nos permitiera ser más óptimos con el uso de microcontroladores, de esta forma usamos la pantalla ili9341, ya que como ventajas teníamos 
+2. Una vez realizada esta prueba anterior, y teniendo como punto de partida este dispositivo, examinamos otra alternativa que nos permitiera ser más óptimos con el uso de microcontroladores, de esta forma usamos la pantalla ili9341, ya que como ventajas teníamos que nos ahorraríamos varias conexiones y además espacio en la placa
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/ili9341.jpg)
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/ili9341.jpg).
+
+
+Una vez definido nuestro dispositivo, realizamos una interfaz gráfica, para hacer tener una mejor experiencia al usuario.
+
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas.jpg).
+
+
+
 
 
 
