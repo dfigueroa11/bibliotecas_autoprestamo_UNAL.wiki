@@ -63,6 +63,10 @@ Se ha considerado utilizar una pantalla que se conecte directamente a la ESP32 y
 Una vez definido nuestro dispositivo, realizamos una interfaz gráfica, para hacer tener una mejor experiencia al usuario.
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas.jpg).
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas1.jpg).
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas2.jpg).
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas3.jpg).
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas4.jpg).
 
 
 
