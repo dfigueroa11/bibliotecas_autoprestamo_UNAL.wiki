@@ -70,6 +70,11 @@ Una vez definido nuestro dispositivo, realizamos una interfaz gráfica, para hac
 
 una vez creada una interfaz que guía al usuario realizamos pruebas, para verificar que la memoria del nuestro sistema no se sobrecargara
 
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/bibliotecas4.jpg).
+
+Puede verse la prueba en este video:
+
+https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20pantalla.mp4 
 
 
 
