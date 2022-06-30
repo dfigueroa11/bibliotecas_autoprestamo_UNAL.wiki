@@ -47,13 +47,17 @@ Con estas consideraciones exploramos la posibilidad de usar el módulo SHIELD DI
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla.jpg)
 
-## Pruebas iniciales
+## Proceso de selección de la pantalla 
 
-Para verificar la usabilidad con el usuario, probamos el módulo con un Arduino uno, con una interfaz paralela, de esta forma pudimos ver que funciona adecuadamente, se pueden cargar imágenes sin embargo un efecto contraproducente es que ocupa muchas pines de nuestro microcontrolador, aspecto que se tenga en cuenta sobre el proceso de diseño
+1. Para verificar la usabilidad con el usuario, probamos el módulo con un Arduino uno, con una interfaz paralela, de esta forma pudimos ver que funciona adecuadamente, se pueden cargar imágenes sin embargo un efecto contraproducente es que ocupa muchas pines de nuestro microcontrolador, aspecto que se tenga en cuenta sobre el proceso de diseño
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla_2.jpeg)
 
 Se ha considerado utilizar una pantalla que se conecte directamente a la ESP32 y que no tenga un procesador de respaldo.
+
+2. Una vez realizada esta prueba anterior, y teniendo como punto de partida este dispositivo, examinamos otra alternativa que nos permitiera ser más óptimos con el uso de microcontroladores, de esta forma usamos la pantalla ili9341, ya que como ventajas teníamos 
+
+
 
 [1] Naylamp Mechatronics - Perú. 2022. Shield Display LCD TFT 2.4" táctil. [online] Available at: <https://naylampmechatronics.com/ardusystem-shields/171-shield-display-lcd-tft-24-tactil.html> [Accessed 28 April 2022].
 
