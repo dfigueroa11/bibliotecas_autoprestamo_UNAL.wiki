@@ -49,9 +49,7 @@ Pruebas: hasta el momento hemos realizado pruebas pero no han sido exitosas por 
 
 teclado ps/2
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/reclado_prueba.jpeg)
-
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2PNG)
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2.PNG)
 
 
 [1] A3m.eu. 2022. ¿Qué es una tarjeta MIFARE? Fabricación y venta a precios de descuento. [online] Available at: <https://a3m.eu/es/tarjeta-mifare> [Accessed 28 April 2022].
