@@ -57,7 +57,7 @@ Se ha considerado utilizar una pantalla que se conecte directamente a la ESP32 y
 
 2. Una vez realizada esta prueba anterior, y teniendo como punto de partida este dispositivo, examinamos otra alternativa que nos permitiera ser más óptimos con el uso de microcontroladores, de esta forma usamos la pantalla ili9341, ya que como ventajas teníamos 
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla_2.ili9341.jpg)
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/ili9341.jpg)
 
 
 
