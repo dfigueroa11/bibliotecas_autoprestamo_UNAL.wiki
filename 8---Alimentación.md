@@ -11,12 +11,24 @@ Sin embargo, se tiene además que distintos componentes de la placa requieren de
 <p align="center">
 <img width="300" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177053004-73b87859-9e95-413a-a9d7-4d36e139b239.png">
 </p>
+
 # Desmagnetizador
 
-Para la alimentación del desmagnetizador se reconoce la necesidad de utilizar un rectificador y un elevador de tensión DC, ya que en los circuitos hasta ahora contemplados para el desmagnetizador se requiere una tensión DC de alto voltaje. Además dado el consumo de potencia del desmagnetizador se reconoce la necesidad de utilizar un transformador de alta potencia y gran tamaño. 
+Para la alimentación del desmagnetizador se reconoce la necesidad de utilizar un rectificador y un elevador de tensión DC, ya que en los circuitos hasta ahora contemplados para este dispositivo se requiere una tensión DC de alto voltaje. Además dado el consumo de potencia del desmagnetizador se reconoce la necesidad de utilizar un transformador de alta potencia y gran tamaño. 
 
 Como referencia, a continuación se puede observar el transformador utilizado por las máquinas que actualmente se usan en la universidad para sensibilizar y desensibilizar las cintas de los libros. 
 <p align="center">
 <img width="450" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/47487793/166462442-a82e427a-b539-4ff0-bd09-08e6e5f4a29b.jpeg">
 </p>
+
+Sin embargo, debido a las limitaciones de espacio y tiempo presentes en la realización del proyecto, no fue posible realizar la implementación deseada para obtener alta tensión y alta corriente, por lo que fue necesario considerar otra implementación. 
+
+# Alimentación definitiva
+
+Para suplir de energía ambas placas se optó por una solución comercial ya existente, que consiste en un adaptador de 12V a 10A con conexión barrel jack. Esta fuente fue escogida por su conveniencia y capacidad de corriente, y con ello evitar la necesidad de la implementación de un transformador y un rectificador. Sin embargo también es importante acotar que la fuente posee limitaciones, especialmente la tensión de alimentación y la corriente que puede suministrar, en tanto que los valores anunciados para este son límites (es decir la corriente máxima puede llegar a ser 10A). Una imagen del adaptador empleado se observa a continuación: 
+
+<p align="center">
+<img width="450" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177056401-4e943c5d-4a64-44c7-95b7-2b18c9139234.png">
+</p>
+
 
