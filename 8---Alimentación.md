@@ -5,6 +5,12 @@ Considerando la disponibilidad de circuitos, se optó por escoger el circuito in
 <p align="center">
 <img width="500" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177052677-f3540ff2-4969-4aa9-b0b1-c46c2afb4d38.png">
 </p>
+
+Sin embargo, se tiene además que distintos componentes de la placa requieren de alimentaciones distintas a los 3.3V especificados para la ESP-32, como lo es el caso del teclado ps2. Por esto, dentro de la PCB deben existir dos fuentes de tensión distintas, una con salida de 3.3V y otra con 5V. Para suplir esta necesidad, se optó por diseñar el convertidor DC-DC LM2596 de tal forma que su salida sea de 5V, mientras que se empleará un convertidor lineal **LM1117** para producir la salida de tensión de 3.3V que se proveerán al microprocesador. El esquemático de funcionamiento típico presente en el datasheet es el que se tiene a continuación:
+
+<p align="center">
+<img width="500" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177053004-73b87859-9e95-413a-a9d7-4d36e139b239.png">
+</p>
 # Desmagnetizador
 
 Para la alimentación del desmagnetizador se reconoce la necesidad de utilizar un rectificador y un elevador de tensión DC, ya que en los circuitos hasta ahora contemplados para el desmagnetizador se requiere una tensión DC de alto voltaje. Además dado el consumo de potencia del desmagnetizador se reconoce la necesidad de utilizar un transformador de alta potencia y gran tamaño. 
