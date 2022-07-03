@@ -6,7 +6,7 @@ Las etiquetas magnéticas consisten en una delgada tira magnética suave, en su 
 
 <p align="center">
 <img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/43285046/165708257-1b38b0af-db25-4929-a835-1d5999bb5d9e.png">
-<\p>
+</p>
 
 Al hacer coincidir sus dimensiones, composición química y tratamiento térmico, el material magnético blando recibe un comportamiento de magnetización diseñado específicamente
 
