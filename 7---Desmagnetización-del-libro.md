@@ -90,7 +90,7 @@ El dispositivo propuesto utiliza un par de bobinas Helmholtz para generar el cam
 
 <p align="center">
 <img width="400" alt="ejemplo_bobinas_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674575-510e1ec1-cc00-4b73-8341-bde9e6912258.png">
-<\p>
+</p>
 
 Además la patente describe el tipo de campo al que se debe someter una cinta anti robo para activarla, este debe ser un  campo magnético oscilante que en un primer momento tenga una magnitud de 275 Gauss, y que esta decrezca exponencialmente hasta que el campo sea menor a la coercividad el material magnético, la envolvente debe ser tal que entre picos sucesivos haya una atenuación de entre 30 y 38% [1]. 
 
@@ -108,7 +108,7 @@ Para el caso de la activación de la etiqueta se utiliza el mismo circuito, pero
 
 <p align="center">
 <img width="400" alt="ejemplo_circuito_desmagnetizador" src="https://user-images.githubusercontent.com/47487793/165674571-20d6a429-30ee-457a-8bfa-5f5ca7cf6617.png">
-<\p>
+</p>
 
 ## Otra aproximación a un circuito desensibilizador 
 
@@ -117,7 +117,7 @@ Esta aproximación posee ventajas en cuanto a que se puede generar un tren con l
 
 <p align="center">
 <img width= "400" alt="Diagrama_de_bloques_1" src="https://user-images.githubusercontent.com/85375999/165690942-8e363bd4-614e-4abb-abbf-46cbbfddfab8.png">
-<\p>
+</p>
 
 
 La bobina que se observa en el indicador 8, por lo general es un solenoide redondo que como requisito principal pueda generar un campo magnético sustancialmente uniforme en su interior. Dicho campo magnético cambiará en amplitud y polaridad según un perfil de pulsos de corriente generados por la unidad de control, donde se alteran factores como ancho de pulso, frecuencia, ciclo útil, etc. Con el fin de alcanzar una intensidad de campo objetivo dependiendo del elemento al que estuviera adherida la banda de seguridad (que por ejemplo sería mayor en caso de tratar con libros o ropa y menor para cintas magnéticamente grabadas). Aquí se nota además el componente 11, el cual es un sensor de campo, que permitiría una realimentación a la unidad de control y con ello ajustar automáticamente la salida de campo magnético en caso de ser necesario.
@@ -125,14 +125,14 @@ Desde un punto de abstracción más detallado, se tiene un diagrama de bloques e
 
 <p align="center">
 <img width= "400" alt="Diagrama_de_bloques_2" src="https://user-images.githubusercontent.com/85375999/165691548-0e3aa22c-8df5-46df-a17e-104810aaae69.png">
-<\p>
+</p>
 
 Aquí se observa en el punto 13, algún tipo de interfaz mediante la cual el usuario pueda interactuar con el dispositivo, sea una pantalla con teclado y mouse o cualquier otra entrada, tal que se puedan configurar los parámetros que controle el procesador. 
 Se recomienda que dicho procesador sea de arquitectura RISC (Reduced instruction Set Computer) o CISC (Complex instruction Set Computer), que además puede ser acompañado de memorias de tipo no volátil, volátil o hasta extraíble en caso de que se quiera guardar parámetros de mediciones, instrucciones, estructuras de datos, entre otros. Este procesador es el encargado de controlar la unidad de manejo de corriente, la cual generará la señal de salida para energizar la bobina y general el campo magnético. Dicha unidad está conformada como se observa en la siguiente figura:
 
 <p align="center">
 <img width= "400" alt="drive_unit" src="https://user-images.githubusercontent.com/85375999/165691859-9989607f-1f33-42fd-83e9-2d2be05cba03.png">
-<\p>
+</p>
 
 Mediante la activación de el par de MOSFETS C1 (o dispositivos de conmutación de corriente), se genera entonces una señal de corriente que pasa por la bobina del sistema, creando con ello un campo magnético en un sentido. Si se desactiva este y luego activa el par C2, se generará una corriente en el sentido contrario y por tanto un campo también en sentido contrario. Esta unidad puede conectarse al procesador a través de por ejemplo, un sistema lógico programable o comparadores de tensión.
 La salida deseada de corriente a través de la unidad de manejo es la que se ve a continuación, para el caso de la desensibilización de una banda:
@@ -140,26 +140,26 @@ La salida deseada de corriente a través de la unidad de manejo es la que se ve 
 
 <p align="center">
 <img width= "400" alt="salida_sensibilizar" src="https://user-images.githubusercontent.com/85375999/165691967-4d968d80-58da-48ce-b7ac-a58791ca7363.png">
-<\p>
+</p>
 
 Este resultado es obtenido a través de únicamente la activación o desactivación de un par de conmutadores, siendo que hasta se puede cambiar la magnitud de la corriente mediante el cambio del ciclo útil de la señal (disminuyendo el periodo de activación de los MOSFET).
 Aquí se nota como el cambio de la corriente es considerablemente constante por ejemplo de To a T1, lo que implica así mismo que el campo magnético cambiará también de forma considerablemente lineal, a diferencia del circuito RLC que disminuye de manera sinusoidal. Esta diferencia permite una más fácil detección de las bandas ya que esta acción depende de una señal enviada por la banda que es función del campo en la posición donde esta se encuentra, y de la variación de la corriente, que al ser constante resulta una variable menos de medición. Esta realización del circuito permite además general señales de sensibilización con magnitudes constantes, como la de la figura a continuación:
 
 <p align="center">
 <img width= "400" alt="salida_sensibilizar2" src="https://user-images.githubusercontent.com/85375999/165692088-995aadda-ab7a-4e30-999a-43c9a1448ad2.png">
-<\p>
+</p>
 
 Finalmente, para realizar la desensibilización del marcador se debe generar únicamente un pulso de corriente y campo magnético a través de la activación exclusiva del par de MOSFET C1, obteniendo una salida como:
 
 <p align="center">
 <img width= "400" alt="salida_desensibilizar" src="https://user-images.githubusercontent.com/85375999/165692166-ab92d7e9-bdea-4b3b-b950-41ca50d3d1a5.png">
-<\p>
+</p>
 
 Como resumen del procedimiento a realizar, se tiene el siguiente diagrama de flujo que indica los pasos realizados por el procesador para la generación de las señales de corriente que se envían al devanado, con el fin de generar el campo magnético suficiente para sensibilizar o desensibilizar el marcador.
 
 <p align="center">
 <img width= "400" alt="diagrama_flujo" src="https://user-images.githubusercontent.com/85375999/165692384-298eaf09-f020-4ee3-b089-0237f7b6fbef.png">
-<\p>
+</p>
 
 Cabe añadir, que el procesador determina la magnitud de la corriente pico a aplicar mediante parámetros como:
 - Intensidad de campo magnético objetivo
@@ -177,7 +177,7 @@ A continuación se puede ver el interior de las máquinas que se están usando a
 
 <p align="center">
 <img width= "500" alt="maquina actual" src="https://user-images.githubusercontent.com/47487793/165763474-25ac3dea-5659-4728-863c-061ece8be906.png">
-<\p>
+</p>
 
 
 
