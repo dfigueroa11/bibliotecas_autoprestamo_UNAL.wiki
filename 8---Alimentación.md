@@ -1,4 +1,9 @@
 # Sistema digital
+Para poder alimentar el microprocesador ESP-32 es necesario obtener una tensión continua de 3.3V a través de la fuente. Debido a la existencia de la sección de potencia, la alimentación general del dispositivo debe poseer una tensión alta de por lo menos 12 voltios. Entonces, para poder obtener la tensión necesaria para encender el procesador, se requiere de la implementación de un circuito reductor o _buck_ el cual permita tener una tensión inferior a la salida. 
+
+Considerando la disponibilidad de circuitos, se optó por escoger el circuito integrado **LM2596**, el cual posee funciones de reductor con entradas de hasta 45V y tensiones de salida de hasta -1V. El esquemático sugerido por el datasheet es el que se observa en la imagen a continuación:
+
+<img width="500" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177052677-f3540ff2-4969-4aa9-b0b1-c46c2afb4d38.png">
 
 # Desmagnetizador
 
