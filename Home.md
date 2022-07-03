@@ -4,7 +4,9 @@ Con el objetivo de construir un campus inteligente dentro de la Universidad Naci
 
 El proceso de autopréstamo de libros en las bibliotecas contempla un antes, durante y después de la experiencia del usuario, como se muestra a continuación:
 
-![image](https://user-images.githubusercontent.com/70990883/164366780-317ffe7e-db18-4e8a-b064-e36025364265.png)
+<p align="center">
+<img width="600" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/166459264-0d8132ae-b0ad-4b96-bc57-571f2d330d07.png">
+</p>
 
 Antes de realizar el préstamo, el usuario se acerca a la Biblioteca en busca de un libro y el respectivo punto de autopréstamo del piso, pero se encuentra con el problema de que no hay suficientes maquinas de autopréstamo dentro de la biblioteca; después se dispone a realizar el préstamo del libro por medio de las maquinas de autopréstamo existentes, donde se le permite identificarse y al mismo tiempo registrar el libro , encontrando que debe realizar diferentes procesos de autenticación como lo son su documento de identificación, usuario y clave institucional; como ultimo paso se retira el libro de la biblioteca para posteriormente devolverlo a la Biblioteca, donde se puede encontrar con problemas como una mala desmagnetización del libro o la no disponibilidad de puntos de devolución.
 
