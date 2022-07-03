@@ -28,7 +28,7 @@ Sin embargo, debido a las limitaciones de espacio y tiempo presentes en la reali
 Para suplir de energía ambas placas se optó por una solución comercial ya existente, que consiste en un adaptador de 12V a 10A con conexión barrel jack. Esta fuente fue escogida por su conveniencia y capacidad de corriente, y con ello evitar la necesidad de la implementación de un transformador y un rectificador. Sin embargo también es importante acotar que la fuente posee limitaciones, especialmente la tensión de alimentación y la corriente que puede suministrar, en tanto que los valores anunciados para este son límites (es decir la corriente máxima puede llegar a ser 10A). Una imagen del adaptador empleado se observa a continuación: 
 
 <p align="center">
-<img width="450" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177056401-4e943c5d-4a64-44c7-95b7-2b18c9139234.png">
+<img width="350" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/85375999/177056401-4e943c5d-4a64-44c7-95b7-2b18c9139234.png">
 </p>
 
 
