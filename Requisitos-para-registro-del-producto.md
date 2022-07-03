@@ -20,7 +20,7 @@ Es una categoría de signo distintivo que identifica los productos o servicios d
 
 **De color:** El signo a proteger consiste en un color delimitado por una forma o una combinación de colores.
 
-## proceso
+## Proceso
 1.Definir el tipo de marca y cancelar el monto: $80.000 a $1.220.000 https://www.sic.gov.co/tasas-signos-distintivos
 
 2.Consultar los antecedentes marcariosASO:
@@ -49,7 +49,7 @@ La Patente es un privilegio que le otorga el Estado al inventor como reconocimie
 
 Ser el único que durante 20 años puede explotar el invento. La explotación puede consistir en comercializar exclusiva y directamente el producto patentado, o por intermedio de terceros otorgando licencia. La legislación vigente en materia de patentes está contenida en la Decisión 486 de 2000 de la Comisión de la Comunidad Andina, norma aplicable a todos los países miembros de la Comunidad Andina.
 
-## documentos 
+## Documentos 
 
 1. Llenar el petitorio
 2. Resumen
@@ -81,7 +81,7 @@ Aquellas en las que los dibujos sean necesarios para su comprensión.
 
 Es una síntesis de la divulgación técnica contenida en la solicitud de patente.
 
-## contenido de la solicitud
+## Contenido de la solicitud
 
 - La indicación de que se solicita la concesión de una patente.
 - Datos de identificación del solicitante.
@@ -89,7 +89,7 @@ Es una síntesis de la divulgación técnica contenida en la solicitud de patent
 - Dibujos de ser estos pertinentes.
 - Comprobante de pago de la tasa de presentación de la solicitud
 
-## en caso de no ser aprobado
+## En caso de no ser aprobado
 
 El solicitante tendrá dos (2) meses para complementar la solicitud a partir de la fecha de notificación por parte de la SIC de la correspondiente comunicación. Una vez conteste el requerimiento aportando la información faltante, se le asignará fecha de presentación a la solicitud.
 
