@@ -13,7 +13,7 @@ Al hacer coincidir sus dimensiones, composición química y tratamiento térmico
 <p align="center">
 <img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/43285046/165709124-53a5d80f-f1f0-4423-8277-c877517cfec3.png
 ">
-<\p>
+</p>
 
 Los requisitos de la tira magnética semidura son básicamente los mismos para ambos tipos de etiquetas magnéticas. Principalmente debe tener la coercitividad Hc adecuada, que normalmente oscila entre 20 y 100 Oe, según el diseño de la etiqueta específica. Un límite inferior a Hc resulta naturalmente del requisito de que la tira no debe ser desmagnetizada por su propio campo desmagnetizante y/o por los campos magnéticos. La etiqueta debe ser convenientemente activable o desactivable (magnetizando o desmagnetizando el imán) a distancias posiblemente grandes, lo que pone un límite superior práctico en Hc: El material semiduro magnético que se usa típicamente es una aleación cristalina a base de Fe con adiciones de Ni, Co y/o Cr y, por ejemplo, con adiciones de Ti y Al para el endurecimiento por precipitación. Los requisitos en la tira del sensor difieren mucho para la etiqueta armónica y la acústico-mecánica.
 
@@ -31,14 +31,14 @@ Así pues para distintos valores de campo magnético remanente en la capa magné
 
 <p align="center">
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 47 20 a m" src="https://user-images.githubusercontent.com/47487793/165755318-782a123a-65d0-4961-bf5b-99fbbda9f30b.png">
-<\p>
+</p>
 
 
 De esta forma dependiendo del estado de la capa magnética la etiqueta es sensible a distintas frecuencias, por lo que si por ejemplo el detector opera a 58 kHz (frecuencia típica de operación de estos sistemas de vigilancia) y el campo de polarización es de alrededor de 6.5 Oe la etiqueta es detectada. Si por el contrario el campo de polarización es muy bajo, la frecuencia de resonancia del material sensible aumenta y por ende no responde a la señal de excitación de 58 kHz. Estos dos escenarios se pueden ver en la siguiente imagen [4]. 
 
 <p align="center">
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 7 53 17 a m" src="https://user-images.githubusercontent.com/47487793/165756472-ee74a7e8-e368-42c2-8749-987986cd206d.png">
-<\p>
+</p>
 
 
 
@@ -49,7 +49,7 @@ En la siguiente figura se pede observar el esquema básico de detección que uti
 
 <p align="center">
 <img width="500" alt="Captura de Pantalla 2022-04-28 a la(s) 8 05 51 a m" src="https://user-images.githubusercontent.com/47487793/165758704-ade4a8ca-f415-43aa-bada-8278a7c48694.png">
-<\p>
+</p>
 
 
 
@@ -58,7 +58,7 @@ En cuanto a la señal recibirá por la antena receptora y la forma en que se det
  
 <p align="center">
 <img width="700" alt="Captura de Pantalla 2022-04-28 a la(s) 8 12 33 a m" src="https://user-images.githubusercontent.com/47487793/165760028-7c6621bf-10d6-4cab-85a5-f1888362be61.png">
-<\p>
+</p>
 
 
 
@@ -71,13 +71,13 @@ En particular las cintas más utilizadas en las librerías son bastante similare
 
 <p align="center">
 <img width="400" alt="patente_cinta_3M" src="https://user-images.githubusercontent.com/47487793/165677621-39abeba2-9347-4995-b78b-a5e531f58bbe.png">
-<\p>
+</p>
 
 Por ultimo en la siguiente imagen se observa como se incluyen las cintas en los libros [2].
 
 <p align="center">
 <img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/165678168-e2440b93-e426-49ce-815a-c1f633f4e0d8.png">
-<\p>
+</p>
  
 
 ## Máquinas desmagnetizadoras
