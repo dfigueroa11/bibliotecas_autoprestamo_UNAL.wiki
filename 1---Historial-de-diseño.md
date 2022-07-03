@@ -86,4 +86,3 @@ Las conexiones por cada dispositivo serán especificadas de mejor manera en cada
 
 ![image](https://user-images.githubusercontent.com/70990883/176213088-0ec5416f-3672-4eba-9691-08433aeda619.png)
 
-
