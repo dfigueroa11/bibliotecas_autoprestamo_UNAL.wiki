@@ -186,7 +186,7 @@ Por último se puede observar la bobina que utiliza la máquina para crear el ca
 
 <p align="center">
 <img width= "500" alt="maquina actual - bobina" src="https://user-images.githubusercontent.com/47487793/165763461-a6949581-e3ea-4ac6-9caa-b8a69f63ebdb.png">
-<\p>
+</p>
 
 
 
