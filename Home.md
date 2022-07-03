@@ -124,8 +124,9 @@ Otro aspecto importante de esta solución es hacerla tan sencilla como sea posib
 
 Para la evaluación de las soluciones se proponen 3 criterios, en primer lugar que tan bien resuelve el problema, en segundo que tanto alivia el trabajo del personal de la biblioteca, y por último que tanto se encuentra la solución dentro de nuestro alcance. 
 
-
-<img width="600" alt="Captura de Pantalla 2022-05-03 a la(s) 8 12 32 a m" src="https://user-images.githubusercontent.com/47487793/166459264-0d8132ae-b0ad-4b96-bc57-571f2d330d07.png">
+<p align="center">
+<img width="400" alt="Captura de Pantalla 2022-04-27 a la(s) 11 43 41 p m" src="https://user-images.githubusercontent.com/47487793/166459264-0d8132ae-b0ad-4b96-bc57-571f2d330d07.png">
+</p>
 
 En ese sentido se llega a la matriz vista anteriormente, en donde se ve que la solución de los casilleros y de la máquina de auto préstamo y auto devolución cumplen perfectamente con la solución, mientras que la máquina exclusiva de devolución no lo hace, pues no implementa ningún servicio para facilitar el préstamo de libros.
 
