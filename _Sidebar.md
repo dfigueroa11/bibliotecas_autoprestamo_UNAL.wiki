@@ -25,5 +25,5 @@
 [desmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/G.-Desmagnetizaci%C3%B3n-del-libro
 [disedesmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/H.-Dise%C3%B1o-del-desmagnetizador
 [alim]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/I.-Alimentaci%C3%B3n
-[prubpot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/J.-Pruebas-de-prototipo
+[prubprot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/J.-Pruebas-de-prototipo
 [reqreg]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Requisitos-para-registro-del-producto
