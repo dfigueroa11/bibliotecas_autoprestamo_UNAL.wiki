@@ -3,5 +3,5 @@ Para realizar el diseño de la sección digital, fue necesario seguir los lineam
 
 
 <p align="center">
-<img width="600" alt="esquematicoGrande_page-0001" src="https://user-images.githubusercontent.com/85375999/177201928-b200ec31-6223-4e30-86d3-3b151b9096cb.jpg">
+<img width="600" alt="esquematicoGrande_page-0001" src="https://user-images.githubusercontent.com/85375999/177207384-b8326680-679d-4a6c-a9aa-2520ab22dee6.jpg">
 </p>
