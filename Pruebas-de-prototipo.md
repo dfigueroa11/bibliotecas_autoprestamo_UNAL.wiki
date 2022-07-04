@@ -214,7 +214,7 @@ Luego se procede a hacer la misma prueba pero poniendo el PWM en el otro driver 
 Para probar si el problema en efecto es ese, se vuelve a poner el PWM en el primer driver, pero esta vez se enciende el transistor del otro lado del PWM poniendo directamente 12 V en el Gate del transistor. Al hacer esto se logra el resultado esperado, es decir un PWM en la carga (tal como se ve a continuación). 
 
 <p allign="center">
-<img width="1254" alt="Captura de Pantalla 2022-07-04 a la(s) 2 11 53 p m" src="https://user-images.githubusercontent.com/47487793/177207574-5c8607ba-40fa-493f-8435-ac20ae7e3433.png">
+<img width="400" alt="Captura de Pantalla 2022-07-04 a la(s) 2 11 53 p m" src="https://user-images.githubusercontent.com/47487793/177207574-5c8607ba-40fa-493f-8435-ac20ae7e3433.png">
 </p>
 
 Esto nos permite concluir que uno de los driver funciona de forma adecuada, lo que demuestra que el diseño del circuito está bien hecho, y que el segundo driver se no se daño por errores de diseño.
