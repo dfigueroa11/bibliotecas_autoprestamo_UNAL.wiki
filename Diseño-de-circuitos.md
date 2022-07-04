@@ -13,3 +13,13 @@ En la sub hoja jerárquica de periféricos, se encuentran las distintas conexion
 <p align="center">
 <img width="600" alt="esp32_2-perifericos_page-0001" src="https://user-images.githubusercontent.com/85375999/177212303-4848e7f8-bc6f-4e60-85c5-b27f743dcf78.jpg">
 </p>
+
+Se tiene entonces distintos apartados para los distintos dispositivos, los cuales son:
+* Lectores RFID
+* Pantalla OLED
+* Placa de desmagnetización 
+* Teclado
+* Leds de indicación 
+* Conversor de niveles lógicos
+
+Para el caso de los lectores RFID y la pantalla, estos poseen conexión a través del mismo Bus y protocolo SPI. Por lo tanto, dichos dispositivos compartirán las conexiones _MISO_, _MOSI_ y _SCK; mientras que variarán en su conexión del _Chip Select_ o CS, para conocer cual de estos se está empleando.
