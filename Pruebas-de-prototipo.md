@@ -169,6 +169,25 @@ Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que re
 
 El teclado empleado cuenta con el protocolo SP/2, el cual no necesita comunicación sincrónica como el protocolo USB, si bien no encontramos librerías relacionadas con el protocolo hicimos el código, para convertir el código binario y transformarlo a hexadecimal, y posteriormente, asignarlo a un carácter. Sin el uso de librerías se extrajo la información del teclado, de una forma adecuada. la única consideración que se debía tener en cuenta era que los niveles lógicos estuvieran acorde, pues el teclado requiere que esté en pull-up 5V, mientras que la ESP32 pull-up 3V. 
 
+# Integración de periféricos
+
+## integración pantalla teclado
+
+Si bien todos nuestros dispositivos funcionaban adecuadamente, es necesarios que todos se encuentren integrados en el mismo proceso, los primero que probamos fue la integración de la pantalla con el teclado, para logarlo, lo primero se que tuvo que hacer, fue una modificación en la librería nativa de la pantalla "ili48.py", donde cambiamos la orientación la configuración de colores y el tipo de letra, para que fuera accesible al usuario, este proceso tardó un poco porque si bien funcionaba, queríamos que gráficamente se viera bien aprovechando todo es espacio para el usuario.
+
+## Integración pantalla, teclado módulos RFID
+
+esta parte fue la más demorada, pues en la primeras pruebas nos mostraba un error, en donde funcionaba la pantalla o los sensores RFID, pero al tiempo no podían funcionar, después de una revisión exhaustiva de código, pudimos notar que se estaba instanciando dos veces la pantalla, lo que generaba un error de compatibilidad con los dos módulos RFID, después de corregir este error nos percatamos de otro, era la velocidad de transmisión en baudios, mientras la pantalla funcionaba a 100E6 BD, los RFID solamente soportaban 1E6 BD, así que dejamos la velocidad inferior en los dos módulos, aunque esto hacía que imprimir las imágenes sobre la pantalla fuera demasiado lento, sin embargo es aceptable para el usuario y para el nivel de este proyecto.
+
+**Consideraciones sobre la integración**
+- Podemos usar varios dispositivos con protocolo SPI, sin embargo en necesario que todos se encentren configurados a la misma velocidad de funcionamiento.
+
+- La velocidad grafica de la pantalla es lenta, y al usarse con los dispositivos RFID, que tienen velociadces lentas en el nivel de baudios del protocolo, nos hará tener una pantalla aún más lenta.
+
+
+
+
+
 # Referencias
 
 [1]Los distintos tipos de pruebas de software. PITTET S. [En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
