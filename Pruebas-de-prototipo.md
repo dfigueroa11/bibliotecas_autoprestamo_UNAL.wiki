@@ -168,6 +168,7 @@ los módulos al funcionar con por medio del protocolo SPI, y al tener otro perif
 - **pruebas con un módulo**: la primara prueba que realizamos fue la de un solo módulo, verificamos la funcionalidad y creamos un objeto en donde enviábamos el llamado y recibíamos la lectura.
 
 - **pruebas con dos módulos**: la primer prueba que realizamos nos salió fallida pues los métodos habíamos instanciado mal, sin notar que en el código nos encontrábamos llamando dos veces la función, al instanciarlos una vez, y llamarlos cambiando los pines de control, pudimos solucionar el error.
+
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/rfid_image.PNG" width="300" margin="auto">
 </p>
@@ -175,6 +176,10 @@ los módulos al funcionar con por medio del protocolo SPI, y al tener otro perif
 ## Pruebas con pantalla.
 
 Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que realizamos fue un que se pudiera realizar transmisiones a través de protocolo SPI, añadiendo el tercer dispositivo SPI, para controlarlo a través de la librería "SPISOFT", con la misma instanciación, para configurarla elegimos la orientación horizontal, las imágenes a cargar tenían que ser de 240 X 320 pixeles en formato (.RAW), cada una de estas imágenes sin importar su color, tiene un espacio en la memoria del dispositivo de 150Kb, con este espacio pudimos almacenar sin ningún problema hasta 25 imágenes, pero como durante nuestra ejecución de nuestro código eran necesarias solamente hasta 12 imágenes, nos pareció suficiente la prueba.
+
+<p align="center">
+<img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2_prueba.PNG" width="300" margin="auto">
+</p>
 
 ## pruebas de teclado
 
