@@ -6,3 +6,10 @@ Para realizar el diseño de la sección digital, fue necesario seguir los lineam
 </p>
 
 Dentro del bloque **ESP32** se nota la adición de un sub bloque llamado **Programador**. Dicho bloque tiene como función el agregar los puntos de conexión para el programador del microprocesador, el cual es conectado a través de los puertos UART (Rx y Tx) del mismo. También se tiene un pequeño apartado para los circuitos de _debouncing_ para los botones y booteo y reseteo. Dentro de este mismo esquema se notan otras dos hojas jerárquicas de importancia, las cuales son _Periféricos_ y _Funcionamiento_. 
+
+## Periféricos
+En la sub hoja jerárquica de periféricos, se encuentran las distintas conexiones necesarias para los dispositivos que se comunican directamente con el procesador. EL contenido de la hoja jerárquica es el que se observa a continuación:
+
+<p align="center">
+<img width="600" alt="esp32_2-perifericos_page-0001" src="https://user-images.githubusercontent.com/85375999/177212303-4848e7f8-bc6f-4e60-85c5-b27f743dcf78.jpg">
+</p>
