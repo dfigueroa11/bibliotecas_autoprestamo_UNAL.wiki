@@ -152,10 +152,20 @@ Para analizar el funcionamiento de todo el sistema primero es necesario que se r
 
 ## soldadura y continuidad 
 
-en un primer momento  después de la recepción de las placas, se procedió a realizar una verificación de las pista, y a soldar los componentes, si bien las simulaciones nos daba una idea de que todo se encontraba de acuerdo a los cálculos, es necesario realizar la respectiva prueba. En el laboratorio de prototipado de la universidad Nacional, usando elementos como microscopios, estaciones de soldadura, hornos con perfiles adecuados para soldadura, y asesoría de la laboratorista, se soldaron los componentes iniciando por la parte de potencia, posteriormente una vez contábamos con el voltaje necesario y que los voltajes pull-up se encontraban en adecuado a los niveles lógicos tanto del computador como del teclado 
+en un primer momento  después de la recepción de las placas, se procedió a realizar una verificación de las pista, y a soldar los componentes, si bien las simulaciones nos daba una idea de que todo se encontraba de acuerdo a los cálculos, es necesario realizar la respectiva prueba. En el laboratorio de prototipado de la universidad Nacional, usando elementos como microscopios, estaciones de soldadura, hornos con perfiles adecuados para soldadura, y asesoría de la laboratorista, se soldaron los componentes iniciando por la parte de potencia, posteriormente una vez contábamos con el voltaje necesario y que los voltajes pull-up se encontraban en adecuado a los niveles lógicos tanto de la ESP32 como del teclado 
 
 ## pruebas con módulos RFID
+los módulos al funcionar con por medio del protocolo SPI, y al tener otro periférico con este mismo protocolo, se debía usar una librería especial, que nos permitía usar tres periféricos con protocolo SPI, la librería "SPISOFT" nos permitía usar pines de salida como módulos SPI, que no estaban preestablecidos por le misma ESP32.
 
+- **pruebas con un módulo**: la primara prueba que realizamos fue la de un solo módulo, verificamos la funcionalidad y creamos un objeto en donde enviábamos el llamado y recibíamos la lectura.
+
+- **pruebas con dos módulos**: la primer prueba que realizamos nos salió fallida pues los métodos habíamos instanciado mal, sin notar que en el código nos encontrábamos llamando dos veces la función, al instanciarlos una vez, y llamarlos cambiando los pines de control, pudimos solucionar el error.
+
+## Pruebas con pantalla.
+
+Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que realizamos fue un que se pudiera realizar transmisiones a través de protocolo SPI, añadiendo el tercer dispositivo SPI, para controlarlo a través de la librería "SPISOFT", con la misma instanciación, para configurarla elegimos la orientación horizontal, las imágenes a cargar tenían que ser de 240 X 320 pixeles en formato (.RAW), cada una de estas imágenes sin importar su color, tiene un espacio en la memoria del dispositivo de 150Kb, con este espacio pudimos almacenar sin ningún problema hasta 25 imágenes, pero como durante nuestra ejecución de nuestro código eran necesarias solamente hasta 12 imágenes, nos pareció suficiente la prueba.
+
+## pruebas de teclado
 
 # Referencias
 
