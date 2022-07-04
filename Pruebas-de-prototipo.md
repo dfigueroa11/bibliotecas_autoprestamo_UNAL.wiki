@@ -152,7 +152,11 @@ Para analizar el funcionamiento de todo el sistema primero es necesario que se r
 
 ## soldadura y continuidad 
 
-en un primer momento  después de la recepción de las placas, se procedió a realizar una verificación de las pista, y a soldar los componentes, si bien las simulaciones nos daba una idea de que todo se encontraba de acuerdo a los cálculos, es necesario realizar la respectiva prueba. En el laboratorio de prototipado de la universidad Nacional, usando elementos como microscopios, estaciones de soldadura, hornos con perfiles adecuados para soldadura, y asesoría de la laboratorista, se soldaron los componentes iniciando por la parte de potencia, posteriormente una vez contábamos con el voltaje necesario y que los voltajes pull-up se encontraban en adecuado a los niveles lógicos tanto de la ESP32 como del teclado 
+en un primer momento  después de la recepción de las placas, se procedió a realizar una verificación de las pista, y a soldar los componentes, si bien las simulaciones nos daba una idea de que todo se encontraba de acuerdo a los cálculos, es necesario realizar la respectiva prueba. En el laboratorio de prototipado de la universidad Nacional, usando elementos como microscopios, estaciones de soldadura, hornos con perfiles adecuados para soldadura, y asesoría de la laboratorista, se soldaron los componentes iniciando por la parte de potencia, posteriormente una vez contábamos con el voltaje necesario y que los voltajes pull-up se encontraban en adecuado a los niveles lógicos tanto de la ESP32 como del teclado.
+
+<p align="center">
+<img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/laboratorio.jpeg" width="300" margin="auto">
+</p>
 
 ## pruebas con módulos RFID
 los módulos al funcionar con por medio del protocolo SPI, y al tener otro periférico con este mismo protocolo, se debía usar una librería especial, que nos permitía usar tres periféricos con protocolo SPI, la librería "SPISOFT" nos permitía usar pines de salida como módulos SPI, que no estaban preestablecidos por le misma ESP32.
