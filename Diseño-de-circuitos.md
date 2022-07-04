@@ -47,3 +47,5 @@ Las necesidades presentes para la desmagnetización de un libro son las expuesta
 <p align="center">
 <img width="600" alt="BookSensitizer_page-0001" src="https://user-images.githubusercontent.com/85375999/177223756-2bbf40e9-bc9c-4aa2-ad49-e8950a512bde.jpg">
 </p>
+
+En esta placa se observan dos bloques principales, que corresponden a los controladores _High side-Low side_ para ambos brazos del puente. Estos van conectados a los gate de los MOSFET de potencia IRF630 
