@@ -169,7 +169,7 @@ los módulos al funcionar con por medio del protocolo SPI, y al tener otro perif
 
 - **pruebas con dos módulos**: la primer prueba que realizamos nos salió fallida pues los métodos habíamos instanciado mal, sin notar que en el código nos encontrábamos llamando dos veces la función, al instanciarlos una vez, y llamarlos cambiando los pines de control, pudimos solucionar el error.
 
-** Ver videos**
+**Ver videos**
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20RFID.mp4
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20RFID.mp4
 
@@ -184,8 +184,10 @@ Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que re
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla.PNG" width="300" margin="auto">
 </p>
-*ver videos*
+**ver videos** 
+
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20pantalla.mp4
+
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20pantalla.mp4
 
 ## pruebas de teclado
