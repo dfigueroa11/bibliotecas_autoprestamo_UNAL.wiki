@@ -169,6 +169,10 @@ los módulos al funcionar con por medio del protocolo SPI, y al tener otro perif
 
 - **pruebas con dos módulos**: la primer prueba que realizamos nos salió fallida pues los métodos habíamos instanciado mal, sin notar que en el código nos encontrábamos llamando dos veces la función, al instanciarlos una vez, y llamarlos cambiando los pines de control, pudimos solucionar el error.
 
+** Ver videos**
+https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20RFID.mp4
+https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20RFID.mp4
+
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/rfid_image.PNG" width="300" margin="auto">
 </p>
@@ -178,12 +182,18 @@ los módulos al funcionar con por medio del protocolo SPI, y al tener otro perif
 Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que realizamos fue un que se pudiera realizar transmisiones a través de protocolo SPI, añadiendo el tercer dispositivo SPI, para controlarlo a través de la librería "SPISOFT", con la misma instanciación, para configurarla elegimos la orientación horizontal, las imágenes a cargar tenían que ser de 240 X 320 pixeles en formato (.RAW), cada una de estas imágenes sin importar su color, tiene un espacio en la memoria del dispositivo de 150Kb, con este espacio pudimos almacenar sin ningún problema hasta 25 imágenes, pero como durante nuestra ejecución de nuestro código eran necesarias solamente hasta 12 imágenes, nos pareció suficiente la prueba.
 
 <p align="center">
-<img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2_prueba.PNG" width="300" margin="auto">
+<img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla.PNG" width="300" margin="auto">
 </p>
+*ver videos*
+https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20pantalla.mp4
+https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20pantalla.mp4
 
 ## pruebas de teclado
 
 El teclado empleado cuenta con el protocolo SP/2, el cual no necesita comunicación sincrónica como el protocolo USB, si bien no encontramos librerías relacionadas con el protocolo hicimos el código, para convertir el código binario y transformarlo a hexadecimal, y posteriormente, asignarlo a un carácter. Sin el uso de librerías se extrajo la información del teclado, de una forma adecuada. la única consideración que se debía tener en cuenta era que los niveles lógicos estuvieran acorde, pues el teclado requiere que esté en pull-up 5V, mientras que la ESP32 pull-up 3V. 
+<p align="center">
+<img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2_prueba.PNG" width="300" margin="auto">
+</p>
 
 # Integración de periféricos
 
