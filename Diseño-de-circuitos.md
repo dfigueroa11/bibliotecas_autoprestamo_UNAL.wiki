@@ -27,7 +27,7 @@ Para el caso de los lectores RFID y la pantalla, estos poseen conexión a travé
 El sistema de entrada de texto del sistema consiste en un teclado con conexión PS2, cuyo protocolo requiere únicamente de dos pines de conexión, para los **Datos** enviados y para el **reloj** de sincronización. Debido a la dificultad para agregar un conector tipo PS2 directamente a la PCB, se optó por agregar un conector tipo USB A hembra, el cual servirá de conexión para el teclado mediante un adaptador. Un punto importante a destacar es el de la sección de **Conversor de niveles lógicos**, dado que la tensión de salida del teclado empleado alcanza los 5V. Este es un umbral que no es permitido en los pines GPIO de la ESP32, por lo que es necesario implementar los circuitos que se observan a continuación:
 
 <p align="center">
-<img width="600" alt="esp32_2-perifericos_page-0001" src="https://user-images.githubusercontent.com/85375999/177217734-2bde28aa-7318-4677-883e-6681fa95ce61.png">
+<img width="600" alt="esp32_2-perifericos-Conversor de niveles_page-0001" src="https://user-images.githubusercontent.com/85375999/177218223-db071214-0370-4215-8b94-f5a20c312693.jpg">
 </p>
 
 Estos esquemáticos corresponden a los conversores de niveles lógicos, que permiten recuperar los bits enviados por por el teclado pasando de un nivel alto de 5V a uno de 3.3V que si puede ser leído por los pines GPIO de la ESP32.
