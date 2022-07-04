@@ -41,3 +41,5 @@ El bloque de funcionamiento está dedicado exclusivamente a la sección de alime
 
 Entonces, el convertidor DC-DC tipo Buck se encarga de disminuir la tensión de alimentación de 12V a 5V necesario para alimentar el teclado, mientras que el regulador lineal pasa de 5V a 3.3V para alimentar a la ESP32 y los demás periféricos.
 
+
+
