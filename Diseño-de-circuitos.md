@@ -45,5 +45,5 @@ Entonces, el convertidor DC-DC tipo Buck se encarga de disminuir la tensión de 
 Las necesidades presentes para la desmagnetización de un libro son las expuestas en la sección [Desmagnetización del Libro](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Desmagnetizaci%C3%B3n-del-libro). Teniendo entonces necesidades de altas corrientes y limitaciones de tamaño para la placa de circuito impreso, se optó por realizar un esquemático y placa adicional, que contenga únicamente el circuito de puente H encargado de generar el campo de magnetización/desmagnetización. Por tanto, el circuito general de esta segunda placa es el que se observa a continuación: 
 
 <p align="center">
-<img width="350" alt="BookSensitizer_page-0001" src="https://user-images.githubusercontent.com/85375999/177223756-2bbf40e9-bc9c-4aa2-ad49-e8950a512bde.jpg">
+<img width="600" alt="BookSensitizer_page-0001" src="https://user-images.githubusercontent.com/85375999/177223756-2bbf40e9-bc9c-4aa2-ad49-e8950a512bde.jpg">
 </p>
