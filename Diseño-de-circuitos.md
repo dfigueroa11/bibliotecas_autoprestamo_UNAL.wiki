@@ -48,4 +48,4 @@ Las necesidades presentes para la desmagnetización de un libro son las expuesta
 <img width="600" alt="BookSensitizer_page-0001" src="https://user-images.githubusercontent.com/85375999/177223756-2bbf40e9-bc9c-4aa2-ad49-e8950a512bde.jpg">
 </p>
 
-En esta placa se observan dos bloques principales, que corresponden a los controladores _High side-Low side_ para ambos brazos del puente. Estos van conectados a los gate de los MOSFET de potencia IRF630 
+En esta placa se observan dos bloques principales, que corresponden a los controladores _High side-Low side_ para ambos brazos del puente. Estos van conectados a los gate de los MOSFET de potencia IRF630, donde los pares que conforman un brazo del puente se encienden de forma alternada (es decir que si el mosfet flotante está polarizado y encendido, el de abajo estará apagado). La carga del puente se trata de una bobina de tipo Hemholtz de aproximadamente 200 espiras, que al pasar por este una corriente de aproximadamente 8A generaría un campo magnético de 230 gauss.
