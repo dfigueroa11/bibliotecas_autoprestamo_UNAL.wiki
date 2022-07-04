@@ -1,7 +1,8 @@
 # Sección Digital
 Para realizar el diseño de la sección digital, fue necesario seguir los lineamientos propuestos en el datasheet del procesador ESP-32, en cuanto a alimentación de pines y conexiones necesarias. El esquema general obtenido se observa en la imagen a continuación, el cual a su vez se presenta en la carpeta [esquematico_ESP32](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/tree/main/esquematico_ESP32):
 
-
 <p align="center">
 <img width="600" alt="esquematicoGrande_page-0001" src="https://user-images.githubusercontent.com/85375999/177207384-b8326680-679d-4a6c-a9aa-2520ab22dee6.jpg">
 </p>
+
+Dentro del bloque **ESP32** se nota la adición de un sub bloque llamado **Programador**. Dicho bloque tiene como función el agregar los puntos de conexión para el programador del microprocesador, el cual es conectado a través de los puertos UART (Rx y Tx) del mismo. También se tiene un pequeño apartado para los circuitos de _debouncing_ para los botones y booteo y reseteo. Dentro de este mismo esquema se notan otras dos hojas jerárquicas de importancia, las cuales son _Periféricos_ y _Funcionamiento_. 
