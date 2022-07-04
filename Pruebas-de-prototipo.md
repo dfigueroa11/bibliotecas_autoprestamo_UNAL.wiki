@@ -184,8 +184,8 @@ Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que re
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/pantalla.PNG" width="300" margin="auto">
 </p>
-**ver videos** 
 
+**Ver videos**
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20pantalla.mp4
 
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20pantalla.mp4
