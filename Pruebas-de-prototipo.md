@@ -227,7 +227,8 @@ Como consecuencia el Circuito del punte H solo puede controlar la corriente de l
 Sin embargo se prueba el funcionamiento del circuito en un solo sentido, y como se ve en el siguiente video se logra generar un campo magnético que desvía una brújula.
 
   
-
+Video:
+https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba_circuito_desmagnetizador.mp4
 
 
 
