@@ -16,7 +16,7 @@
 
 
 [Home]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki
-[histDise]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/A.-Historial-de-dise%C3%B1o
+[histDise]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Historial-de-dise%C3%B1o
 [norms]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/B.-Normas
 [intusuario]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/C.-Interfaz-con-el-usuario
 [protaut]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/D.-Protocolos-de-autenticaci%C3%B3n-de-usuario
