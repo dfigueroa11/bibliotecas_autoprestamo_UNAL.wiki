@@ -192,10 +192,44 @@ https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20
 
 ## pruebas de teclado
 
-El teclado empleado cuenta con el protocolo SP/2, el cual no necesita comunicación sincrónica como el protocolo USB, si bien no encontramos librerías relacionadas con el protocolo hicimos el código, para convertir el código binario y transformarlo a hexadecimal, y posteriormente, asignarlo a un carácter. Sin el uso de librerías se extrajo la información del teclado, de una forma adecuada. la única consideración que se debía tener en cuenta era que los niveles lógicos estuvieran acorde, pues el teclado requiere que esté en pull-up 5V, mientras que la ESP32 pull-up 3V. 
+El teclado empleado cuenta con el protocolo PS2, el cual no necesita comunicación sincrónica como el protocolo USB, si bien no encontramos librerías relacionadas con el protocolo hicimos el código, para convertir el código binario y transformarlo a hexadecimal, y posteriormente, asignarlo a un carácter. Sin el uso de librerías se extrajo la información del teclado, de una forma adecuada. la única consideración que se debía tener en cuenta era que los niveles lógicos estuvieran acorde, pues el teclado requiere que esté en pull-up 5V, mientras que la ESP32 pull-up 3V. 
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2_prueba.PNG" width="300" margin="auto">
 </p>
+
+## pruebas desmagnetizador
+
+Una vez soldada la placa del desmagnetizador se procede a probar su funcionamiento, para ello se comienza por probar los drivers del puente H, y teniendo una carga resistida de 100 ohm.
+
+El esquema de pruebas consiste en poner un PWM en uno de los drivers, y en el otro driver dejar un nivel bajo continuo. Al hacer esto se debería observar en la carga un PWM de amplitud de 12V aproximadamente, ya que al encender el transistor superior de un lado la corriente puede fluir por la carga, mientras que al encender el transistor de abajo la corriente deja de fluir.
+<p allign="center">
+<img width="400" alt="Captura de Pantalla 2022-07-04 a la(s) 2 10 09 p m" src="https://user-images.githubusercontent.com/47487793/177207431-660911d1-0e4b-454f-95b8-5353a0d6a5a6.png">
+</p>
+
+
+Al realizar la prueba se obtiene una forma de onda de la tensión como la que se puede ver en la figura anterior claramente el resultado no es el deseado, se observa que el PWM no se mantiene durante el el periodo del PWM, y además se ven picos de tensión en ambas direcciones. Esto indica que el funcionamiento no es el deseado.
+
+Luego se procede a hacer la misma prueba pero poniendo el PWM en el otro driver y a la salida no se observa ninguna señal. Esto permite concluir que uno de los driver está dañado, posiblemente se quemó al soldarlo o simplemente venia dañado.
+
+Para probar si el problema en efecto es ese, se vuelve a poner el PWM en el primer driver, pero esta vez se enciende el transistor del otro lado del PWM poniendo directamente 12 V en el Gate del transistor. Al hacer esto se logra el resultado esperado, es decir un PWM en la carga (tal como se ve a continuación). 
+
+<p allign="center">
+<img width="1254" alt="Captura de Pantalla 2022-07-04 a la(s) 2 11 53 p m" src="https://user-images.githubusercontent.com/47487793/177207574-5c8607ba-40fa-493f-8435-ac20ae7e3433.png">
+</p>
+
+Esto nos permite concluir que uno de los driver funciona de forma adecuada, lo que demuestra que el diseño del circuito está bien hecho, y que el segundo driver se no se daño por errores de diseño.
+
+En este punto la única forma de solucionar el problema es remplazando el driver dañado, sin embargo este driver es muy difícil de conseguir en Colombia y no fue posible entonar un remplazo.
+
+
+Como consecuencia el Circuito del punte H solo puede controlar la corriente de la bobina en un solo sentido por lo que no es posible realizar de forma éxitosa la desmagnetización del libro. 
+
+Sin embargo se prueba el funcionamiento del circuito en un solo sentido, y como se ve en el siguiente video se logra generar un campo magnético que desvía una brújula.
+
+  
+
+
+
 
 # Integración de periféricos
 
