@@ -9,10 +9,10 @@
 * [Procesamiento de la información][prosinf]
 * [Desmagnetización del libro][desmag] 
 * [Diseño del desmagnetizador][disedesmag]
+* [Diseño de circuitos][circdis]
 * [Alimentación][alim]
 * [Pruebas de prototipo][prubprot]
 * [Requisitos para registro del producto][reqreg]
-* [Diseño de circuitos][circdis]
 
 
 
