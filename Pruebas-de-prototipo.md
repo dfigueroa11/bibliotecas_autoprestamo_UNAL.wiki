@@ -202,7 +202,7 @@ El teclado empleado cuenta con el protocolo PS2, el cual no necesita comunicaci�
 Una vez soldada la placa del desmagnetizador se procede a probar su funcionamiento, para ello se comienza por probar los drivers del puente H, y teniendo una carga resistida de 100 ohm.
 
 El esquema de pruebas consiste en poner un PWM en uno de los drivers, y en el otro driver dejar un nivel bajo continuo. Al hacer esto se debería observar en la carga un PWM de amplitud de 12V aproximadamente, ya que al encender el transistor superior de un lado la corriente puede fluir por la carga, mientras que al encender el transistor de abajo la corriente deja de fluir.
-<p allign="center">
+<p align="center">
 <img width="400" alt="Captura de Pantalla 2022-07-04 a la(s) 2 10 09 p m" src="https://user-images.githubusercontent.com/47487793/177207431-660911d1-0e4b-454f-95b8-5353a0d6a5a6.png">
 </p>
 
@@ -213,7 +213,7 @@ Luego se procede a hacer la misma prueba pero poniendo el PWM en el otro driver 
 
 Para probar si el problema en efecto es ese, se vuelve a poner el PWM en el primer driver, pero esta vez se enciende el transistor del otro lado del PWM poniendo directamente 12 V en el Gate del transistor. Al hacer esto se logra el resultado esperado, es decir un PWM en la carga (tal como se ve a continuación). 
 
-<p allign="center">
+<p align="center">
 <img width="400" alt="Captura de Pantalla 2022-07-04 a la(s) 2 11 53 p m" src="https://user-images.githubusercontent.com/47487793/177207574-5c8607ba-40fa-493f-8435-ac20ae7e3433.png">
 </p>
 
