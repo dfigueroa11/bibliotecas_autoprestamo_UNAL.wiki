@@ -41,5 +41,9 @@ El bloque de funcionamiento está dedicado exclusivamente a la sección de alime
 
 Entonces, el convertidor DC-DC tipo Buck se encarga de disminuir la tensión de alimentación de 12V a 5V necesario para alimentar el teclado, mientras que el regulador lineal pasa de 5V a 3.3V para alimentar a la ESP32 y los demás periféricos.
 
+# Sección de Potencia 
+Las necesidades presentes para la desmagnetización de un libro son las expuestas en la sección [Desmagnetización del Libro](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Desmagnetizaci%C3%B3n-del-libro). Teniendo entonces necesidades de altas corrientes y limitaciones de tamaño para la placa de circuito impreso, se optó por realizar un esquemático y placa adicional, que contenga únicamente el circuito de puente H encargado de generar el campo de magnetización/desmagnetización. Por tanto, el circuito general de esta segunda placa es el que se observa a continuación: 
 
-
+<p align="center">
+<img width="350" alt="BookSensitizer_page-0001" src="https://user-images.githubusercontent.com/85375999/177223756-2bbf40e9-bc9c-4aa2-ad49-e8950a512bde.jpg">
+</p>
