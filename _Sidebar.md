@@ -17,13 +17,13 @@
 
 [Home]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki
 [histDise]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Historial-de-dise%C3%B1o
-[norms]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/B.-Normas
-[intusuario]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/C.-Interfaz-con-el-usuario
-[protaut]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/D.-Protocolos-de-autenticaci%C3%B3n-de-usuario
-[protlib]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/E.--Protocolos-de-autenticaci%C3%B3n-del-libro
-[prosinf]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/F.---Procesamiento-de-la-informaci%C3%B3n
-[desmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/G.-Desmagnetizaci%C3%B3n-del-libro
-[disedesmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/H.-Dise%C3%B1o-del-desmagnetizador
-[alim]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/I.-Alimentaci%C3%B3n
-[prubprot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/J.-Pruebas-de-prototipo
+[norms]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Normas
+[intusuario]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Interfaz-con-el-usuario
+[protaut]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Protocolos-de-autenticaci%C3%B3n-de-usuario
+[protlib]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Protocolos-de-autenticaci%C3%B3n-del-libro
+[prosinf]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Procesamiento-de-la-informaci%C3%B3n
+[desmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Desmagnetizaci%C3%B3n-del-libro
+[disedesmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Dise%C3%B1o-del-desmagnetizador
+[alim]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Alimentaci%C3%B3n
+[prubprot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Pruebas-de-prototipo
 [reqreg]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Requisitos-para-registro-del-producto
