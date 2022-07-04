@@ -23,3 +23,5 @@ Se tiene entonces distintos apartados para los distintos dispositivos, los cuale
 * Conversor de niveles lógicos
 
 Para el caso de los lectores RFID y la pantalla, estos poseen conexión a través del mismo Bus y protocolo SPI. Por lo tanto, dichos dispositivos compartirán las conexiones _MISO_, _MOSI_ y _SCK; mientras que variarán en su conexión del _Chip Select_ o CS, para conocer cual de estos se está empleando.
+
+El sistema de entrada de texto del sistema consiste en un teclado con conexión PS2, cuyo protocolo requiere únicamente de dos pines de conexión, para los **Datos** enviados y para el **reloj** de sincronización. Debido a la dificultad para agregar un conector tipo PS2 directamente a la PCB, se optó por agregar un conector tipo USB A hembra, el cual servirá de conexión para el teclado mediante un adaptador. 
