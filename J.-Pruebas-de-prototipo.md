@@ -146,6 +146,17 @@ También se puede probar la resistencia contra impactos, pues de pronto un usuar
 
 Por último es posible realizar una prueba destructiva para determinar la resistencia de la carcasa a caídas, esto debido a que la máquina será diseñada para que sea colocada sobre una mesa y sea usada desde ahí, pero frente a un uso extremadamente descuidado es posible que un usuario la tire de la mesa, o que el personal de la biblioteca la deje caer mientras la instala. por eso se puede examinar el resultado de dejar caer la carcasa desde una altura de 1m.
 
+# pruebas unitarias de funcionamiento
+
+Para analizar el funcionamiento de todo el sistema primero es necesario que se realicen pruebas unitarias de cada uno de los sistemas, con este proceso nos demos cuenta del funcionamiento correcto de las etapas de funcionamiento y en caso de existir un error, tenemos la oportunidad de cambiarlo y realizar las modificaciones necesarias.
+
+## soldadura y continuidad 
+
+en un primer momento  después de la recepción de las placas, se procedió a realizar una verificación de las pista, y a soldar los componentes, si bien las simulaciones nos daba una idea de que todo se encontraba de acuerdo a los cálculos, es necesario realizar la respectiva prueba. En el laboratorio de prototipado de la universidad Nacional, usando elementos como microscopios, estaciones de soldadura, hornos con perfiles adecuados para soldadura, y asesoría de la laboratorista, se soldaron los componentes iniciando por la parte de potencia, posteriormente una vez contábamos con el voltaje necesario y que los voltajes pull-up se encontraban en adecuado a los niveles lógicos tanto del computador como del teclado 
+
+## pruebas con módulos RFID
+
+
 # Referencias
 
 [1]Los distintos tipos de pruebas de software. PITTET S. [En línea]. Disponible en: https://www.atlassian.com/es/continuous-delivery/software-testing/types-of-software-testing
