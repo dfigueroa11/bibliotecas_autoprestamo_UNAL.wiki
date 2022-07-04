@@ -36,6 +36,6 @@ Estos esquemáticos corresponden a los conversores de niveles lógicos, que perm
 El bloque de funcionamiento está dedicado exclusivamente a la sección de alimentación para la ESP32. Como se mencionó en la sección [Alimentación]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Alimentaci%C3%B3n se requieren de dos fuentes de tensión, una de 5V y otra de 3.3V. Por lo tanto se tienen los esquemáticos vistos a continuación:
 
 <p align="center">
-<img width="450" alt="esp32_2-funcionamiento_page-0001" src="https://user-images.githubusercontent.com/85375999/177218987-28307004-8914-40cd-bb8e-cb7cfe69ffe8.jpg">
+<img width="550" alt="esp32_2-funcionamiento_page-0001" src="https://user-images.githubusercontent.com/85375999/177218987-28307004-8914-40cd-bb8e-cb7cfe69ffe8.jpg">
 </p>
 
