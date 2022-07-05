@@ -66,6 +66,6 @@ Al completar los esquemáticos de todos los circuitos necesarios dentro de ambas
 
 <p align="center">
 <img width="300" alt="circ1" src="https://user-images.githubusercontent.com/85375999/177228372-ee8c0627-26ec-4e69-ad5a-315fda23cb33.png">
-<img width="300" margin="1cm" alt="circ2" src="https://user-images.githubusercontent.com/85375999/177228554-92c92da0-49ea-47f6-999e-c20bdd3d19dc.png">
+<img width="300" alt="circ2" src="https://user-images.githubusercontent.com/85375999/177228554-92c92da0-49ea-47f6-999e-c20bdd3d19dc.png">
 </p>
 
