@@ -14,4 +14,10 @@ Según lo evaluado en la simulación realizada en FEMM se realizó la elaboraci�
 
 ## Simulación LTspice
 
-Una vez hemos comprobado con ayuda del software FEMM cuales son la características físicas de la bobina, se procede a realizar su simulación en el software LTspice, para poder realizar una verificación completa de que los drivers elegidos para la realización del puente H, han sido elegidos de manera adecuada y su funcionamiento es el esperado. Comenzamos por realizar el montaje que se muestra a continuación, en donde es importante tener en cuenta que se están utilizando dos elementos que no están integrados por defecto en el programa es por esto que en la carpeta [Diseno_sensibilizador](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/tree/main/Diseno_sensibilizador)
+Una vez hemos comprobado con ayuda del software FEMM cuales son la características físicas de la bobina, se procede a realizar su simulación en el software LTspice, para poder realizar una verificación completa de que los drivers elegidos para la realización del puente H, han sido elegidos de manera adecuada y su funcionamiento es el esperado. Comenzamos por realizar el montaje que se muestra a continuación, en donde es importante tener en cuenta que se están utilizando dos elementos que no están integrados por defecto en el programa es por esto que en la carpeta [Diseno_sensibilizador](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/tree/main/Diseno_sensibilizador) es posible encontrar el modelo del Driver LM5104 y dentro de los archivos de simulación (.asc) se encuentra el modelo del MOSFET utilizado.
+
+<p align="center">
+<img width="600" alt="Diseño puente H" src="https://user-images.githubusercontent.com/43285046/177323971-9e1a705b-e4c0-491b-8d24-852b277c50c3.png">
+</p>
+
+
