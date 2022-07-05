@@ -92,6 +92,6 @@ Las conexiones por cada dispositivo serán especificadas de mejor manera en cada
 Después del proceso de diseño iterativo, se obtuvo un sistema más concreto con bloques adicionales a los mencionados anteriormente. Se incluyen entonces de manera más específica bloques como los de alimentación, las conexiones con el sistema de desmagnetización, la comunicación PS/2 con el teclado y el bus de conexión SPI. El diagrama de bloques definitivo se tiene entonces como:
 
 <p align="center">
-<img width="600" alt="Diagrama de bloquesFinal" src="https://user-images.githubusercontent.com/85375999/177278876-5ab2be57-e234-41b5-82ff-bfaebd2bffb9.png">
+<img width="800" alt="Diagrama de bloquesFinal" src="https://user-images.githubusercontent.com/85375999/177278876-5ab2be57-e234-41b5-82ff-bfaebd2bffb9.png">
 </p>
 
