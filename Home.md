@@ -1,4 +1,13 @@
 # Autopréstamo de libros
+Sistema de automatización de préstamo y devolución de Libros de las Bibliote dentro del campus de la Universidad Nacional de Colombia, incorporando la conexión entre puntos de prestamo y facilitando el proceso que a la fecha se implementa. El sistema tiene como objetivo principal reducir construir un sistema que pueda ser escalable y replicable de forma más economica.
+
+Integrantes:
+
+* Maria Alejandra Salgado Herrera
+* Emmanuel David Correa Morales
+* Ferdy Eduardo Larrotta Ruiz
+* Danny Esteban Portela Robayo
+* Diego Alejandro Figueroa Del Castillo
 
 Con el objetivo de construir un campus inteligente dentro de la Universidad Nacional de Colombia-Sede Bogotá se busca suplir algunos de los servicios que son ofrecidos a la comunidad universitaria, dentro de los que se encuentra el autopréstamo de libros por parte de la Red de Bibliotecas dentro del campus universitario.
 
