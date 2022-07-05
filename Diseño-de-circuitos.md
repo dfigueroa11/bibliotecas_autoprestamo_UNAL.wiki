@@ -1,3 +1,5 @@
+El diseño de los circuitos impresos se llevo a cabo a través del software _KiCad_, el cual es un programa abierto y gratuito que incorpora funcionalidades de creación y visualización de esquemáticos, ruteo de caminos para PCB con configuración de reglas de diseño, e incluso una previsualización 3D del resultado.
+
 # Sección Digital
 Para realizar el diseño de la sección digital, fue necesario seguir los lineamientos propuestos en el datasheet del procesador ESP-32, en cuanto a alimentación de pines y conexiones necesarias. El esquema general obtenido se observa en la imagen a continuación, el cual a su vez se presenta en la carpeta [esquematico_ESP32](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/tree/main/esquematico_ESP32):
 
