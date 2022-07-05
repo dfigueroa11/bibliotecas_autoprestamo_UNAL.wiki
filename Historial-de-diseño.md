@@ -82,11 +82,16 @@ Ya teniendo claridad sobre todas las especificaciones y módulos que comprenden 
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/diagrama_conexiones.png)
 
-Las conexiones por cada dispositivo serán especificadas de mejor manera en cada uno de los subsistemas, por el momento este será el sistema de conexiones vigente, hasta establecer más cambio en el sistema
+Las conexiones por cada dispositivo serán especificadas de mejor manera en cada uno de los subsistemas, por el momento este será el sistema de conexiones vigente, hasta establecer más cambio en el sistema.
+A continuación se establece un primer diseño sobre las conexiones y posibles canales que se utilizaran en la comunicación MQTT con el sistema de información:
 
 <p align="center">
 <img width="600" alt="subsistema1" src="https://user-images.githubusercontent.com/70990883/176213088-0ec5416f-3672-4eba-9691-08433aeda619.png">
 </p>
+Después de hacer un análisis en compañía de los encargados del sistema de información se considero pertinente establecer el siguiente diagrama de conexiones, teniendo en cuenta las conexiones y canales que se encuentran entre el sistema de información y el sistema de bibliotecas, quedando de la siguiente manera:
+
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/SI.jpg)
+Dentro se tienen 4 canales, 2 son netamente de validación de las partes involucradas en el préstamo de los libros y los otros dos corresponden a actualización de la información por parte del sistema de bibliotecas, para que se de la respectiva actualización de los estados del usuario y del libro en las bases de datos
 
 ## Diagrama de conexiones resultante
 Después del proceso de diseño iterativo, se obtuvo un sistema más concreto con bloques adicionales a los mencionados anteriormente. Se incluyen entonces de manera más específica bloques como los de alimentación, las conexiones con el sistema de desmagnetización, la comunicación PS/2 con el teclado y el bus de conexión SPI. El diagrama de bloques definitivo se tiene entonces como:
