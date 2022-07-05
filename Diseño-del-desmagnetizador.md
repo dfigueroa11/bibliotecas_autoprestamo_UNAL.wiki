@@ -39,6 +39,12 @@ Es importante aclarar que esta simulación corresponde al archivo "Desmag2" en e
 <img width="600" alt="Topología Desmagnetización" src="https://user-images.githubusercontent.com/43285046/177332731-703957f9-533f-4c8e-ae38-de625f6d8b34.png">
 </p>
 
+### Magnetización 
 
+Finalmente para magnetizar es necesario lograr solo un pico de corriente, por lo cual solo será necesario utilizar un PWL en un driver mientras que el otro mantendrá encendido su Low-side para que exista flujo de corriente en un solo sentido. El esquemático necesario se muestra a continuación:
+
+<p align="center">
+<img width="600" alt="Topología Magnetización" src="https://user-images.githubusercontent.com/43285046/177334180-48755e17-29dc-43fd-ba0d-167bdc9f3998.png">
+</p>
 
 
