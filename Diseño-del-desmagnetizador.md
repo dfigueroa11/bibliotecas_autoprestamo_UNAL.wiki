@@ -11,3 +11,7 @@ Según lo evaluado en la simulación realizada en FEMM se realizó la elaboraci�
 <p align="center">
 <img width= "500" alt="Bobinas" src="https://user-images.githubusercontent.com/43285046/175332080-f5f3dedd-bc39-48c2-9628-cbf2acaa4b34.jpeg">
 </p>
+
+## Simulación LTspice
+
+Una vez hemos comprobado con ayuda del software FEMM cuales son la características físicas de la bobina, se procede a realizar su simulación en el software LTspice, para poder realizar una verificación completa de que los drivers elegidos para la realización del puente H, han sido elegidos de manera adecuada y su funcionamiento es el esperado. Comenzamos por realizar el montaje que se muestra a continuación, en donde es importante tener en cuenta que se están utilizando dos elementos que no están integrados por defecto en el programa es por esto que en la carpeta 
