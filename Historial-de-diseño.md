@@ -110,3 +110,11 @@ Después del proceso de diseño iterativo, se obtuvo un sistema más concreto co
 <img width="800" alt="Diagrama de bloquesFinal" src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/diagrama_funcionamiento.jpg">
 </p>
 
+
+## Diagrama de software
+
+<p align="center">
+<img width="800" alt="Diagrama de bloquesFinal" src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/diagrama_de_software.jpg">
+</p>
+
+
