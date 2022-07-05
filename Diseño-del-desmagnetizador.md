@@ -32,5 +32,12 @@ Sin embargo, aun para cumplir con la desmagnetización de las bandas es necesari
 <img width="600" alt="Desmagnetización" src="https://user-images.githubusercontent.com/43285046/177331516-50f482dc-1b06-4a57-baa9-23c951c11e61.png">
 </p>
 
+Es importante aclarar que esta simulación corresponde al archivo "Desmag2" en el cual el controlador fue reemplazado por fuente ideales por efectos del tiempo de simulación. Como resultado entonces se obtuvo el siguiente montaje:
+
+<p align="center">
+<img width="600" alt="Topología Desmagnetización" src="https://user-images.githubusercontent.com/43285046/177332731-703957f9-533f-4c8e-ae38-de625f6d8b34.png">
+</p>
+
+
 
 
