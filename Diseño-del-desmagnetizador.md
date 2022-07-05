@@ -26,5 +26,5 @@ En la anterior simulación es posible observar que se han definido como señal d
 <img width="600" alt="Corriente en la bobina" src="https://user-images.githubusercontent.com/43285046/177328181-4e524a45-8aed-4fe0-b5ea-b4d3028da323.png">
 </p>
 
-Sin embargo, aun para cumplir con la magnetización es necesario que 
+Sin embargo, aun para cumplir con la magnetización de las bandas es necesario generar un pico como se mostró en la sección [Desmagnetización del libro](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Desmagnetizaci%C3%B3n-del-libro)
 
