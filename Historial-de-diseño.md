@@ -85,7 +85,13 @@ Ya teniendo claridad sobre todas las especificaciones y módulos que comprenden 
 Las conexiones por cada dispositivo serán especificadas de mejor manera en cada uno de los subsistemas, por el momento este será el sistema de conexiones vigente, hasta establecer más cambio en el sistema
 
 <p align="center">
-<img width="400" alt="subsistema1" src="https://user-images.githubusercontent.com/70990883/176213088-0ec5416f-3672-4eba-9691-08433aeda619.png">
+<img width="600" alt="subsistema1" src="https://user-images.githubusercontent.com/70990883/176213088-0ec5416f-3672-4eba-9691-08433aeda619.png">
 </p>
 
+## Diagrama de conexiones resultante
+Después del proceso de diseño iterativo, se obtuvo un sistema más concreto con bloques adicionales a los mencionados anteriormente. Se incluyen entonces de manera más específica bloques como los de alimentación, las conexiones con el sistema de desmagnetización, la comunicación PS/2 con el teclado y el bus de conexión SPI. El diagrama de bloques definitivo se tiene entonces como:
+
+<p align="center">
+<img width="600" alt="Diagrama de bloquesFinal" src="https://user-images.githubusercontent.com/85375999/177278668-ba21e5df-bfbd-4a6f-a8cd-96ac03d6a530.png">
+</p>
 
