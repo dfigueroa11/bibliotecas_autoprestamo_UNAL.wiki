@@ -1,4 +1,5 @@
-##MQTT
+
+## MQTT
 
 A pesar de que al realizar las pruebas con el MQTT fue posible establecer una conexión con el Sistema de información, transmitir mensajes codificados en una estructura JSON, y recibir mensajes codificados en estructura JSON por separado, no se logro conseguir un funcionamiento estable y confiable, sino que durante la comunicación se presentaban en ocasiones errores y excepciones en el código que hacían que el programa se detuviera.
 
