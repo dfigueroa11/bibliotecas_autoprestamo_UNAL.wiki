@@ -12,7 +12,7 @@
 * [Diseño de circuitos][circdis]
 * [Alimentación][alim]
 * [Pruebas de prototipo][prubprot]
-* [Requisitos para registro del producto][reqreg]
+
 
 
 
@@ -27,5 +27,4 @@
 [disedesmag]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Dise%C3%B1o-del-desmagnetizador
 [alim]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Alimentaci%C3%B3n
 [prubprot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Pruebas-de-prototipo
-[reqreg]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Requisitos-para-registro-del-producto
 [circdis]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Dise%C3%B1o-de-circuitos
