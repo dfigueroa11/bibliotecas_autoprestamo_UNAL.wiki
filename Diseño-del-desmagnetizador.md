@@ -47,4 +47,10 @@ Finalmente para magnetizar es necesario lograr solo un pico de corriente, por lo
 <img width="600" alt="Topología Magnetización" src="https://user-images.githubusercontent.com/43285046/177334180-48755e17-29dc-43fd-ba0d-167bdc9f3998.png">
 </p>
 
+La forma de onda de la corriente obtenida por las bobinas es la que se muestra a continuación:
+
+<p align="center">
+<img width="600" alt="Magnetización" src="https://user-images.githubusercontent.com/43285046/177334434-1eb735df-7586-46f7-b33b-7afa77dd4c03.png">
+</p>
+
 
