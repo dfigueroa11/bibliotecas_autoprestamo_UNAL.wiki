@@ -23,11 +23,11 @@ en un primer momento  después de la recepción de las placas, se procedió a re
 
 Después de llevar a cabo la soldadura de los componentes en ambas placas, se obtienen las PBC resultantes que se observan a continuación:
 <p align="center">
-<img src="https://user-images.githubusercontent.com/85375999/177394394-f89aa646-b58a-4d39-b8e0-e64666a94e91.jpeg" width="300" margin="auto">
+<img src="https://user-images.githubusercontent.com/85375999/177394394-f89aa646-b58a-4d39-b8e0-e64666a94e91.jpeg" width="450" margin="auto">
 </p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/85375999/177394479-f1ce514b-ae43-4909-981c-256d91a625a5.jpeg" width="300" margin="auto">
+<img src="https://user-images.githubusercontent.com/85375999/177394479-f1ce514b-ae43-4909-981c-256d91a625a5.jpeg" width="450" margin="auto">
 </p>
 
 ## Pruebas con módulos RFID
