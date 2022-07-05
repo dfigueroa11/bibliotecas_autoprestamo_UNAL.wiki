@@ -12,8 +12,7 @@
 * [Diseño de circuitos][circdis]
 * [Alimentación][alim]
 * [Pruebas de prototipo][prubprot]
-
-
+* [Resultados][resultados] 
 
 
 [Home]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki
@@ -28,3 +27,4 @@
 [alim]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Alimentaci%C3%B3n
 [prubprot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Pruebas-de-prototipo
 [circdis]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Dise%C3%B1o-de-circuitos
+[resultados]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Resultados
