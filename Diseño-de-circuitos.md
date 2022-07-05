@@ -59,3 +59,15 @@ Entrando más en detalle, los controladores de medio puente corresponden a los i
 <p align="center">
 <img width="750" alt="BookSensitizer-driver1_page-0001" src="https://user-images.githubusercontent.com/85375999/177227249-ff7c130c-552c-40f8-aa8c-5394f7651ccf.jpg">
 </p>
+
+# Resultados de PCB 
+
+Al completar los esquemáticos de todos los circuitos necesarios dentro de ambas placas, se procedió entonces con el diseño propio de las PCB. Para esto se emplearon las condiciones de fabricación provistas por _JLCPCB_, en donde el límite inferior de tamaño de las pistas es de 0.27mm, así como un límite de 0.2mm para el agujero de los elementos truehole. Por la cantidad de elementos en las placas, se emplearon un total de 2 capas de cobre, siendo las inferiores únicamente para conexión. Los resultados obtenidos son los que se observan en las siguientes imagenes:
+
+<p align="center">
+<img width="750" alt="circ1" src="https://user-images.githubusercontent.com/85375999/177228372-ee8c0627-26ec-4e69-ad5a-315fda23cb33.png">
+</p>
+
+<p align="center">
+<img width="750" alt="circ2" src="https://user-images.githubusercontent.com/85375999/177228372-ee8c0627-26ec-4e69-ad5a-315fda23cb33.png">
+</p>
