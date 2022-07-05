@@ -26,5 +26,11 @@ En la anterior simulación es posible observar que se han definido como señal d
 <img width="600" alt="Corriente en la bobina" src="https://user-images.githubusercontent.com/43285046/177328181-4e524a45-8aed-4fe0-b5ea-b4d3028da323.png">
 </p>
 
-Sin embargo, aun para cumplir con la magnetización de las bandas es necesario generar un pico como se mostró en la sección [Desmagnetización del libro](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Desmagnetizaci%C3%B3n-del-libro)
+Sin embargo, aun para cumplir con la desmagnetización de las bandas es necesario generar picos de corriente que decrezcan entre un 30 y un 38% su magnitud como se mostró en la sección [Desmagnetización del libro](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Desmagnetizaci%C3%B3n-del-libro). Para esto se utilizaron archivos tipo PWL (presentes en [Diseno_sensibilizador](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/tree/main/Diseno_sensibilizador)) en los cuales se describe un PWM con una frecuencia que va aumentando de manera exponencial para lograr disminuir la corriente de la misma manera. Los resultados se presentan a continuación:
+
+<p align="center">
+<img width="600" alt="Desmagnetización" src="https://user-images.githubusercontent.com/43285046/177331516-50f482dc-1b06-4a57-baa9-23c951c11e61.png">
+</p>
+
+
 
