@@ -49,3 +49,11 @@ Las necesidades presentes para la desmagnetización de un libro son las expuesta
 </p>
 
 En esta placa se observan dos bloques principales, que corresponden a los controladores _High side-Low side_ para ambos brazos del puente. Estos van conectados a los gate de los MOSFET de potencia IRF630, donde los pares que conforman un brazo del puente se encienden de forma alternada (es decir que si el mosfet flotante está polarizado y encendido, el de abajo estará apagado). La carga del puente se trata de una bobina de tipo Hemholtz de aproximadamente 200 espiras, que al pasar por este una corriente de aproximadamente 8A generaría un campo magnético de 230 gauss.
+El esquemático muestra además dos conectores tipo Jack barrel, en donde uno permite energizar directamente la placa de potencia con el adaptador de 12V, mientras que el segundo sirve de función _pass through_, es decir para enviar alimentación directamente a la placa de lógica digital. 
+
+Entrando más en detalle, los controladores de medio puente corresponden a los integrados LM5104, donde cada uno se encarga de polarizar uno de los MOSFET flotantes, mientras que activa y desactiva alternadamente ambos transistores. La configuración necesaria de elementos para el correcto funcionamiento del integrado se encuentra dentro de las hojas jerárquicas llamadas _driver1_ y _driver2_, siendo la misma para ambos. Dicha configuración consta de distintos capacitores de bypass, resistencias y diodos de protección a los gates de los MOSFET, resistencia de tiempo muerto y un capacitor de **bootstrap** para la polarización del transistor flotante. El esquemático se tiene en la siguiente imagen: 
+
+
+<p align="center">
+<img width="750" alt="BookSensitizer-driver1_page-0001" src="https://user-images.githubusercontent.com/85375999/177227249-ff7c130c-552c-40f8-aa8c-5394f7651ccf.jpg">
+</p>
