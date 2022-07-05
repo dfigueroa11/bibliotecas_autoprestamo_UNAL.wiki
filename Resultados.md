@@ -1,7 +1,7 @@
 ## Prototipo de carcasa
 El primer prototipo de la carcasa, era lo más cercano al prototipo que se utiliza actualmente en las bibliotecas, con el objetivo de que el usuario tuviera en claro que el funcionamiento seria el mismo, de manera intuitiva, como se puede ver a continuación:
 
-![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/carcasa1.jpg)
+![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/carcasa1.jpeg)
 
 Teniendo en cuenta las consideraciones de diseño para la bobina, se procedió a diseñar otro prototipo de carcasa, donde se cumpliera con el protocolo de préstamo y devolución, así como con las características de diseño de las bobinas para construcción del desmagnetizador de libros, así que con ayuda de inventor se realizó un prototipo de carcasa en el cual se tuvieron en cuenta las dimensiones promedio de un libro y se tomó en cuenta los requerimientos físicos otorgados por la simulación de las bobinas. Una primera visualización del resultado se encuentra a continuación:
 
