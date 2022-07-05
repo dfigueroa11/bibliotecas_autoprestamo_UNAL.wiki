@@ -89,7 +89,9 @@ Sin embargo se prueba el funcionamiento del circuito en un solo sentido, y como 
 
   
 Video:
-https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba_circuito_desmagnetizador.mp4
+
+https://user-images.githubusercontent.com/85375999/177359995-3f6fdacf-b0ea-4dea-bd0a-785833282b71.mp4
+
 
 
 
