@@ -13,6 +13,7 @@
 * [Alimentación][alim]
 * [Pruebas de prototipo][prubprot]
 * [Resultados][resultados] 
+* [Trabajo futuro][trabajoFuturo] 
 
 
 [Home]: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki
@@ -28,3 +29,4 @@
 [prubprot]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Pruebas-de-prototipo
 [circdis]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Dise%C3%B1o-de-circuitos
 [resultados]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Resultados
+[trabajoFuturo]:https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/wiki/Trabajo-futuro
