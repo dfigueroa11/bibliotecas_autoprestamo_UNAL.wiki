@@ -32,7 +32,8 @@ los módulos al funcionar con por medio del protocolo SPI, y al tener otro perif
 
 **Ver videos**
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20RFID.mp4
-https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20RFID.mp4
+https://user-images.githubusercontent.com/85375999/177391012-40c0ffd6-ec40-4f6d-ad34-18b938968d9d.mp4
+
 
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/rfid_image.PNG" width="300" margin="auto">
@@ -47,9 +48,10 @@ Como inicialmente teníamos contemplado otro tipo de pantalla, lo primero que re
 </p>
 
 **Ver videos**
-https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/codigo%20pantalla.mp4
 
-https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20pantalla.mp4
+https://user-images.githubusercontent.com/85375999/177390067-f47eb122-6601-4779-b7d4-84070e76b043.mp4
+https://user-images.githubusercontent.com/85375999/177390242-052186e9-b593-4a27-a054-05e022ec1db0.mp4
+
 
 ## Pruebas de teclado
 
@@ -108,4 +110,4 @@ esta parte fue la más demorada, pues en la primeras pruebas nos mostraba un err
 **Consideraciones sobre la integración**
 - Podemos usar varios dispositivos con protocolo SPI, sin embargo en necesario que todos se encentren configurados a la misma velocidad de funcionamiento.
 
-- La velocidad grafica de la pantalla es lenta, y al usarse con los dispositivos RFID, que tienen velociadces lentas en el nivel de baudios del protocolo, nos hará tener una pantalla aún más lenta.
+- La velocidad grafica de la pantalla es lenta, y al usarse con los dispositivos RFID, que tienen velocidades lentas en el nivel de baudios del protocolo, nos hará tener una pantalla aún más lenta.
