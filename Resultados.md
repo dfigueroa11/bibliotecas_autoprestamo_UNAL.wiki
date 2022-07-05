@@ -6,9 +6,6 @@ El primer prototipo de la carcasa, era lo más cercano al prototipo que se utili
 Teniendo en cuenta las consideraciones de diseño para la bobina, se procedió a diseñar otro prototipo de carcasa, donde se cumpliera con el protocolo de préstamo y devolución, así como con las características de diseño de las bobinas para construcción del desmagnetizador de libros, así que con ayuda de inventor se realizó un prototipo de carcasa en el cual se tuvieron en cuenta las dimensiones promedio de un libro y se tomó en cuenta los requerimientos físicos otorgados por la simulación de las bobinas. Una primera visualización del resultado se encuentra a continuación:
 
 ![image](https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/carcasa2.jpeg)
-<p align="center">
-<img width= "500" alt="Carcasa" src="https://user-images.githubusercontent.com/43285046/175333708-d6b4d543-8baa-433e-8c1a-7cb7da2f8407.png">
-</p>
 
 # Pruebas unitarias de funcionamiento
 
