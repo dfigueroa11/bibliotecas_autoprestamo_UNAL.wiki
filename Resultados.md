@@ -121,6 +121,9 @@ El proyecto completado e integrado con la caja diseñada, se puede observar en l
 <p align="center">
 <img width="400" alt="Captura de Pantalla 2022-07-04 a la(s) 2 11 53 p m" src="https://user-images.githubusercontent.com/85375999/177420467-dccd90c9-4da3-44ae-9a82-62e77b684cc2.jpeg">
 </p>
+<p align="center">
+<img width="400" alt="Captura de Pantalla 2022-07-04 a la(s) 2 11 53 p m" src="https://user-images.githubusercontent.com/85375999/177421416-13986a4a-0f87-4f76-8142-593337182f98.jpeg">
+</p>
 
 ## Integración pantalla teclado
 
