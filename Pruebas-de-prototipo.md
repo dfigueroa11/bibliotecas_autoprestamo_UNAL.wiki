@@ -146,11 +146,11 @@ También se puede probar la resistencia contra impactos, pues de pronto un usuar
 
 Por último es posible realizar una prueba destructiva para determinar la resistencia de la carcasa a caídas, esto debido a que la máquina será diseñada para que sea colocada sobre una mesa y sea usada desde ahí, pero frente a un uso extremadamente descuidado es posible que un usuario la tire de la mesa, o que el personal de la biblioteca la deje caer mientras la instala. por eso se puede examinar el resultado de dejar caer la carcasa desde una altura de 1m.
 
-# pruebas unitarias de funcionamiento
+# Pruebas unitarias de funcionamiento
 
 Para analizar el funcionamiento de todo el sistema primero es necesario que se realicen pruebas unitarias de cada uno de los sistemas, con este proceso nos demos cuenta del funcionamiento correcto de las etapas de funcionamiento y en caso de existir un error, tenemos la oportunidad de cambiarlo y realizar las modificaciones necesarias.
 
-## soldadura y continuidad 
+## Soldadura y continuidad 
 
 en un primer momento  después de la recepción de las placas, se procedió a realizar una verificación de las pista, y a soldar los componentes, si bien las simulaciones nos daba una idea de que todo se encontraba de acuerdo a los cálculos, es necesario realizar la respectiva prueba. En el laboratorio de prototipado de la universidad Nacional, usando elementos como microscopios, estaciones de soldadura, hornos con perfiles adecuados para soldadura, y asesoría de la laboratorista, se soldaron los componentes iniciando por la parte de potencia, posteriormente una vez contábamos con el voltaje necesario y que los voltajes pull-up se encontraban en adecuado a los niveles lógicos tanto de la ESP32 como del teclado.
 
@@ -158,7 +158,7 @@ en un primer momento  después de la recepción de las placas, se procedió a re
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/laboratorio.jpeg" width="300" margin="auto">
 </p>
 
-## pruebas con módulos RFID
+## Pruebas con módulos RFID
 los módulos al funcionar con por medio del protocolo SPI, y al tener otro periférico con este mismo protocolo, se debía usar una librería especial, que nos permitía usar tres periféricos con protocolo SPI, la librería "SPISOFT" nos permitía usar pines de salida como módulos SPI, que no estaban preestablecidos por le misma ESP32.
 
 <p align="center">
@@ -190,14 +190,14 @@ https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20
 
 https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20de%20prueba/prueba%20pantalla.mp4
 
-## pruebas de teclado
+## Pruebas de teclado
 
 El teclado empleado cuenta con el protocolo PS2, el cual no necesita comunicación sincrónica como el protocolo USB, si bien no encontramos librerías relacionadas con el protocolo hicimos el código, para convertir el código binario y transformarlo a hexadecimal, y posteriormente, asignarlo a un carácter. Sin el uso de librerías se extrajo la información del teclado, de una forma adecuada. la única consideración que se debía tener en cuenta era que los niveles lógicos estuvieran acorde, pues el teclado requiere que esté en pull-up 5V, mientras que la ESP32 pull-up 3V. 
 <p align="center">
 <img src="https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/images/teclado_ps_2_prueba.PNG" width="300" margin="auto">
 </p>
 
-## pruebas desmagnetizador
+## Pruebas desmagnetizador
 
 Una vez soldada la placa del desmagnetizador se procede a probar su funcionamiento, para ello se comienza por probar los drivers del puente H, y teniendo una carga resistida de 100 ohm.
 
@@ -234,7 +234,7 @@ https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL/blob/main/videos%20
 
 # Integración de periféricos
 
-## integración pantalla teclado
+## Integración pantalla teclado
 
 Si bien todos nuestros dispositivos funcionaban adecuadamente, es necesarios que todos se encuentren integrados en el mismo proceso, los primero que probamos fue la integración de la pantalla con el teclado, para logarlo, lo primero se que tuvo que hacer, fue una modificación en la librería nativa de la pantalla "ili48.py", donde cambiamos la orientación la configuración de colores y el tipo de letra, para que fuera accesible al usuario, este proceso tardó un poco porque si bien funcionaba, queríamos que gráficamente se viera bien aprovechando todo es espacio para el usuario.
 
