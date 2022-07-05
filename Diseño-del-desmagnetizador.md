@@ -20,4 +20,11 @@ Una vez hemos comprobado con ayuda del software FEMM cuales son la característi
 <img width="600" alt="Diseño puente H" src="https://user-images.githubusercontent.com/43285046/177323971-9e1a705b-e4c0-491b-8d24-852b277c50c3.png">
 </p>
 
+En la anterior simulación es posible observar que se han definido como señal de control para los drivers unos pulsos en forma de PWM (PWM1 y PWM2) los cuales tienen la misma frecuencia y ciclo útil pero se encuentran desfasados por medio periodo. Esto nos deja como resultado la corriente que corre por la bobina presentada a continuación: 
+
+<p align="center">
+<img width="600" alt="Corriente en la bobina" src="https://user-images.githubusercontent.com/43285046/177328181-4e524a45-8aed-4fe0-b5ea-b4d3028da323.png">
+</p>
+
+Sin embargo, aun para cumplir con la magnetización es necesario que 
 
