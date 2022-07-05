@@ -64,13 +64,13 @@ Entrando más en detalle, los controladores de medio puente corresponden a los i
 
 Al completar los esquemáticos de todos los circuitos necesarios dentro de ambas placas, se procedió entonces con el diseño propio de las PCB. Para esto se emplearon las condiciones de fabricación provistas por _JLCPCB_, en donde el límite inferior de tamaño de las pistas es de 0.27mm, así como un límite de 0.2mm para el agujero de los elementos truehole. Por la cantidad de elementos en las placas, se emplearon un total de 2 capas de cobre, siendo las inferiores únicamente para conexión. Además cabe resaltar que en la placa de potencia, debido a las altas corrientes, se opta por no utilizar pistas para conectar los componentes de potencia, sino que se usan zonas de cobre. Los resultados obtenidos son los que se observan en las siguientes imágenes:
 
-**Placa del circuito digital (capa delantera y trasera respectivamente)**
+**Placa del circuito digital (capa delantera y trasera respectivamente)** 6cm * 6.5cm
 <p align="center">
 <img width="300" alt="circ1" src="https://user-images.githubusercontent.com/85375999/177228372-ee8c0627-26ec-4e69-ad5a-315fda23cb33.png">
 <img width="300" alt="Captura de Pantalla 2022-07-05 a la(s) 7 57 33 a m" src="https://user-images.githubusercontent.com/47487793/177332990-dee83c1b-b78b-4e17-84ed-f5bb6397bdf2.png">
 </p>
 
-**Placa del circuito del desmagnetizador (capa delantera y trasera respectivamente)**
+**Placa del circuito del desmagnetizador (capa delantera y trasera respectivamente)** 7cm * 5.7cm
 <p align="center">
 <img width="300" alt="circ2" src="https://user-images.githubusercontent.com/85375999/177228554-92c92da0-49ea-47f6-999e-c20bdd3d19dc.png">
 <img width="300" alt="Captura de Pantalla 2022-07-05 a la(s) 7 56 12 a m" src="https://user-images.githubusercontent.com/47487793/177332770-2689ebe8-f886-4f88-9eb3-5b0939aa40d3.png">
