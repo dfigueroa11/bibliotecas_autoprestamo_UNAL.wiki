@@ -110,6 +110,11 @@ https://user-images.githubusercontent.com/85375999/177359995-3f6fdacf-b0ea-4dea-
 
 
 # Integración de periféricos
+El proyecto completado e integrado con la caja diseñada, se puede observar en las siguientes imágenes, en donde se tiene el resultado desde distintos ángulos, así como la distribución interior del mismo. Cabe notar que no fue posible agregar los soportes necesarios para colocar las placas, por lo que se observan las placas reposadas sobre el suelo de la caja.
+
+![WhatsApp Image 2022-07-05 at 10 37 04 AM (1)](https://user-images.githubusercontent.com/85375999/177420316-f385525f-572a-4717-8723-cfdedef3807b.jpeg)
+![WhatsApp Image 2022-07-05 at 10 36 38 AM](https://user-images.githubusercontent.com/85375999/177420403-a9242c65-3fd4-4b22-844e-cc8a1d8b04f9.jpeg)
+![WhatsApp Image 2022-07-05 at 10 37 02 AM](https://user-images.githubusercontent.com/85375999/177420467-dccd90c9-4da3-44ae-9a82-62e77b684cc2.jpeg)
 
 ## Integración pantalla teclado
 
